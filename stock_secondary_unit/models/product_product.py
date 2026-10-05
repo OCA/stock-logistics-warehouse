@@ -32,3 +32,9 @@ class ProductProduct(models.Model):
             if secondary_uom and not secondary_uom.product_id:
                 vals["stock_secondary_uom_id"] = secondary_uom.id
         return super().create(vals_list)
+
+    def _get_stock_secondary_uom(self):
+        # Also called on an empty product (a line without product yet)
+        return (
+            self.stock_secondary_uom_id or self.product_tmpl_id.stock_secondary_uom_id
+        )
