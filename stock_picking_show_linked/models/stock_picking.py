@@ -12,12 +12,7 @@ class StockPicking(models.Model):
     @api.depends("move_ids.move_orig_ids")
     def _compute_picking_count(self):
         for record in self:
-            origin_pickings = record.mapped("move_ids.move_orig_ids.picking_id")
-            record.update(
-                {
-                    "origin_picking_count": len(origin_pickings),
-                }
-            )
+            record.origin_picking_count = len(record.move_ids.move_orig_ids.picking_id)
 
     def _get_action_link(self, picking_ids):
         result = self.env["ir.actions.actions"]._for_xml_id(

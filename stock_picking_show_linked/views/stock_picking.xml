@@ -12,7 +12,7 @@
                     class="oe_stat_button"
                     type="object"
                     name="action_stock_picking_origin"
-                    icon="fa-exchange"
+                    icon="sync_alt"
                     invisible="origin_picking_count == 0"
                 >
                     <div class="o_form_field o_stat_info">
