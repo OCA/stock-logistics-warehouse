@@ -83,7 +83,7 @@
                             name="action_update_selected"
                             string="Apply Filter"
                             type="object"
-                            icon="fa-cogs"
+                            icon="settings_applications"
                         />
                     </group>
                 </group>
@@ -111,7 +111,6 @@
     <record id="action_stock_pull_list_wizard" model="ir.actions.act_window">
         <field name="name">Generate Pull List</field>
         <field name="res_model">stock.pull.list.wizard</field>
-        <field name="binding_model_id" ref="model_stock_pull_list_wizard" />
         <field name="view_mode">form</field>
         <field name="target">new</field>
     </record>
