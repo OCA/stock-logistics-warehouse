@@ -59,8 +59,8 @@
                             />
                         </group>
                     </group>
-                    <group>
-                        <group name="position" col="1">
+                    <group col="4">
+                        <group name="position" col="1" colspan="3">
                             <field
                                 name="tray_matrix"
                                 widget="stock_vlm_mgmt_location_tray_matrix"
@@ -69,12 +69,12 @@
                                 readonly="state == 'done'"
                             />
                         </group>
-                        <group name="image">
+                        <group name="image" col="1">
                             <field
-                                nolabel="1"
-                                name="image_512"
+                                name="image_128"
                                 widget="image"
-                                class="vlm_task_image"
+                                options="{'size': [128, 128]}"
+                                nolabel="1"
                             />
                         </group>
                     </group>

@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <templates>
     <t t-name="stock_vlm_mgmt.stock_vlm_mgmt_location_tray_matrix" owl="1">
-        <t
-            t-set="cell_min_width"
-            t-value="state.matrix.cells.length and (100 / state.matrix.cells[0].length) or 0"
-        />
-        <table class="table-responsibe table-bordered text-center bg-light w-100">
+        <table
+            class="text-center bg-light w-100"
+            t-attf-style="--stock-vlm-row-count: {{state.matrix.cells.length or 1}}"
+        >
             <tbody>
                 <t t-foreach="state.matrix.cells" t-as="row" t-key="row_index">
                     <tr>
@@ -20,7 +19,7 @@
                             />
                             <td
                                 t-att-data-coordinates="cell_coordinates"
-                                t-attf-class="{{cell ? 'bg-success' : ''}} {{cell ? 'text-success' : 'text-light'}} {{is_selected ? 'border-warning border-3' : ''}}"
+                                t-attf-class="{{cell ? 'bg-success text-success' : 'text-light'}} {{is_selected ? 'o_stock_vlm_tray_cell_selected' : ''}}"
                                 t-on-click="onClickCell"
                                 role="button"
                             >·</td>
