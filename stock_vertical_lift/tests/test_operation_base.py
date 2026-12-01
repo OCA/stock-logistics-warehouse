@@ -3,8 +3,10 @@
 
 from unittest.mock import patch
 
+from odoo import Command
 from odoo.tools import mute_logger
 
+from ..models.vertical_lift_operation_base import extract_and_action_done
 from .common import VerticalLiftCase
 
 SHUTTLE_LOGGER = "odoo.addons.stock_vertical_lift.models.vertical_lift_shuttle"
@@ -99,3 +101,51 @@ class TestVerticalLiftOperationBase(VerticalLiftCase):
             "notification",
             {"action": "refresh", "params": expected_params},
         )
+
+    def test_extract_and_action_done_several_moves_of_picking(self):
+        """Several moves extracted from a picking having other moves are
+        validated together in a single new transfer."""
+        product_other = self.env["product.product"].create(
+            {"name": "Other product", "is_storable": True}
+        )
+        products = self.product_socks | self.product_recovery | product_other
+        for product in products:
+            self._update_qty_in_location(self.stock_location, product, 10)
+        picking_type = self.env.ref("stock.picking_type_out")
+        picking = self.env["stock.picking"].create(
+            {
+                "picking_type_id": picking_type.id,
+                "location_id": self.stock_location.id,
+                "location_dest_id": self.customers_location.id,
+                "move_ids": [
+                    Command.create(
+                        {
+                            "name": product.name,
+                            "product_id": product.id,
+                            "product_uom": product.uom_id.id,
+                            "product_uom_qty": 5,
+                            "location_id": self.stock_location.id,
+                            "location_dest_id": self.customers_location.id,
+                        }
+                    )
+                    for product in products
+                ],
+            }
+        )
+        picking.action_confirm()
+        picking.action_assign()
+        for move in picking.move_ids:
+            self.assertEqual(move.state, "assigned")
+        moves_todo = picking.move_ids.filtered(lambda m: m.product_id != product_other)
+        moves_todo.picked = True
+        extract_and_action_done(moves_todo)
+        for move in moves_todo:
+            self.assertEqual(move.state, "done")
+        new_picking = moves_todo.picking_id
+        self.assertEqual(len(new_picking), 1)
+        self.assertNotEqual(new_picking, picking)
+        self.assertEqual(new_picking.backorder_id, picking)
+        self.assertEqual(new_picking.state, "done")
+        # the remaining move stays in the original transfer
+        self.assertEqual(picking.move_ids.product_id, product_other)
+        self.assertEqual(picking.state, "assigned")
