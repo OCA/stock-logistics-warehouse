@@ -1,3 +1,7 @@
+.. image:: https://odoo-community.org/readme-banner-image
+   :target: https://odoo-community.org/get-involved?utm_source=readme
+   :alt: Odoo Community Association
+
 ====================
 Stock Secondary Unit
 ====================
@@ -13,7 +17,7 @@ Stock Secondary Unit
 .. |badge1| image:: https://img.shields.io/badge/maturity-Production%2FStable-green.png
     :target: https://odoo-community.org/page/development-status
     :alt: Production/Stable
-.. |badge2| image:: https://img.shields.io/badge/licence-AGPL--3-blue.png
+.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
     :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
     :alt: License: AGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fstock--logistics--warehouse-lightgray.png?logo=github
@@ -31,6 +35,10 @@ Stock Secondary Unit
 This module extends the functionality of stock module to allow define
 other units with their conversion factor.
 
+It also introduces a secondary UoM on stock quants and displays the
+corresponding converted quantity, and allows to enter the counted quantity
+of an inventory adjustment in the secondary unit.
+
 **Table of contents**
 
 .. contents::
@@ -47,6 +55,24 @@ To use this module you need to:
 #. Go to *Inventory tab* and set a second unit of measure.
 #. Push button 'Quantity on hand' and set quantities in stock for this product.
 #. Go to product list and you can see the secondary unit value.
+
+Counting an inventory adjustment in a secondary unit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+#. Go to *Inventory > Operations > Physical Inventory*.
+#. Fill in the "Counted Quantity (Secondary Unit)" column for a product having a
+   second unit of measure. The "Counted Quantity" column is filled in
+   accordingly, and both stay in sync.
+#. Apply the adjustment as usual.
+
+Updating the on hand quantity in a secondary unit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+#. On a product, click *On Hand* (or *Update Quantity*, which opens the same list
+   when storage locations, lots or owners are in use).
+#. Fill in the "On Hand Quantity (Secondary Unit)" column for a product having a
+   second unit of measure. The "On Hand Quantity" is set accordingly and applied
+   right away, as when it is filled in directly.
 
 Bug Tracker
 ===========
@@ -77,6 +103,9 @@ Contributors
 * Kitti Upariphutthiphong <kittiu@ecosoft.co.th>
 * Pimolnat Suntian <pimolnats@ecosoft.co.th>
 * Alan Ramos <alan.ramos@jarsa.com.mx>
+* `Quartile <https://www.quartile.co>`_
+
+  * Aung Ko Ko Lin
 
 Maintainers
 ~~~~~~~~~~~
