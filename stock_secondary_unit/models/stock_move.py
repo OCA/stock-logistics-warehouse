@@ -1,6 +1,6 @@
 # Copyright 2018 Tecnativa - Sergio Teruel
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
-from odoo import api, fields, models
+from odoo import Command, api, fields, models
 
 
 class StockMove(models.Model):
@@ -40,6 +40,16 @@ class StockMove(models.Model):
             vals["secondary_uom_id"] = self.secondary_uom_id.id
         return vals
 
+    def _generate_serial_move_line_commands(self, lot_names, origin_move_line=None):
+        commands = super()._generate_serial_move_line_commands(
+            lot_names, origin_move_line=origin_move_line
+        )
+        if self.secondary_uom_id:
+            for command in commands:
+                if command[0] == Command.CREATE:
+                    command[2]["secondary_uom_id"] = self.secondary_uom_id.id
+        return commands
+
 
 class StockMoveLine(models.Model):
     _inherit = ["stock.move.line", "product.secondary.unit.mixin"]
@@ -49,6 +59,16 @@ class StockMoveLine(models.Model):
     qty_done = fields.Float(
         store=True, readonly=False, compute="_compute_qty_done", precompute=True
     )
+
+    @api.model
+    def default_get(self, fields_list):
+        res = super().default_get(fields_list)
+        move_id = self.env.context.get("default_move_id") or res.get("move_id")
+        if move_id and not res.get("secondary_uom_id"):
+            move = self.env["stock.move"].browse(move_id).exists()
+            if move and move.secondary_uom_id:
+                res["secondary_uom_id"] = move.secondary_uom_id.id
+        return res
 
     @api.model_create_multi
     def create(self, vals_list):
