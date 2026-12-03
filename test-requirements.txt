@@ -1,0 +1,1 @@
+odoo-addon-product_secondary_unit @ git+https://github.com/qrtl/product-attribute.git@16.0-test-product_secondary_unit-2525-2526#subdirectory=setup/product_secondary_unit
