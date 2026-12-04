@@ -166,11 +166,16 @@ msgid "Details"
 msgstr "Dettagli"
 
 #. module: stock_vlm_mgmt
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__display_name
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_move_line__display_name
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__display_name
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__display_name
 msgid "Display Name"
 msgstr "Nome visualizzato"
 
@@ -239,18 +244,23 @@ msgid "Height of the tray in mm"
 msgstr "Altezza del vassoio in mm"
 
 #. module: stock_vlm_mgmt
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__id
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_move_line__id
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__id
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__id
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__id
 msgid "ID"
 msgstr "ID"
 
 #. module: stock_vlm_mgmt
-#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__image_512
-msgid "Image 512"
-msgstr "Immagine 512"
+#: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__image_128
+msgid "Image 128"
+msgstr ""
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_location_vlm_tray
@@ -915,6 +925,9 @@ msgstr "mm per cella"
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
 msgid "🡸 Previous"
 msgstr "🡸 Precedente"
+
+#~ msgid "Image 512"
+#~ msgstr "Immagine 512"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Ultima modifica il"
