@@ -130,7 +130,7 @@ class StockMove(models.Model):
 
     @api.onchange("product_id")
     def _onchange_product_id_stock_secondary_unit(self):
-        secondary_uom = self.product_id._get_stock_secondary_uom()
+        secondary_uom = self.product_id.stock_secondary_uom_id
         if self.secondary_uom_id != secondary_uom:
             self.secondary_uom_id = secondary_uom
             if secondary_uom:
@@ -144,7 +144,7 @@ class StockMove(models.Model):
             if "secondary_uom_id" in vals or not vals.get("product_id"):
                 continue
             product = self.env["product.product"].browse(vals["product_id"])
-            secondary_uom = product._get_stock_secondary_uom()
+            secondary_uom = product.stock_secondary_uom_id
             if secondary_uom:
                 vals["secondary_uom_id"] = secondary_uom.id
         return super().create(vals_list)

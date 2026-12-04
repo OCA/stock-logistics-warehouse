@@ -969,17 +969,13 @@ class TestProductSecondaryUnit(BaseCommon):
         self.assertEqual(move.product_uom_qty, 10)
         self.assertEqual(move.secondary_uom_qty, 20)
 
-    def test_default_secondary_unit_create_from_template(self):
+    def test_default_secondary_unit_not_from_template(self):
+        # The template's unit comes from the other variants, so it is not a fallback
         product = self.product_template.product_variant_ids[1]
         product.stock_secondary_uom_id = False
-        self.product_template.stock_secondary_uom_id = (
-            self.product_template.secondary_uom_ids[2]
-        )
+        self.assertTrue(self.product_template.stock_secondary_uom_id)
         move = self._create_move(product)
-        self.assertEqual(
-            move.secondary_uom_id, self.product_template.secondary_uom_ids[2]
-        )
-        self.assertEqual(move.secondary_uom_qty, 1)
+        self.assertFalse(move.secondary_uom_id)
 
     def test_default_secondary_unit_keep_given_value(self):
         product = self.product_template.product_variant_ids[0]
