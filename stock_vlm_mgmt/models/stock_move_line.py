@@ -55,9 +55,9 @@ class StockMoveLine(models.Model):
         # This is our demand for this product we'll try to fulfill it in one shot.
         # Anyway we could use other trays if one gets full
         quantity_fulfilled = sum(self.filtered("picked").mapped("quantity"))
-        task_vlm_quant = fields.first(existing_quants)
+        task_vlm_quant = existing_quants[:1]
         trays = location_trays - existing_quants.tray_id
-        first_tray = task_vlm_quant.tray_id or fields.first(trays)
+        first_tray = task_vlm_quant.tray_id or trays[:1]
         if task_vlm_quant:
             pos_x = task_vlm_quant.pos_x
             pos_y = task_vlm_quant.pos_y

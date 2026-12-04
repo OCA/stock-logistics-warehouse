@@ -22,7 +22,7 @@ class VlmOperationTaskAction(models.TransientModel):
     splitted_vlm_task_id = fields.Many2one(
         comodel_name="stock.vlm.task", related="vlm_task_id.splitted_vlm_task_id"
     )
-    image_512 = fields.Image(related="vlm_task_id.product_id.image_512")
+    image_128 = fields.Image(related="vlm_task_id.product_id.image_128")
     vlm_tasks_total = fields.Integer(compute="_compute_vlm_tasks_total")
     vlm_tasks_partial = fields.Integer(compute="_compute_vlm_tasks_total")
     vlm_tasks_progress = fields.Integer(compute="_compute_vlm_tasks_total")
