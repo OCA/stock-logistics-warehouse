@@ -1,0 +1,4 @@
+- Anusri Veerappan Prakasam \<aprakhasam@nps100.com\>
+- [PyTech](https://www.pytech.it):
+  - Melody Uffreduzzi \<melody.uffreduzzi@pytech.it\>
+  - Simone Rubino \<simone.rubino@pytech.it\>
