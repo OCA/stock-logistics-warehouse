@@ -1,0 +1,4 @@
+- Go to **Inventory > Configuration > Locations** and open a location.
+- Click **Pending Moves** to see its pending incoming and outgoing stock moves.
+- Click **Pending Operations** to see its pending detailed operations.
+- Both lists are grouped by source location by default.
