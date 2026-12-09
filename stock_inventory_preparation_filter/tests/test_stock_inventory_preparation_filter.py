@@ -90,7 +90,7 @@ class TestStockInventoryPreparationFilterCategories(BaseCommon):
             ]
         )
         # Add user to lot tracking group
-        cls.env.user.groups_id = [(4, cls.env.ref("stock.group_production_lot").id)]
+        cls.env.user.group_ids = [(4, cls.env.ref("stock.group_production_lot").id)]
         # And have some stock in a location
         cls.location = cls.env["stock.location"].create(
             {"name": "Inventory tests", "usage": "internal"}
