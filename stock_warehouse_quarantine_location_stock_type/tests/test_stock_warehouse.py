@@ -25,7 +25,7 @@ class TestStockWarehouse(TransactionCase):
         quarantine_location = self.warehouse.wh_quarantine_stock_loc_id
         self.assertTrue(quarantine_location)
         self.assertEqual(
-            self.warehouse._get_stock_type_location("quarantine"), quarantine_location
+            self.warehouse._get_location_by_stock_type("quarantine"), quarantine_location
         )
         self.assertEqual(
             self.warehouse._get_location_stock_type(quarantine_location), "quarantine"
@@ -34,10 +34,10 @@ class TestStockWarehouse(TransactionCase):
     def test_quarantine_stock_type_required(self):
         """A required quarantine stock type without location names the field."""
         self.warehouse.wh_quarantine_stock_loc_id = False
-        self.assertFalse(self.warehouse._get_stock_type_location("quarantine"))
+        self.assertFalse(self.warehouse._get_location_by_stock_type("quarantine"))
         with self.assertRaisesRegex(
             UserError,
             "^No Quarantine Location is set on warehouse "
             "Test Quarantine Stock Type Warehouse$",
         ):
-            self.warehouse._get_stock_type_location("quarantine", required=True)
+            self.warehouse._get_location_by_stock_type("quarantine", required=True)
