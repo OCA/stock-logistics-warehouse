@@ -25,7 +25,8 @@ class TestStockWarehouse(TransactionCase):
         quarantine_location = self.warehouse.wh_quarantine_stock_loc_id
         self.assertTrue(quarantine_location)
         self.assertEqual(
-            self.warehouse._get_location_by_stock_type("quarantine"), quarantine_location
+            self.warehouse._get_location_by_stock_type("quarantine"),
+            quarantine_location,
         )
         self.assertEqual(
             self.warehouse._get_location_stock_type(quarantine_location), "quarantine"
