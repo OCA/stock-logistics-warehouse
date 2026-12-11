@@ -394,3 +394,43 @@ class TestStockLotWarranty(TransactionCase):
 
         self.assertEqual(lot.customer_warranty_end_date, end_date)
         self.assertFalse(lot.customer_warranty_start_date)
+
+    def test_empty_line_deleted_on_done(self):
+        picking = self.Picking.create(
+            {
+                "partner_id": self.partner.id,
+                "picking_type_id": self.env.ref("stock.picking_type_out").id,
+                "location_id": self.stock_loc.id,
+                "location_dest_id": self.customer_loc.id,
+            }
+        )
+        move = self.Move.create(
+            {
+                "product_id": self.product_serial.id,
+                "product_uom_qty": 1,
+                "product_uom": self.Uom.id,
+                "picking_id": picking.id,
+                "location_id": self.stock_loc.id,
+                "location_dest_id": self.customer_loc.id,
+            }
+        )
+        lot_empty = self.Lot.create(
+            {"product_id": self.product_serial.id, "name": "SN0002"}
+        )
+        move_lines = self.MoveLine.create(
+            [
+                {
+                    "move_id": move.id,
+                    "product_id": self.product_serial.id,
+                    "lot_id": lot.id,
+                    "location_id": self.stock_loc.id,
+                    "location_dest_id": self.customer_loc.id,
+                    "quantity": qty,
+                }
+                for lot, qty in ((self.lot_serial, 1), (lot_empty, 0))
+            ]
+        )
+        move_lines._action_done()
+        self.assertEqual(len(move_lines.exists()), 1)
+        self.assertTrue(self.lot_serial.customer_warranty_end_date)
+        self.assertFalse(lot_empty.customer_warranty_end_date)

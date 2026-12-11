@@ -9,8 +9,8 @@ class StockMoveLine(models.Model):
 
     def _action_done(self):
         res = super()._action_done()
-
-        for line in self:
+        # Lines with no quantity are deleted by super.
+        for line in self.exists():
             lot = line.lot_id
             if not lot or lot.product_tracking != "serial":
                 continue
