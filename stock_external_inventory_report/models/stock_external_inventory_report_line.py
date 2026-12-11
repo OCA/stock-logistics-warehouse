@@ -357,7 +357,7 @@ class StockExternalInventoryReportLine(models.Model):
 
     def _get_location_from_stock_type(self, warehouse, stock_type):
         """Return the warehouse location of a stock type of the report."""
-        return warehouse._get_stock_type_location(
+        return warehouse._get_location_by_stock_type(
             self._normalize_stock_type(stock_type)
         )
 
