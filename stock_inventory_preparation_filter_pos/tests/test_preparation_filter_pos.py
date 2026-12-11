@@ -19,25 +19,28 @@ class TestStockInventoryPreparationFilterPos(common.TransactionCase):
         self.product1 = ppo.create(
             {
                 "name": "Product POS test1",
-                "type": "product",
+                "type": "consu",
+                "is_storable": True,
                 "categ_id": pcateg_id,
-                "pos_categ_id": self.pos_categ1.id,
+                "pos_categ_ids": [(6, 0, self.pos_categ1.ids)],
             }
         )
         self.product2 = ppo.create(
             {
                 "name": "Product POS test2",
-                "type": "product",
+                "type": "consu",
+                "is_storable": True,
                 "categ_id": pcateg_id,
-                "pos_categ_id": self.pos_categ1.id,
+                "pos_categ_ids": [(6, 0, self.pos_categ1.ids)],
             }
         )
         self.product3 = ppo.create(
             {
                 "name": "Product POS test3",
-                "type": "product",
+                "type": "consu",
+                "is_storable": True,
                 "categ_id": pcateg_id,
-                "pos_categ_id": self.pos_categ2.id,
+                "pos_categ_ids": [(6, 0, self.pos_categ2.ids)],
             }
         )
 

@@ -16,14 +16,14 @@
                 <field
                     name="pos_categ_ids"
                     widget="many2many_tags"
-                    atts="{'invisible': [('product_selection', '!=', 'pos_categories')]}"
+                    invisible="product_selection != 'pos_categories'"
+                    readonly="state != 'draft'"
                 />
             </field>
 
             <field name="product_ids" position="attributes">
-                <attribute name="attrs" operation="update">
-                    {'invisible': [('product_selection', 'in', ['all', 'category', 'one', 'domain',
-                    'pos_categories'])]}
+                <attribute name="invisible">
+                    product_selection in ['all', 'category', 'one', 'domain', 'pos_categories']
                 </attribute>
             </field>
         </field>

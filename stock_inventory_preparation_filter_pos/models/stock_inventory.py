@@ -14,10 +14,7 @@ class StockInventory(models.Model):
     )
 
     pos_categ_ids = fields.Many2many(
-        "pos.category",
-        string="Point of Sale Categories",
-        readonly=True,
-        states={"draft": [("readonly", False)]},
+        "pos.category", string="Point of Sale Categories", readonly="state != 'draft'"
     )
 
     def _prepare_inventory_filter(self):
@@ -30,7 +27,7 @@ class StockInventory(models.Model):
                 .search([("id", "child_of", self.pos_categ_ids.ids)])
                 .ids
             )
-            products = Product.search([("pos_categ_id", "in", all_category_ids)])
+            products = Product.search([("pos_categ_ids", "in", all_category_ids)])
         return products
 
     def _get_quants(self, locations):
@@ -41,7 +38,7 @@ class StockInventory(models.Model):
                 .ids
             )
             products = self.env["product.product"].search(
-                [("pos_categ_id", "in", all_category_ids)]
+                [("pos_categ_ids", "in", all_category_ids)]
             )
             return self.env["stock.quant"].search([("product_id", "in", products.ids)])
         return super()._get_quants(locations)

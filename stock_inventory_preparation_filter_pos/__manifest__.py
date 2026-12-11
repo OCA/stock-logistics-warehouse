@@ -4,7 +4,7 @@
 
 {
     "name": "Inventory Preparation Filters POS",
-    "version": "16.0.1.0.0",
+    "version": "19.0.1.0.0",
     "license": "AGPL-3",
     "summary": "Add POS category filter on inventory adjustments",
     "depends": ["stock_inventory_preparation_filter", "point_of_sale"],
