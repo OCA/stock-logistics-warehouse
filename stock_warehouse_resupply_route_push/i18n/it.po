@@ -1,0 +1,129 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_warehouse_resupply_route_push
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-03-09 14:45+0000\n"
+"Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
+"Language-Team: none\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.15.2\n"
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid "%(name)s Sequence inter warehouse"
+msgstr "Sequenza %(name)s inter-magazzino"
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid "%(name)s Sequence inter warehouse (external)"
+msgstr "Sequenza %(name)s inter-magazzino (esterno)"
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid ""
+"Address is required in warehouse %s to use Inter-warehouse push routes "
+"generation."
+msgstr ""
+"L'indirizzo è richiesto nel magazzino %s per utilizzare la generazione delle"
+" rotte inoltro inter-magazzino."
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid "Delivery Orders (Inter Warehouse - External)"
+msgstr "Ordini di consegna (Inter-magazzino - Esterno)"
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid "Delivery Orders (Inter Warehouse)"
+msgstr "Ordini di consegna (inter-magazzino)"
+
+#. module: stock_warehouse_resupply_route_push
+#: model:ir.model.fields,field_description:stock_warehouse_resupply_route_push.field_stock_warehouse__out_inter_wh_external_type_id
+msgid "Inter Warehouse (external) Type"
+msgstr "Tipo inter-magazzino (esterno)"
+
+#. module: stock_warehouse_resupply_route_push
+#: model:ir.model.fields,field_description:stock_warehouse_resupply_route_push.field_stock_warehouse__out_inter_wh_internal_type_id
+msgid "Inter Warehouse (internal) Type"
+msgstr "Tipo inter-magazzino (interno)"
+
+#. module: stock_warehouse_resupply_route_push
+#: model:ir.model.fields,help:stock_warehouse_resupply_route_push.field_stock_warehouse__resupply_wh_push
+msgid ""
+"Note that this will create new operation type for inter-warehouse "
+"deliveries."
+msgstr ""
+"Notare che questo creerà un nuovo tipo operazione per consegne inter-"
+"magazzino."
+
+#. module: stock_warehouse_resupply_route_push
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_resupply_route_push.view_warehouse
+msgid "Regenerate Inter warehouse routes"
+msgstr "Rigenera rotte inter-magazzino"
+
+#. module: stock_warehouse_resupply_route_push
+#: model:ir.model.fields,field_description:stock_warehouse_resupply_route_push.field_stock_warehouse__resupply_wh_push
+msgid "Resupply from another Warehouse with Push Rules"
+msgstr "Rifornisci da altro magazzino con regole push"
+
+#. module: stock_warehouse_resupply_route_push
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_resupply_route_push.view_warehouse
+msgid ""
+"This will archive current inter-warehouse routes and create new ones based "
+"on the current configuration."
+msgstr ""
+"Questo archivierà le rotte inter-magazzino e ne creerà di nuove in base alla"
+" configurazione attuale."
+
+#. module: stock_warehouse_resupply_route_push
+#: model:ir.model,name:stock_warehouse_resupply_route_push.model_stock_warehouse
+msgid "Warehouse"
+msgstr "Magazzino"
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid ""
+"Warehouses %(warehouse)s and %(other)s cannot use push resupply with the "
+"same address. Assign a different address to each receiving warehouse."
+msgstr ""
+"I magazzini %(warehouse)s e %(other)s non possono usare il rifornimento push"
+" con lo stesso indirizzo. Assegnare un indirizzo diverso a ciascun magazzino"
+" destinatario."
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid ""
+"Restore warehouse %(warehouse)s before activating its push resupply routes."
+msgstr ""
+"Ripristinare il magazzino %(warehouse)s prima di attivare le sue rotte di "
+"rifornimento push."
+
+#. module: stock_warehouse_resupply_route_push
+#: model:ir.model.fields,field_description:stock_warehouse_resupply_route_push.field_stock_route__archived_with_warehouse
+msgid "Archived with Receiving Warehouse"
+msgstr "Archiviata con il magazzino destinatario"
+
+#. module: stock_warehouse_resupply_route_push
+#. odoo-python
+#: code:addons/stock_warehouse_resupply_route_push/models/stock_warehouse.py:0
+msgid ""
+"Complete or cancel pending push resupply transfers to warehouse "
+"%(warehouse)s before changing its address."
+msgstr ""
+"Completare o annullare i trasferimenti di rifornimento push in attesa verso "
+"il magazzino %(warehouse)s prima di cambiarne l'indirizzo."
