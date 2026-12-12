@@ -460,6 +460,11 @@ msgid "Group By..."
 msgstr "Agrupar por..."
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__has_available_to_promise
+msgid "Has Available To Promise"
+msgstr ""
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__id
 msgid "ID"
 msgstr "ID"
@@ -1066,6 +1071,11 @@ msgstr ""
 "la reserva de producto, y debe ser realizado con cuidado."
 
 #. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__unrelease_not_allowed_message
+msgid "This is the reason why unrelease is not allowed for this move."
+msgstr ""
+
+#. module: stock_reserve
 #: model_terms:ir.actions.act_window,help:stock_reserve.action_stock_reservation_tree
 msgid ""
 "This menu allow you to prepare and reserve some quantities\n"
@@ -1112,6 +1122,11 @@ msgstr "Precio unidad"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__unrelease_allowed
 msgid "Unrelease Allowed"
 msgstr "Desbloqueo permitido"
+
+#. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__unrelease_not_allowed_message
+msgid "Unrelease Not Allowed Message"
+msgstr ""
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_uom
