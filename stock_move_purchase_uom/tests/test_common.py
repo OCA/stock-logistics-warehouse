@@ -7,7 +7,11 @@ class TestCommon(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.env.user.groups_id |= cls.env.ref("stock.group_stock_multi_locations")
+        cls.env.user.group_ids |= cls.env.ref("stock.group_stock_multi_locations")
+        cls.env.user.group_ids |= cls.env.ref("uom.group_uom")
+        cls.category = cls.env["product.category"].create(
+            {"name": "Purchase unit tests"}
+        )
         cls.partner = cls.env["res.partner"].create({"name": "Test Partner"})
         cls.location = cls.env.ref("stock.stock_location_stock")
         cls.location_dest = cls.env["stock.location"].create(
@@ -22,9 +26,9 @@ class TestCommon(TransactionCase):
             {
                 "name": "Test product",
                 "is_storable": True,
-                "categ_id": cls.env.ref("product.product_category_all").id,
+                "categ_id": cls.category.id,
                 "uom_id": cls.cm_uom.id,
-                "uom_po_id": cls.meter_uom.id,
+                "stock_purchase_uom_id": cls.meter_uom.id,
             }
         )
         cls.stock_picking_type = cls.env["stock.picking.type"].create(
@@ -36,7 +40,6 @@ class TestCommon(TransactionCase):
         )
         cls.stock_move = cls.env["stock.move"].create(
             {
-                "name": cls.product.display_name,
                 "location_id": cls.location.id,
                 "location_dest_id": cls.location_dest.id,
                 "product_id": cls.product.id,

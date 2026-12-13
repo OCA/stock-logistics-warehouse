@@ -21,13 +21,13 @@ Stock Move Purchase UoM
     :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
     :alt: License: LGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fstock--logistics--warehouse-lightgray.png?logo=github
-    :target: https://github.com/OCA/stock-logistics-warehouse/tree/18.0/stock_move_purchase_uom
+    :target: https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_move_purchase_uom
     :alt: OCA/stock-logistics-warehouse
 .. |badge4| image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :target: https://translation.odoo-community.org/projects/stock-logistics-warehouse-18-0/stock-logistics-warehouse-18-0-stock_move_purchase_uom
+    :target: https://translation.odoo-community.org/projects/stock-logistics-warehouse-19-0/stock-logistics-warehouse-19-0-stock_move_purchase_uom
     :alt: Translate me on Weblate
 .. |badge5| image:: https://img.shields.io/badge/runboat-Try%20me-875A7B.png
-    :target: https://runboat.odoo-community.org/builds?repo=OCA/stock-logistics-warehouse&target_branch=18.0
+    :target: https://runboat.odoo-community.org/builds?repo=OCA/stock-logistics-warehouse&target_branch=19.0
     :alt: Try me on Runboat
 
 |badge1| |badge2| |badge3| |badge4| |badge5|
@@ -41,13 +41,35 @@ operation type.
 .. contents::
    :local:
 
+Configuration
+=============
+
+Enable Units of Measure and set **Stock Purchase Unit** on the product.
+Enable **Use Purchase UoM** on the desired inventory operation type and
+select its rounding method.
+
+Odoo 19 removed the global product purchase unit (``uom_po_id``). This
+module uses the explicit Stock Purchase Unit for inventory operations
+instead. It does not select a vendor automatically or change
+purchase-order units. When no Stock Purchase Unit is configured, the
+normal stock unit is used.
+
+Changing a draft transfer's operation type converts its demand when the
+unit changes. Backorder reassignment preserves the existing unit and
+quantity. Switching between disabled operation types preserves a
+manually selected unit. Completed movements and native splits keep their
+original units, including when the product's Stock Purchase Unit has
+subsequently changed. This also applies to Reception Report allocation
+and unassignment. An empty rounding method imported through the ORM uses
+Closest rounding.
+
 Bug Tracker
 ===========
 
 Bugs are tracked on `GitHub Issues <https://github.com/OCA/stock-logistics-warehouse/issues>`_.
 In case of trouble, please check there if your issue has already been reported.
 If you spotted it first, help us to smash it by providing a detailed and welcomed
-`feedback <https://github.com/OCA/stock-logistics-warehouse/issues/new?body=module:%20stock_move_purchase_uom%0Aversion:%2018.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
+`feedback <https://github.com/OCA/stock-logistics-warehouse/issues/new?body=module:%20stock_move_purchase_uom%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
 
 Do not contact contributors directly about support or help with technical issues.
 
@@ -77,6 +99,6 @@ OCA, or the Odoo Community Association, is a nonprofit organization whose
 mission is to support the collaborative development of Odoo features and
 promote its widespread use.
 
-This module is part of the `OCA/stock-logistics-warehouse <https://github.com/OCA/stock-logistics-warehouse/tree/18.0/stock_move_purchase_uom>`_ project on GitHub.
+This module is part of the `OCA/stock-logistics-warehouse <https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_move_purchase_uom>`_ project on GitHub.
 
 You are welcome to contribute. To learn how please visit https://odoo-community.org/page/Contribute.

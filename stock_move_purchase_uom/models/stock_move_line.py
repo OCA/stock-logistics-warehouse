@@ -6,19 +6,29 @@ from odoo import api, models
 class StockMoveLine(models.Model):
     _inherit = "stock.move.line"
 
-    @api.onchange("product_id", "product_uom_id")
-    def _onchange_product_id(self):
-        origin_product_uom = self.product_uom_id
-        res = super()._onchange_product_id()
-        # We impose the purchase uom if the operation type has the
-        # use_purchase_uom enabled and we are creating the line and
-        # the stock_move_line is not linked to a stock_move.
-        if (
-            self.picking_type_id
-            and self.picking_type_id.use_purchase_uom
-            and not self.move_id
-            and not origin_product_uom
-            and self.product_id
-        ):
-            self.product_uom_id = self.product_id.uom_po_id.id
-        return res
+    @api.depends(
+        "move_id.product_uom", "product_id.uom_id", "picking_id.picking_type_id"
+    )
+    def _compute_product_uom_id(self):
+        # Odoo 19 computes this field instead of assigning it in an onchange.
+        without_unit = self.filtered(lambda line: not line.product_uom_id)
+        result = super()._compute_product_uom_id()
+        for line in without_unit:
+            if (
+                not line.move_id
+                and line.picking_type_id.use_purchase_uom
+                and line.product_id.stock_purchase_uom_id
+            ):
+                line.product_uom_id = line.product_id.stock_purchase_uom_id
+        return result
+
+    @api.depends(
+        "product_id.stock_purchase_uom_id",
+        "picking_id.picking_type_id.use_purchase_uom",
+    )
+    def _compute_allowed_uom_ids(self):
+        result = super()._compute_allowed_uom_ids()
+        for line in self:
+            if line.picking_type_id.use_purchase_uom:
+                line.allowed_uom_ids |= line.product_id.stock_purchase_uom_id
+        return result
