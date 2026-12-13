@@ -7,18 +7,20 @@ from odoo import api, fields, models
 class StockQuant(models.Model):
     _inherit = "stock.quant"
 
-    currency_id = fields.Many2one(
+    adjustment_currency_id = fields.Many2one(
         comodel_name="res.currency", string="Currency", related="company_id.currency_id"
     )
     adjustment_cost = fields.Monetary(
         help="(Real Quantity - Theoretical Quantity) multiplied by the Product Cost",
         compute="_compute_adjustment_cost",
+        currency_field="adjustment_currency_id",
         store=True,
     )
 
-    @api.depends("inventory_diff_quantity", "product_id.standard_price")
+    @api.depends("inventory_diff_quantity", "product_id.standard_price", "company_id")
     def _compute_adjustment_cost(self):
         for record in self:
+            record = record.with_company(record.company_id)
             record.adjustment_cost = False
             if record.inventory_diff_quantity:
                 record.adjustment_cost = (

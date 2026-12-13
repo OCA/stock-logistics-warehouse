@@ -2,15 +2,12 @@
 <odoo>
     <template id="report_inventory_cost_info" inherit_id="stock.report_inventory">
         <xpath
-            expr="//table[.//span[@t-field='line.inventory_quantity']]/thead/tr"
+            expr="//table[.//span[@t-field='line.product_id']]/thead/tr"
             position="inside"
         >
             <th class="text-end">Adjustment Cost</th>
         </xpath>
-        <xpath
-            expr="//tr[.//span[@t-field='line.inventory_quantity']]"
-            position="inside"
-        >
+        <xpath expr="//tr[.//span[@t-field='line.product_id']]" position="inside">
             <td class="text-end">
                 <span t-field="line.adjustment_cost" />
             </td>

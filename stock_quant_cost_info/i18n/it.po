@@ -29,7 +29,7 @@ msgid "Adjustment Cost"
 msgstr "Correttivo costo"
 
 #. module: stock_quant_cost_info
-#: model:ir.model.fields,field_description:stock_quant_cost_info.field_stock_quant__currency_id
+#: model:ir.model.fields,field_description:stock_quant_cost_info.field_stock_quant__adjustment_currency_id
 msgid "Currency"
 msgstr "Valuta"
 
