@@ -32,3 +32,11 @@ msgstr "Izhodna pravila vlečenja (PULL)"
 #: model:ir.model,name:stock_warehouse_out_pull.model_stock_warehouse
 msgid "Warehouse"
 msgstr "Skladišče"
+
+#. module: stock_warehouse_out_pull
+#. odoo-python
+#: code:addons/stock_warehouse_out_pull/models/stock_warehouse.py:0
+msgid ""
+"Complete or cancel pending picking and packing transfers before enabling "
+"outgoing pull rules."
+msgstr ""
