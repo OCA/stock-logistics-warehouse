@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-11-30 03:53+0000\n"
-"PO-Revision-Date: 2026-11-17 12:46+0000\n"
+"PO-Revision-Date: 2026-12-13 11:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -480,7 +480,7 @@ msgstr "Raggruppa per..."
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__has_available_to_promise
 msgid "Has Available To Promise"
-msgstr ""
+msgstr "Ha disponibilità per promettere"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__id
@@ -1097,6 +1097,8 @@ msgstr ""
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__unrelease_not_allowed_message
 msgid "This is the reason why unrelease is not allowed for this move."
 msgstr ""
+"Questo è il motivo per cui l'annullamento del rilascio non è consentito per "
+"questo movimento."
 
 #. module: stock_reserve
 #: model_terms:ir.actions.act_window,help:stock_reserve.action_stock_reservation_tree
@@ -1149,7 +1151,7 @@ msgstr "Consenti trattenute"
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__unrelease_not_allowed_message
 msgid "Unrelease Not Allowed Message"
-msgstr ""
+msgstr "Messaggio annullamento rilascio non consentito"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_uom
