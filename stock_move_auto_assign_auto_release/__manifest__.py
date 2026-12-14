@@ -12,6 +12,7 @@
     "depends": [
         "stock_available_to_promise_release",
         "stock_move_auto_assign",
+        "queue_job",
     ],
     "data": ["data/queue_job_channel_data.xml", "data/queue_job_function_data.xml"],
     "demo": [],
