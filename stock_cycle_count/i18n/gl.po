@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 9.0c\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-06-10 05:35+0000\n"
-"PO-Revision-Date: 2026-05-23 04:28+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
@@ -18,22 +18,26 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "(No description provided.)"
-msgstr ""
+msgstr "(Non se proporcionou descrición.)"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.res_config_settings_view_form_cycle_adjustment
+#, fuzzy
 msgid ""
 "<span class=\"fa fa-lg fa-building-o\" title=\"Values set here are company-"
 "specific.\" aria-label=\"Values set here are company-specific.\" "
 "groups=\"base.group_multi_company\" role=\"img\"/>"
 msgstr ""
+"<span class=\"fa fa-lg fa-building-o\" title=\"Os valores establecidos aquí "
+"son específicos da empresa.\" aria-label=\"Os valores establecidos aquí son "
+"específicos da empresa.\" groups=\"base.group_multi_company\" role=\"img\"/>"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
@@ -42,41 +46,48 @@ msgstr ""
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
+#, fuzzy
 msgid "<span>Location:</span>"
-msgstr ""
+msgstr "<span>Localización:</span>"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
+#, fuzzy
 msgid "<strong>Complete Name:</strong>"
-msgstr ""
+msgstr "<strong>Nome completo:</strong>"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
+#, fuzzy
 msgid "<strong>Current Accuracy:</strong>"
-msgstr ""
+msgstr "<strong>Exactitude actual:</strong>"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_location__qty_variance_inventory_threshold
+#, fuzzy
 msgid "Acceptable Inventory Quantity Variance Threshold"
-msgstr ""
+msgstr "Limiar de varianza aceptable de cantidade en inventario"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_inventory__inventory_accuracy
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_move_line__line_accuracy
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
+#, fuzzy
 msgid "Accuracy"
-msgstr ""
+msgstr "Exactitude"
 
 #. module: stock_cycle_count
 #: model:ir.actions.report,name:stock_cycle_count.action_report_stock_location_accuracy
+#, fuzzy
 msgid "Accuracy Report"
-msgstr ""
+msgstr "Informe de exactitude"
 
 #. module: stock_cycle_count
 #: model:ir.actions.act_window,name:stock_cycle_count.act_accuracy_stats
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_location_form
+#, fuzzy
 msgid "Accuracy Stats"
-msgstr ""
+msgstr "Estatísticas de exactitude"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_needaction
@@ -90,27 +101,33 @@ msgstr "Activo"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_inventory__prefill_counted_quantity
+#, fuzzy
 msgid ""
 "Allows to start with a pre-filled counted quantity for each lines or with "
 "all counted quantities set to zero."
 msgstr ""
+"Permite comezar cunha cantidade contada preenchida para cada liña ou con "
+"todas as cantidades contadas establecidas a cero."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_inventory.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "An adjustment linked to a cycle count should exclude the sublocations."
 msgstr ""
+"Un axuste vinculado a un reconto cíclico debe excluír as sublocalizacións."
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_rule_form_view
+#, fuzzy
 msgid "Applied in:"
-msgstr ""
+msgstr "Aplicado en:"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__apply_in
+#, fuzzy
 msgid "Apply this rule in:"
-msgstr ""
+msgstr "Aplicar esta regra en:"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__responsible_id
@@ -128,19 +145,22 @@ msgstr "Asignadas a min"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_res_company__auto_start_inventory_from_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_res_config_settings__auto_start_inventory_from_cycle_count
+#, fuzzy
 msgid "Auto Start Inventory Adjustment from Cycle Count"
-msgstr ""
+msgstr "Iniciar automaticamente o axuste de inventario desde o reconto cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__automatic_deadline_date
+#, fuzzy
 msgid "Automatic Required Date"
-msgstr ""
+msgstr "Data requirida automática"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
@@ -155,8 +175,9 @@ msgstr "Cancelada"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__company_id
@@ -165,13 +186,15 @@ msgstr "Compañía"
 
 #. module: stock_cycle_count
 #: model:ir.actions.server,name:stock_cycle_count.action_server_warehouse_execute_cycle_count
+#, fuzzy
 msgid "Compute Cycle Count Rules"
-msgstr ""
+msgstr "Calcular regras de reconto cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
@@ -180,23 +203,27 @@ msgstr "Confirmar"
 
 #. module: stock_cycle_count
 #: model:ir.actions.server,name:stock_cycle_count.action_server_cycle_count_confirm
+#, fuzzy
 msgid "Confirm Cycle Counts"
-msgstr ""
+msgstr "Confirmar recontos cíclicos"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_inventory__prefill_counted_quantity
+#, fuzzy
 msgid "Counted Quantities"
-msgstr ""
+msgstr "Cantidades contadas"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_move_line__counted_qty
+#, fuzzy
 msgid "Counted Quantity"
-msgstr ""
+msgstr "Cantidade contada"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__periodic_qty_per_period
+#, fuzzy
 msgid "Counts per period"
-msgstr ""
+msgstr "Conteos por período"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__create_uid
@@ -221,138 +248,170 @@ msgstr "Moeda"
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_location_form
+#, fuzzy
 msgid "Cycle Count"
-msgstr ""
+msgstr "Conteo cíclico"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.report_cyclecount
+#, fuzzy
 msgid "Cycle Count #"
-msgstr ""
+msgstr "Conteo cíclico #"
 
 #. module: stock_cycle_count
 #: model:ir.ui.menu,name:stock_cycle_count.menu_report_accuracy_stats
+#, fuzzy
 msgid "Cycle Count Accuracy"
-msgstr ""
+msgstr "Precisión do conteo cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.actions.server,name:stock_cycle_count.ir_cron_compute_cycle_count_action_ir_actions_server
 #: model:ir.cron,cron_name:stock_cycle_count.ir_cron_compute_cycle_count_action
+#, fuzzy
 msgid "Cycle Count Planner Computation"
-msgstr ""
+msgstr "Cálculo do planificador de conteo cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_warehouse__cycle_count_planning_horizon
+#, fuzzy
 msgid "Cycle Count Planning Horizon (in days)"
-msgstr ""
+msgstr "Horizonte de planificación do conteo cíclico (en días)"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_warehouse__cycle_count_rule_ids
 #: model:ir.ui.menu,name:stock_cycle_count.menu_stock_cycle_count_rule
+#, fuzzy
 msgid "Cycle Count Rules"
-msgstr ""
+msgstr "Regras de conteo cíclico"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_warehouse_form
+#, fuzzy
 msgid ""
 "Cycle Count Rules\n"
 "                    applied in this Warehouse:"
 msgstr ""
+"Regras de conteo cíclico\n"
+"aplicadas neste almacén:"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_warehouse__cycle_count_planning_horizon
+#, fuzzy
 msgid ""
 "Cycle Count planning horizon in days. Only the counts inside the horizon "
 "will be created."
 msgstr ""
+"Horizonte de planificación do conteo cíclico en días. Só se crearán os "
+"conteos dentro do horizonte."
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_warehouse_form
+#, fuzzy
 msgid "Cycle Counting"
-msgstr ""
+msgstr "Conteo cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.ui.menu,name:stock_cycle_count.menu_stock_cycle_count
+#, fuzzy
 msgid "Cycle Counts"
-msgstr ""
+msgstr "Conteos cíclicos"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Cycle Counts Assigned to me"
-msgstr ""
+msgstr "Conteos cíclicos asignados a min"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Cycle Counts Cancelled"
-msgstr ""
+msgstr "Conteos cíclicos cancelados"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Cycle Counts Done"
-msgstr ""
+msgstr "Conteos cíclicos realizados"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Cycle Counts Planned"
-msgstr ""
+msgstr "Conteos cíclicos planificados"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Cycle Counts in Execution"
-msgstr ""
+msgstr "Conteos cíclicos en execución"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__cycle_count_rule_id
+#, fuzzy
 msgid "Cycle count rule"
-msgstr ""
+msgstr "Regra de conteo cíclico"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_warehouse_form
+#, fuzzy
 msgid "Cycle count rules"
-msgstr ""
+msgstr "Regras de conteo cíclico"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
+#, fuzzy
 msgid "Deadline Date"
-msgstr ""
+msgstr "Data límite"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.res_config_settings_view_form_cycle_adjustment
+#, fuzzy
 msgid "Default Counted Quantity Mode"
-msgstr ""
+msgstr "Modo de cantidade contada predeterminado"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__res_company__inventory_adjustment_counted_quantities__counted
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__stock_inventory__prefill_counted_quantity__counted
+#, fuzzy
 msgid "Default to stock on hand"
-msgstr ""
+msgstr "Predeterminado ás existencias dispoñibles"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__res_company__inventory_adjustment_counted_quantities__zero
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__stock_inventory__prefill_counted_quantity__zero
+#, fuzzy
 msgid "Default to zero"
-msgstr ""
+msgstr "Predeterminado a cero"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_location__cycle_count_disabled
+#, fuzzy
 msgid "Define whether the location is going to be cycle counted."
-msgstr ""
+msgstr "Define se a localización se vai contar ciclicamente."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_location__zero_confirmation_disabled
+#, fuzzy
 msgid ""
 "Define whether this location will trigger a zero-confirmation validation "
 "when a rule for its warehouse is defined to perform zero-confirmations."
 msgstr ""
+"Define se esta localización vai activar unha validación de confirmación cero "
+"cando unha regra do seu almacén está definida para realizar confirmacións "
+"cero."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_location__zero_confirmation_disabled
+#, fuzzy
 msgid "Disable Zero Confirmations"
-msgstr ""
+msgstr "Desactivar confirmacións cero"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__display_name
@@ -369,36 +428,41 @@ msgstr "Realizado"
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Ensures that at least a defined number of counts in a given period will be "
 "run."
 msgstr ""
+"Garante que se execute polo menos un número definido de conteos nun período "
+"determinado."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Error found determining the frequency of periodic cycle count rule. %s"
 msgstr ""
+"Erro ao determinar a frecuencia da regra de conteo cíclico periódico. %s"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Error found when comparing turnover with the rule threshold. %s"
-msgstr ""
+msgstr "Erro ao comparar a rotación co limiar da regra. %s"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_location__cycle_count_disabled
+#, fuzzy
 msgid "Exclude from Cycle Count"
-msgstr ""
+msgstr "Excluír do conteo cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__stock_cycle_count__state__open
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Execution"
-msgstr ""
+msgstr "Execución"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_follower_ids
@@ -417,8 +481,9 @@ msgstr "Agrupar por..."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__id
@@ -433,8 +498,9 @@ msgstr "Se se marca, as novas mensaxes requiren a súa atención"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_cycle_count__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_res_company__auto_start_inventory_from_cycle_count
@@ -442,23 +508,31 @@ msgstr ""
 #: model:ir.model.fields,help:stock_cycle_count.field_res_config_settings__auto_start_inventory_from_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_res_config_settings__inventory_adjustment_counted_quantities
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.res_config_settings_view_form_cycle_adjustment
+#, fuzzy
 msgid ""
 "If enabled, confirming a Cycle Count will start the related Inventory "
 "Adjustment."
 msgstr ""
+"Se está activado, confirmar un conteo cíclico iniciará o axuste de "
+"inventario relacionado."
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_rule_form_view
+#, fuzzy
 msgid ""
 "In either case you can exclude specific locations\n"
 "                        going to the locations form and checking the box\n"
 "                        \"Exclude from Cycle Count\"."
 msgstr ""
+"Pode excluír localizacións específicas\n"
+"indo á localización e marcando a caixa\n"
+"\"Excluír do conteo cíclico\"."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_warehouse__counts_for_accuracy_qty
+#, fuzzy
 msgid "Inventories for location accuracy calculation"
-msgstr ""
+msgstr "Inventarios para o cálculo da precisión de localización"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
@@ -468,34 +542,40 @@ msgstr "Inventario"
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_location__loc_accuracy
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_inventory_pivot
+#, fuzzy
 msgid "Inventory Accuracy"
-msgstr ""
+msgstr "Precisión de inventario"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__inventory_adj_count
+#, fuzzy
 msgid "Inventory Adj Count"
-msgstr ""
+msgstr "Contaxe do axuste de inventario"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__stock_adjustment_ids
+#, fuzzy
 msgid "Inventory Adjustment"
-msgstr ""
+msgstr "Axuste de inventario"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_res_company__inventory_adjustment_counted_quantities
 #: model:ir.model.fields,field_description:stock_cycle_count.field_res_config_settings__inventory_adjustment_counted_quantities
+#, fuzzy
 msgid "Inventory Adjustment Counted quantities from Cycle Count"
-msgstr ""
+msgstr "Cantidades contadas do axuste de inventario desde o conteo cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_inventory
+#, fuzzy
 msgid "Inventory Adjustment Group"
-msgstr ""
+msgstr "Grupo de axuste de inventario"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
+#, fuzzy
 msgid "Inventory Adjustments"
-msgstr ""
+msgstr "Axustes de inventario"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_location
@@ -504,13 +584,15 @@ msgstr "Localizacións de inventario"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_inventory_graph
+#, fuzzy
 msgid "Inventory accuracy evolution"
-msgstr ""
+msgstr "Evolución da precisión do inventario"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
+#, fuzzy
 msgid "Inventory adjustments associated"
-msgstr ""
+msgstr "Axustes de inventario asociados"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_is_follower
@@ -545,23 +627,27 @@ msgstr "Localidade"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_report_stock_cycle_count_stock_location_accuracy
+#, fuzzy
 msgid "Location Accuracy Report"
-msgstr ""
+msgstr "Informe de precisión de localización"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_main_attachment_id
+#, fuzzy
 msgid "Main Attachment"
-msgstr ""
+msgstr "Anexos principais"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__manual_deadline_date
+#, fuzzy
 msgid "Manual Required Date"
-msgstr ""
+msgstr "Data requirida manual"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_ids
@@ -571,19 +657,21 @@ msgstr "Mensaxes"
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Minimum Accuracy"
-msgstr ""
+msgstr "Precisión mínima"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__accuracy_threshold
+#, fuzzy
 msgid "Minimum Accuracy Threshold"
-msgstr ""
+msgstr "Limiar de precisión mínima"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.view_inventory_filter
+#, fuzzy
 msgid "My Adjustments"
-msgstr ""
+msgstr "Os meus axustes"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__name
@@ -593,8 +681,9 @@ msgstr "Nome"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_location_accuracy
+#, fuzzy
 msgid "No inventory records found for this location."
-msgstr ""
+msgstr "Non se atoparon rexistros de inventario para esta localización."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_needaction_counter
@@ -603,115 +692,139 @@ msgstr "Número de accións"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_warehouse__counts_for_accuracy_qty
+#, fuzzy
 msgid "Number of latest inventories used to calculate location accuracy"
 msgstr ""
+"Número dos últimos inventarios utilizados para calcular a precisión da "
+"localización"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_cycle_count__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_cycle_count__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Perform an Inventory Adjustment every time a location in the warehouse runs "
 "out of stock in order to confirm it is truly empty."
 msgstr ""
+"Realizar un axuste de inventario cada vez que unha localización do almacén "
+"quede sen existencias para confirmar que está realmente baleira."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__periodic_count_period
+#, fuzzy
 msgid "Period in days"
-msgstr ""
+msgstr "Período en días"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Periodic"
-msgstr ""
+msgstr "Periódico"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__stock_cycle_count__state__draft
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Planned"
-msgstr ""
+msgstr "Planificado"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_move_line
+#, fuzzy
 msgid "Product Moves (Stock Move Line)"
-msgstr ""
+msgstr "Movementos de produto (liña de movemento de existencias)"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_quant
+#, fuzzy
 msgid "Quants"
-msgstr ""
+msgstr "Cantos"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__date_deadline
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.report_cyclecount
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Required Date"
-msgstr ""
+msgstr "Data requirida"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__rule_description
+#, fuzzy
 msgid "Rule Description"
-msgstr ""
+msgstr "Descrición da regra"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Schedules a count every time the accuracy of a location goes under a given "
 "threshold."
 msgstr ""
+"Programa un conteo cada vez que a precisión dunha localización cae por "
+"debaixo dun limiar determinado."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Schedules a count every time the total turnover of a location exceeds the "
 "threshold. This considers every product going into/out of the location"
 msgstr ""
+"Programa un conteo cada vez que a rotación total dunha localización supera o "
+"limiar. Isto considera cada produto que entra/sae da localización."
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_search_view
+#, fuzzy
 msgid "Search Cycle Count"
-msgstr ""
+msgstr "Buscar conteo cíclico"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__stock_cycle_count_rule__apply_in__location
+#, fuzzy
 msgid "Selected Location Zones."
-msgstr ""
+msgstr "Zonas de localización seleccionadas."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields.selection,name:stock_cycle_count.selection__stock_cycle_count_rule__apply_in__warehouse
+#, fuzzy
 msgid "Selected warehouses"
-msgstr ""
+msgstr "Almacéns seleccionados"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.res_config_settings_view_form_cycle_adjustment
+#, fuzzy
 msgid "Sets default counted quanities in Inventory Adjustments"
 msgstr ""
+"Establece as cantidades contadas predeterminadas nos axustes de inventario"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_inventory__responsible_id
+#, fuzzy
 msgid "Specific responsible of Inventory Adjustment."
-msgstr ""
+msgstr "Responsable específico do axuste de inventario."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__state
@@ -728,23 +841,27 @@ msgstr "Estado"
 #. module: stock_cycle_count
 #: model:ir.actions.act_window,name:stock_cycle_count.action_stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_inventory__cycle_count_id
+#, fuzzy
 msgid "Stock Cycle Count"
-msgstr ""
+msgstr "Conteo cíclico de existencias"
 
 #. module: stock_cycle_count
 #: model:ir.actions.act_window,name:stock_cycle_count.action_stock_cycle_count_rules
+#, fuzzy
 msgid "Stock Cycle Count Rules"
-msgstr ""
+msgstr "Regras de conteo cíclico de existencias"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_cycle_count
+#, fuzzy
 msgid "Stock Cycle Counts"
-msgstr ""
+msgstr "Conteos cíclicos de existencias"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_cycle_count_rule
+#, fuzzy
 msgid "Stock Cycle Counts Rules"
-msgstr ""
+msgstr "Regras de conteos cíclicos de existencias"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_move
@@ -754,56 +871,61 @@ msgstr "Movemento de existencias"
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_inventory.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The Inventory Adjustment is inconsistent with the Cycle Count:\n"
 "%(message)s"
 msgstr ""
+"O axuste de inventario é inconsistente co conteo cíclico:\n"
+"%(message)s"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_inventory.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "The adjustment should be done for all products in the location."
-msgstr ""
+msgstr "O axuste debe facerse para todos os produtos da localización."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_inventory.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The company of the adjustment does not match with the company in the cycle "
 "count."
-msgstr ""
+msgstr "A empresa do axuste non coincide coa empresa do conteo cíclico."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_inventory.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "The location in the inventory does not match with the cycle count."
-msgstr ""
+msgstr "A localización no inventario non coincide co conteo cíclico."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_move_line__theoretical_qty
+#, fuzzy
 msgid "Theoretical Quantity"
-msgstr ""
+msgstr "Cantidade teórica"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__turnover_inventory_value_threshold
+#, fuzzy
 msgid "Turnover Inventory Value Threshold"
-msgstr ""
+msgstr "Limiar do valor de inventario por rotación"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__rule_type
+#, fuzzy
 msgid "Type of rule"
-msgstr ""
+msgstr "Tipo de regra"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Value Turnover"
-msgstr ""
+msgstr "Rotación de valor"
 
 #. module: stock_cycle_count
 #: model:ir.model,name:stock_cycle_count.model_stock_warehouse
@@ -812,8 +934,9 @@ msgstr "Almacén"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__warehouse_ids
+#, fuzzy
 msgid "Warehouses where applied"
-msgstr ""
+msgstr "Almacéns onde se aplica"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count__website_message_ids
@@ -823,69 +946,76 @@ msgstr "Mensaxes sen ler"
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,help:stock_cycle_count.field_stock_cycle_count__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_rule_form_view
+#, fuzzy
 msgid ""
 "You can apply the cycle count rules in complete\n"
 "                        warehouses or specific zones. A zone it is\n"
 "                        understood as a location and all its children."
 msgstr ""
+"Pode aplicar regras de conteo cíclico en almacéns\n"
+"completos ou zonas específicas. Unha zona é unha localización\n"
+"e todas as súas localizacións fillas."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "You can only confirm cycle counts in state 'Planned'."
-msgstr ""
+msgstr "Só pode confirmar conteos cíclicos no estado 'Planificado'."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "You can only have one zero confirmation rule per warehouse."
-msgstr ""
+msgstr "Só pode ter unha regra de confirmación cero por almacén."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "You cannot define a negative or null number of counts per period."
-msgstr ""
+msgstr "Non pode definir un número de conteos negativo ou nulo por período."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "You cannot define a negative period."
-msgstr ""
+msgstr "Non pode definir un período negativo."
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Zero Confirmation"
-msgstr ""
+msgstr "Confirmación cero"
 
 #. module: stock_cycle_count
 #. odoo-python
 #: code:addons/stock_cycle_count/models/stock_cycle_count_rule.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Zero confirmation rules can only have one warehouse assigned."
-msgstr ""
+msgstr "As regras de confirmación cero só poden ter un almacén asignado."
 
 #. module: stock_cycle_count
 #: model:ir.model.fields,field_description:stock_cycle_count.field_stock_cycle_count_rule__location_ids
+#, fuzzy
 msgid "Zones where applied"
-msgstr ""
+msgstr "Zonas onde se aplica"
 
 #. module: stock_cycle_count
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_form_view
 #: model_terms:ir.ui.view,arch_db:stock_cycle_count.stock_cycle_count_rule_form_view
+#, fuzzy
 msgid "cycle counts test:"
-msgstr ""
+msgstr "proba de conteos cíclicos:"
 
 #, fuzzy
 #~ msgid "Number of unread messages"
