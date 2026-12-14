@@ -6,63 +6,76 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields.selection,name:stock_location_fill_state.selection__stock_location__fill_state__being_emptied
 #: model_terms:ir.ui.view,arch_db:stock_location_fill_state.stock_location_search_view
+#, fuzzy
 msgid "Being Emptied"
-msgstr ""
+msgstr "Baleirándose"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields.selection,name:stock_location_fill_state.selection__stock_location__fill_state__being_filled
 #: model_terms:ir.ui.view,arch_db:stock_location_fill_state.stock_location_search_view
+#, fuzzy
 msgid "Being Filled"
-msgstr ""
+msgstr "Enchéndose"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields,help:stock_location_fill_state.field_stock_location__exclude_from_fill_state_computation
+#, fuzzy
 msgid ""
 "Don't compute the fill state for this location. Checking this onintensively "
 "used locations can improve performances."
 msgstr ""
+"Non calcular o estado de ocupación desta localización. Marcar isto en "
+"localizacións de uso intensivo pode mellorar o rendemento."
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields.selection,name:stock_location_fill_state.selection__stock_location__fill_state__empty
 #: model_terms:ir.ui.view,arch_db:stock_location_fill_state.stock_location_search_view
+#, fuzzy
 msgid "Empty"
-msgstr ""
+msgstr "Baleiro"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields,field_description:stock_location_fill_state.field_stock_location__exclude_from_fill_state_computation
+#, fuzzy
 msgid "Exclude From Fill State Computation"
-msgstr ""
+msgstr "Excluír do cálculo do estado de ocupación"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields,field_description:stock_location_fill_state.field_stock_location__fill_state
 #: model_terms:ir.ui.view,arch_db:stock_location_fill_state.stock_location_form_view
+#, fuzzy
 msgid "Fill State"
-msgstr ""
+msgstr "Estado de ocupación"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields.selection,name:stock_location_fill_state.selection__stock_location__fill_state__filled
 #: model_terms:ir.ui.view,arch_db:stock_location_fill_state.stock_location_search_view
+#, fuzzy
 msgid "Filled"
-msgstr ""
+msgstr "Chea"
 
 #. module: stock_location_fill_state
 #: model:ir.model,name:stock_location_fill_state.model_stock_location
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: stock_location_fill_state
 #: model:ir.model.fields,help:stock_location_fill_state.field_stock_location__fill_state
+#, fuzzy
 msgid ""
 "This shows the location fill state.\n"
 "Possible values:\n"
@@ -71,3 +84,11 @@ msgid ""
 "[being_filled] The location is empty and an incoming move is in progress\n"
 "[being_emptied] The location is filled and the outgoing move(s) will empty the location"
 msgstr ""
+"Isto mostra o estado de ocupación da localización.\n"
+"Valores posibles:\n"
+"[empty] Localización baleira\n"
+"[filled] Localización ocupada\n"
+"[being_filled] A localización está baleira e hai un movemento de entrada en "
+"curso\n"
+"[being_emptied] A localización está ocupada e os movementos de saída "
+"baleirarán a localización"
