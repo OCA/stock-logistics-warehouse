@@ -2,6 +2,10 @@
   can be specified.
 - Select origin and destination locations and press "IMMEDIATE TRANSFER" or "PLANNED
   TRANSFER"
+- The operation type of the transfer is proposed from those locations: the one whose
+  default source and destination locations are the selected ones or their closest
+  parent locations. When no operation type matches both, it is proposed from the origin
+  location only. It can be changed before the transfer is created
 - Those lines can be edited. Move quantity can't be more than a max available quantity
 - Move doesn't care about the reservations and will move stuff anyway
 - If during your operation with the wizard the real quantity will change it will move
