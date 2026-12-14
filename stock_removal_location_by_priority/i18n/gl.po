@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 18:33+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,12 +14,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_removal_location_by_priority
 #: model:ir.model,name:stock_removal_location_by_priority.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: stock_removal_location_by_priority
 #: model:ir.model,name:stock_removal_location_by_priority.model_stock_location
@@ -36,31 +37,39 @@ msgstr "Quants"
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_quant__removal_priority
 #: model:res.groups,name:stock_removal_location_by_priority.group_removal_priority
+#, fuzzy
 msgid "Removal Priority"
-msgstr ""
+msgstr "Prioridade de retirada"
 
 #. module: stock_removal_location_by_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_res_config_settings__group_removal_priority
+#, fuzzy
 msgid ""
 "Removal priority that applies when the incoming dates are equal in both "
 "locations."
 msgstr ""
+"Prioridade de retirada que se aplica cando as datas de entrada son iguais "
+"nas dúas localizacións."
 
 #. module: stock_removal_location_by_priority
 #. odoo-python
 #: code:addons/stock_removal_location_by_priority/models/stock_quant.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Removal strategy %s not implemented."
-msgstr ""
+msgstr "Estratexia de saída %s non implementada."
 
 #. module: stock_removal_location_by_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_quant__removal_priority
+#, fuzzy
 msgid ""
 "This priority applies when removing stock and incoming dates are equal."
 msgstr ""
+"Esta prioridade aplícase cando as datas de retirada de existencias e de "
+"entrada son iguais."
 
 #. module: stock_removal_location_by_priority
 #: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
+#, fuzzy
 msgid "Use <i>Removal Priority</i> in Locations"
-msgstr ""
+msgstr "Utilice a <i>Prioridade de retirada</i> nas localizacións"
