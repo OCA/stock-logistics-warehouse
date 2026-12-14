@@ -6,484 +6,582 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "<div>     <b>Product qty.</b>: "
-msgstr ""
+msgstr "<div>     <b>Cantidade de produto</b>: "
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "<div>     <b>Product</b>: "
-msgstr ""
+msgstr "<div>     <b>Produto</b>: "
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "<div>     <b>Product</b>: %s"
-msgstr ""
+msgstr "<div>     <b>Produto</b>: %s"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "<p>Modified Order line data</p>"
-msgstr ""
+msgstr "<p>Datos da liña do pedido modificados</p>"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
+#, fuzzy
 msgid ""
 "A stock reservation will be created for the products\n"
 "                    of the selected quotation lines. If a validity date is specified,\n"
 "                    the reservation will be released once the date has passed.\n"
 "                    Lines in orange will not be fully reserved."
 msgstr ""
+"Crearase unha reserva de existencias para os produtos\n"
+"                    das liñas de orzamento seleccionadas. Se se especifica "
+"unha data de validez,\n"
+"                    a reserva liberarase unha vez transcorrida a data.\n"
+"                    As liñas en laranxa non se reservarán por completo."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order__all_lines_reserved
+#, fuzzy
 msgid "All Lines Reserved"
-msgstr ""
+msgstr "Todas as liñas reservadas"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields.selection,name:stock_reserve_sale.selection__res_company__sale_stock_reservation_policy__always
+#, fuzzy
 msgid "Always reserve the ordered quantity"
-msgstr ""
+msgstr "Reservar sempre a cantidade pedida"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__available_qty
+#, fuzzy
 msgid "Available Quantity"
-msgstr ""
+msgstr "Cantidade dispoñible"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order__is_stock_reservable
+#, fuzzy
 msgid "Can Have Stock Reservations"
-msgstr ""
+msgstr "Pode ter reservas de existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order_line__is_stock_reservable
+#, fuzzy
 msgid "Can be reserved"
-msgstr ""
+msgstr "Pode reservarse"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: stock_reserve_sale
 #: model:ir.actions.act_window,name:stock_reserve_sale.action_sale_stock_reserve_release
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid "Cancel All Reservations"
-msgstr ""
+msgstr "Cancelar reservas"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
+#, fuzzy
 msgid "Cancel all reservations"
-msgstr ""
+msgstr "Cancelar reservas"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid "Confirm Cancellation"
-msgstr ""
+msgstr "Confirmar a cancelación"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_sale_stock_reserve_release
+#, fuzzy
 msgid "Confirm Release of Stock Reservations"
-msgstr ""
+msgstr "Confirmar a liberación de reservas de existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__create_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__create_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__create_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__create_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid "Discard"
-msgstr ""
+msgstr "Descartar"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__display_name
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__display_name
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Group the stock reservations of each quotation and source\n"
 "                            location in a delivery transfer"
 msgstr ""
+"Agrupar as reservas de existencias de cada orzamento e localización\n"
+"                            de orixe nun traslado de entrega"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,help:stock_reserve_sale.field_res_company__sale_stock_reservation_picking
 #: model:ir.model.fields,help:stock_reserve_sale.field_res_config_settings__sale_stock_reservation_picking
+#, fuzzy
 msgid ""
 "Group the stock reservations of each quotation and source location in a "
 "delivery transfer."
 msgstr ""
+"Agrupar as reservas de existencias de cada orzamento e localización de orixe "
+"nun traslado de entrega."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order__has_stock_reservation
+#, fuzzy
 msgid "Has Stock Reservations"
-msgstr ""
+msgstr "Ten reservas de existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__id
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__id
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,help:stock_reserve_sale.field_sale_stock_reserve__date_validity
+#, fuzzy
 msgid ""
 "If a date is given, the reservations will be released at the end of the "
 "validity."
 msgstr ""
+"Se a data de validez está asignada, a reserva liberarase ao final desta."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order_line__is_readonly
+#, fuzzy
 msgid "Is Readonly"
-msgstr ""
+msgstr "É de só lectura"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve____last_update
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line____last_update
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__write_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__write_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__write_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__write_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__line_ids
+#, fuzzy
 msgid "Lines to Reserve"
-msgstr ""
+msgstr "Liñas para reservar"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,help:stock_reserve_sale.field_sale_stock_reserve__location_dest_id
+#, fuzzy
 msgid "Location where the system will reserve the products."
-msgstr ""
+msgstr "Localización onde o sistema vai reservar os produtos."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__note
+#, fuzzy
 msgid "Notes"
-msgstr ""
+msgstr "Notas"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/wizard/sale_stock_reserve_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Only %(available)s %(uom)s of %(product)s are available in %(location)s."
 msgstr ""
+"Só hai %(available)s %(uom)s de %(product)s dispoñibles en %(location)s."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__sale_line_id
+#, fuzzy
 msgid "Order Line"
-msgstr ""
+msgstr "Liña do pedido"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__product_uom_qty
+#, fuzzy
 msgid "Ordered Quantity"
-msgstr ""
+msgstr "Cantidade pedida"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/wizard/sale_stock_reserve_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Partial reservations are not allowed: reserve the whole ordered quantity of "
 "%(product)s or nothing."
 msgstr ""
+"Non se permiten reservas parciais: reserve toda a cantidade pedida de %"
+"(product)s ou nada."
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
+#, fuzzy
 msgid "Pre-book products from stock"
-msgstr ""
+msgstr "Pre-reservar produtos en existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.res_config_settings_view_form
+#, fuzzy
 msgid "Quantity reserved when reserving stock from quotations"
-msgstr ""
+msgstr "Cantidade reservada ao reservar existencias dos orzamentos"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__quantity
+#, fuzzy
 msgid "Quantity to Reserve"
-msgstr ""
+msgstr "Cantidade para reservar"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
+#, fuzzy
 msgid "Release Reservation"
-msgstr ""
+msgstr "Liberar"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
+#, fuzzy
 msgid "Release Stock Reservation"
-msgstr ""
+msgstr "Liberar reserva de existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__location_dest_id
+#, fuzzy
 msgid "Reservation Location"
-msgstr ""
+msgstr "Localización da reserva"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_res_company__sale_stock_reservation_picking
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_res_config_settings__sale_stock_reservation_picking
+#, fuzzy
 msgid "Reservation Transfers"
-msgstr ""
+msgstr "Traslados de reserva"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
+#, fuzzy
 msgid "Reserve"
-msgstr ""
+msgstr "Reserva"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
+#, fuzzy
 msgid "Reserve Stock"
-msgstr ""
+msgstr "Reservar existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.actions.act_window,name:stock_reserve_sale.action_sale_stock_reserve
+#, fuzzy
 msgid "Reserve Stock for Quotation Lines"
-msgstr ""
+msgstr "Reservar existencias para as liñas do pedido"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields.selection,name:stock_reserve_sale.selection__res_company__sale_stock_reservation_policy__full
+#, fuzzy
 msgid "Reserve only if the full quantity is available"
-msgstr ""
+msgstr "Reservar só se a cantidade completa está dispoñible"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields.selection,name:stock_reserve_sale.selection__res_company__sale_stock_reservation_policy__partial
+#, fuzzy
 msgid "Reserve the available quantity"
-msgstr ""
+msgstr "Reservar a cantidade dispoñible"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
+#, fuzzy
 msgid "Reserved"
-msgstr ""
+msgstr "Reservado"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_order_form_reserve
+#, fuzzy
 msgid "Reserves"
-msgstr ""
+msgstr "Reservas"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order__reserves_count
+#, fuzzy
 msgid "Reserves Count"
-msgstr ""
+msgstr "Reservado"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__sale_order_id
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_stock_reservation__sale_id
+#, fuzzy
 msgid "Sale Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Sale Order %(order_name)s has some reserved lines.\n"
 "Please unreserve these lines before deleting the order."
 msgstr ""
+"O pedido de venda %(order_name)s ten algunhas liñas reservadas.\n"
+"Libere estas liñas antes de eliminar o pedido."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_stock_reservation__sale_line_id
+#, fuzzy
 msgid "Sale Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_sale_stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_stock_picking__sale_reserve_id
+#, fuzzy
 msgid "Sale Stock Reserve"
-msgstr ""
+msgstr "Reserva de existencias de venda"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_sale_stock_reserve_line
+#, fuzzy
 msgid "Sale Stock Reserve Line"
-msgstr ""
+msgstr "Liña de reserva de existencias de venda"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale_order_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Sale order line [%(order_name)s] '%(line_name)s' has a related reservation.\n"
 "Please unreserve this line before deleting it."
 msgstr ""
+"A liña do pedido de venda [%(order_name)s] '%(line_name)s' ten unha reserva "
+"relacionada.\n"
+"Libere esta liña antes de eliminala."
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_stock_reservation_form
+#, fuzzy
 msgid "Sales"
-msgstr ""
+msgstr "Vendas"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_sale_order_line
+#, fuzzy
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale_order_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Several stock reservations are linked with the line. Impossible to adjust "
 "their quantity. Please release the reservation before changing the quantity."
 msgstr ""
+"Algunhas reservas de existencias están asociadas á liña. É imposible axustar "
+"a cantidade. Libere a reserva antes de cambiar a cantidade."
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__location_id
+#, fuzzy
 msgid "Source Location"
-msgstr ""
+msgstr "Localización de orixe"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__owner_id
+#, fuzzy
 msgid "Stock Owner"
-msgstr ""
+msgstr "Propietario"
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_stock_reservation
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order_line__reservation_ids
+#, fuzzy
 msgid "Stock Reservation"
-msgstr ""
+msgstr "Reserva de existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_res_company__sale_stock_reservation_policy
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_res_config_settings__sale_stock_reservation_policy
+#, fuzzy
 msgid "Stock Reservation Policy"
-msgstr ""
+msgstr "Política de reserva de existencias"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_order__stock_reservation_ids
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__reservation_ids
+#, fuzzy
 msgid "Stock Reservations"
-msgstr ""
+msgstr "Reservas de existencias"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid ""
 "The following stock reservations will be cancelled.\n"
 "                    Are you sure you want to proceed?"
 msgstr ""
+"As seguintes reservas de existencias cancelaranse.\n"
+"                    Seguro que quere continuar?"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/wizard/sale_stock_reserve_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The quantity to reserve of %(product)s must be between 0 and the ordered "
 "quantity."
 msgstr ""
+"A cantidade a reservar de %(product)s debe estar entre 0 e a cantidade "
+"pedida."
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/wizard/sale_stock_reserve.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "There is nothing to reserve. Set a quantity to reserve on at least one line."
 msgstr ""
+"Non hai nada que reservar. Estableza unha cantidade a reservar polo menos "
+"nunha liña."
 
 #. module: stock_reserve_sale
 #: model:ir.model,name:stock_reserve_sale.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__product_uom
+#, fuzzy
 msgid "Unit of Measure"
-msgstr ""
+msgstr "Unidade de medida"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid "UoM"
-msgstr ""
+msgstr "UdM"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__date_validity
+#, fuzzy
 msgid "Validity Date"
-msgstr ""
+msgstr "Data de validez"
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_stock_reservation_form
+#, fuzzy
 msgid "View Stock Picking"
-msgstr ""
+msgstr "Ver albará relacionado"
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__wizard_id
+#, fuzzy
 msgid "Wizard"
-msgstr ""
+msgstr "Asistente"
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/model/sale_order_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You cannot change the product or unit of measure of lines with a stock "
 "reservation. Release the reservation before changing the product."
 msgstr ""
+"Non pode cambiar o produto ou a unidade de medida das liñas cunha reserva de "
+"existencias. Libere a reserva antes de cambiar o produto."
 
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
+#, fuzzy
 msgid "or"
-msgstr ""
+msgstr "ou"
