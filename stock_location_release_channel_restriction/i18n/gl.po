@@ -1,0 +1,213 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_location_release_channel_restriction
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+
+#. module: stock_location_release_channel_restriction
+#: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_reset_release_channel_form_view
+msgid "Cancel"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__reset_family
+msgid ""
+"Check this in order to reset the blocking release channel on other locations"
+" from the same family."
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__current_release_channel_restriction_id
+msgid "Current Release Channel Restriction"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_move_line__has_location_destination_release_channel_restriction
+msgid "Has Location Destination Release Channel Restriction"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.view_location_search
+msgid "Has Release Channel Restriction"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__id
+msgid "ID"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__release_channel_restriction
+msgid ""
+"If 'same' is selected the system will prevent to put items of different "
+"release channels into the same location."
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__specific_release_channel_restriction
+msgid ""
+"If specified the restriction specified will apply to the current location "
+"and all its children"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model,name:stock_location_release_channel_restriction.model_stock_location
+msgid "Inventory Locations"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__location_ids
+msgid "Location"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__release_channel_restriction__mixed
+#: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__specific_release_channel_restriction__mixed
+msgid "Movements of different release channels are allowed into the location"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__release_channel_restriction__same
+#: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__specific_release_channel_restriction__same
+msgid ""
+"Only movements of the same release channel are allowed into the location"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__parent_release_channel_restriction
+msgid "Parent Location Release Channel Restriction"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model,name:stock_location_release_channel_restriction.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__release_channel_restriction
+msgid "Release Channel Restriction"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_form_view
+msgid "Release Channel Restrictions"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.actions.server,name:stock_location_release_channel_restriction.action_stock_location_reset_release_channel
+msgid "Remove Release Channel"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_reset_release_channel_form_view
+msgid "Reset"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__reset_family
+msgid "Reset Family"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#. odoo-python
+#: code:addons/stock_location_release_channel_restriction/models/stock_location.py:0
+#, python-format
+msgid "Reset Release Channel"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__specific_release_channel_restriction
+msgid "Specific Release Channel Restriction"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#. odoo-python
+#: code:addons/stock_location_release_channel_restriction/models/exception.py:0
+#, python-format
+msgid ""
+"The location %(location_name)s is already restricted to "
+"%(release_channel_name)s release channel and you try to modify it to "
+"%(incoming_channel_names)s."
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_form_view
+msgid "The location is restricted to"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__parent_release_channel_restriction
+msgid ""
+"This field is used to compute recursively the restriction parameter from "
+"parent hierarchy."
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__current_release_channel_restriction_id
+msgid ""
+"This is the current release channel that restrict this location for future "
+"incoming movements."
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_move_line__has_location_destination_release_channel_restriction
+msgid ""
+"This is used to easily check if the move line has a restriction for currrent"
+" destination location on release channel."
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#: model:ir.model,name:stock_location_release_channel_restriction.model_stock_location_reset_release_channel
+msgid "Wizard to reset Release Channel on Locations"
+msgstr ""
+
+#. module: stock_location_release_channel_restriction
+#. odoo-python
+#: code:addons/stock_location_release_channel_restriction/models/exception.py:0
+#, python-format
+msgid ""
+"You cannot move picking (%(picking_name)s) products to %(location_name)s. "
+"That location already has pending outgoing moves for "
+"%(release_channel_name)s release channel and/or pending incoming moves for "
+"%(incoming_channel_names)s."
+msgstr ""
