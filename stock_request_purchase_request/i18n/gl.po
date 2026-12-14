@@ -1,0 +1,89 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_request_purchase_request
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+
+#. module: stock_request_purchase_request
+#: model:ir.model,name:stock_request_purchase_request.model_purchase_request
+#: model_terms:ir.ui.view,arch_db:stock_request_purchase_request.stock_request_form_view
+msgid "Purchase Request"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_stock_request__purchase_request_count
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_stock_request_order__purchase_request_count
+msgid "Purchase Request Count"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model,name:stock_request_purchase_request.model_purchase_request_line
+msgid "Purchase Request Line"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_stock_request__purchase_request_line_ids
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_stock_request_order__purchase_request_line_ids
+msgid "Purchase Request Lines"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_stock_request__purchase_request_ids
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_stock_request_order__purchase_request_ids
+#: model_terms:ir.ui.view,arch_db:stock_request_purchase_request.stock_request_order_form_view
+msgid "Purchase Requests"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model,name:stock_request_purchase_request.model_stock_request
+msgid "Stock Request"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_purchase_request__stock_request_count
+msgid "Stock Request #"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model,name:stock_request_purchase_request.model_stock_request_order
+msgid "Stock Request Order"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_purchase_request__stock_request_ids
+#: model:ir.model.fields,field_description:stock_request_purchase_request.field_purchase_request_line__stock_request_ids
+#: model_terms:ir.ui.view,arch_db:stock_request_purchase_request.purchase_request_form_view
+msgid "Stock Requests"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#: model:ir.model,name:stock_request_purchase_request.model_stock_rule
+msgid "Stock Rule"
+msgstr ""
+
+#. module: stock_request_purchase_request
+#. odoo-python
+#: code:addons/stock_request_purchase_request/models/purchase_request_line.py:0
+#, python-format
+msgid ""
+"You cannot link a purchase request line to a stock request that belongs to "
+"another company."
+msgstr ""
+
+#. module: stock_request_purchase_request
+#. odoo-python
+#: code:addons/stock_request_purchase_request/models/stock_request.py:0
+#, python-format
+msgid ""
+"You have linked to a purchase request line that belongs to another company."
+msgstr ""
