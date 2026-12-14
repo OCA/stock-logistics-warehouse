@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 18:33+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,12 +14,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_location_product_restriction
 #: model:ir.model.fields,field_description:stock_location_product_restriction.field_stock_quant__being_filled_before_done_location_ids
+#, fuzzy
 msgid "Being Filled Before Done Location"
-msgstr ""
+msgstr "Localización en proceso de enchemento antes de finalizar"
 
 #. module: stock_location_product_restriction
 #: model:ir.model.fields,field_description:stock_location_product_restriction.field_stock_location__has_restriction_violation
@@ -62,8 +63,9 @@ msgstr "Restrición do produto"
 
 #. module: stock_location_product_restriction
 #: model:ir.model,name:stock_location_product_restriction.model_stock_quant
+#, fuzzy
 msgid "Quants"
-msgstr ""
+msgstr "Cantos"
 
 #. module: stock_location_product_restriction
 #: model:ir.model.fields,field_description:stock_location_product_restriction.field_stock_location__restriction_violation_message
@@ -82,28 +84,35 @@ msgstr "Restrición específica de produto"
 
 #. module: stock_location_product_restriction
 #: model:ir.model.fields,help:stock_location_product_restriction.field_stock_quant__being_filled_before_done_location_ids
+#, fuzzy
 msgid ""
 "Technical field to compute locations with their fill stateat 'Being Filled' "
 "before they'll be filled with an incoming move."
 msgstr ""
+"Campo técnico para calcular as localizacións co seu estado de ocupación en «"
+"Being Filled» antes de que se enchan cun movemento de entrada."
 
 #. module: stock_location_product_restriction
 #. odoo-python
 #: code:addons/stock_location_product_restriction/models/stock_quant.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The location %(location)s can only contain items of the same product. You "
 "plan to put different products into this location. (%(products)s)"
 msgstr ""
+"A localización %(location)s só pode conter artigos do mesmo produto. Está a "
+"planear poñer produtos diferentes nesta localización. (%(products)s)"
 
 #. module: stock_location_product_restriction
 #. odoo-python
 #: code:addons/stock_location_product_restriction/models/stock_location.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "This location should only contain items of the same product but it contains "
 "items of products %(products)s"
 msgstr ""
+"Esta localización só debería conter artigos do mesmo produto, pero contén "
+"artigos dos produtos %(products)s"
 
 #. module: stock_location_product_restriction
 #: model_terms:ir.ui.view,arch_db:stock_location_product_restriction.stock_location_search_view
@@ -113,9 +122,12 @@ msgstr "Con violación de restrición"
 #. module: stock_location_product_restriction
 #. odoo-python
 #: code:addons/stock_location_product_restriction/models/stock_quant.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You plan to add the product %(product)s into the location %(location)s but "
 "the location must only contain items of same product and already contains "
 "items of other product(s) (%(existing_products)s)."
 msgstr ""
+"Ten previsto engadir o produto %(product)s na localización %(location)s, "
+"pero a localización só debe conter artigos do mesmo produto e xa contén "
+"artigos doutros produtos (%(existing_products)s)."
