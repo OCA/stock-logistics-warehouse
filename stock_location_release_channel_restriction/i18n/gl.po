@@ -6,208 +6,263 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_location_release_channel_restriction
 #: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_reset_release_channel_form_view
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__reset_family
+#, fuzzy
 msgid ""
 "Check this in order to reset the blocking release channel on other locations"
 " from the same family."
 msgstr ""
+"Marque isto para restablecer o canal de saída bloqueante noutras "
+"localizacións da mesma familia."
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__current_release_channel_restriction_id
+#, fuzzy
 msgid "Current Release Channel Restriction"
-msgstr ""
+msgstr "Restrición actual do canal de saída"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_move_line__has_location_destination_release_channel_restriction
+#, fuzzy
 msgid "Has Location Destination Release Channel Restriction"
-msgstr ""
+msgstr "Ten restrición do canal de saída da localización de destino"
 
 #. module: stock_location_release_channel_restriction
 #: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.view_location_search
+#, fuzzy
 msgid "Has Release Channel Restriction"
-msgstr ""
+msgstr "Ten restrición do canal de saída"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__release_channel_restriction
+#, fuzzy
 msgid ""
 "If 'same' is selected the system will prevent to put items of different "
 "release channels into the same location."
 msgstr ""
+"Se se selecciona «same», o sistema impedirá poñer artigos de canais de saída "
+"diferentes na mesma localización."
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__specific_release_channel_restriction
+#, fuzzy
 msgid ""
 "If specified the restriction specified will apply to the current location "
 "and all its children"
 msgstr ""
+"Se se especifica, a restrición especificada aplicarase á localización actual "
+"e a todas as súas localizacións fillas"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model,name:stock_location_release_channel_restriction.model_stock_location
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__location_ids
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "Localización"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__release_channel_restriction__mixed
 #: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__specific_release_channel_restriction__mixed
+#, fuzzy
 msgid "Movements of different release channels are allowed into the location"
 msgstr ""
+"Permítese a entrada na localización de movementos de canles de lanzamento "
+"diferentes"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__release_channel_restriction__same
 #: model:ir.model.fields.selection,name:stock_location_release_channel_restriction.selection__stock_location__specific_release_channel_restriction__same
+#, fuzzy
 msgid ""
 "Only movements of the same release channel are allowed into the location"
 msgstr ""
+"Só se permite a entrada na localización de movementos da mesma canle de "
+"lanzamento"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__parent_release_channel_restriction
+#, fuzzy
 msgid "Parent Location Release Channel Restriction"
-msgstr ""
+msgstr "Restrición da canle de lanzamento da localización superior"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model,name:stock_location_release_channel_restriction.model_stock_move_line
+#, fuzzy
 msgid "Product Moves (Stock Move Line)"
-msgstr ""
+msgstr "Movementos de produto (liña de movemento de existencias)"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__release_channel_restriction
+#, fuzzy
 msgid "Release Channel Restriction"
-msgstr ""
+msgstr "Restrición da canle de lanzamento"
 
 #. module: stock_location_release_channel_restriction
 #: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_form_view
+#, fuzzy
 msgid "Release Channel Restrictions"
-msgstr ""
+msgstr "Restricións das canles de lanzamento"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.actions.server,name:stock_location_release_channel_restriction.action_stock_location_reset_release_channel
+#, fuzzy
 msgid "Remove Release Channel"
-msgstr ""
+msgstr "Retirar a canle de lanzamento"
 
 #. module: stock_location_release_channel_restriction
 #: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_reset_release_channel_form_view
+#, fuzzy
 msgid "Reset"
-msgstr ""
+msgstr "Restablecer"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location_reset_release_channel__reset_family
+#, fuzzy
 msgid "Reset Family"
-msgstr ""
+msgstr "Restablecer a familia"
 
 #. module: stock_location_release_channel_restriction
 #. odoo-python
 #: code:addons/stock_location_release_channel_restriction/models/stock_location.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Reset Release Channel"
-msgstr ""
+msgstr "Restablecer a canle de lanzamento"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,field_description:stock_location_release_channel_restriction.field_stock_location__specific_release_channel_restriction
+#, fuzzy
 msgid "Specific Release Channel Restriction"
-msgstr ""
+msgstr "Restrición específica da canle de lanzamento"
 
 #. module: stock_location_release_channel_restriction
 #. odoo-python
 #: code:addons/stock_location_release_channel_restriction/models/exception.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The location %(location_name)s is already restricted to "
 "%(release_channel_name)s release channel and you try to modify it to "
 "%(incoming_channel_names)s."
 msgstr ""
+"A localización %(location_name)s xa está restrinxida á canle de lanzamento %"
+"(release_channel_name)s e tentou modificala a %(incoming_channel_names)s."
 
 #. module: stock_location_release_channel_restriction
 #: model_terms:ir.ui.view,arch_db:stock_location_release_channel_restriction.stock_location_form_view
+#, fuzzy
 msgid "The location is restricted to"
-msgstr ""
+msgstr "A localización está restrinxida a"
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__parent_release_channel_restriction
+#, fuzzy
 msgid ""
 "This field is used to compute recursively the restriction parameter from "
 "parent hierarchy."
 msgstr ""
+"Este campo emprégase para calcular de forma recursiva o parámetro de "
+"restrición desde a xerarquía superior."
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_location__current_release_channel_restriction_id
+#, fuzzy
 msgid ""
 "This is the current release channel that restrict this location for future "
 "incoming movements."
 msgstr ""
+"Esta é a canle de lanzamento actual que restrinxe esta localización para "
+"futuros movementos de entrada."
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model.fields,help:stock_location_release_channel_restriction.field_stock_move_line__has_location_destination_release_channel_restriction
+#, fuzzy
 msgid ""
 "This is used to easily check if the move line has a restriction for currrent"
 " destination location on release channel."
 msgstr ""
+"Isto emprégase para comprobar facilmente se a liña de movemento ten unha "
+"restrición para a localización de destino actual na canle de lanzamento."
 
 #. module: stock_location_release_channel_restriction
 #: model:ir.model,name:stock_location_release_channel_restriction.model_stock_location_reset_release_channel
+#, fuzzy
 msgid "Wizard to reset Release Channel on Locations"
-msgstr ""
+msgstr "Asistente para restablecer a canle de lanzamento nas localizacións"
 
 #. module: stock_location_release_channel_restriction
 #. odoo-python
 #: code:addons/stock_location_release_channel_restriction/models/exception.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You cannot move picking (%(picking_name)s) products to %(location_name)s. "
 "That location already has pending outgoing moves for "
 "%(release_channel_name)s release channel and/or pending incoming moves for "
 "%(incoming_channel_names)s."
 msgstr ""
+"Non pode mover os produtos do albará (%(picking_name)s) a %(location_name)s. "
+"Esa localización xa ten movementos de saída pendentes para a canle de "
+"lanzamento %(release_channel_name)s e/ou movementos de entrada pendentes "
+"para %(incoming_channel_names)s."
