@@ -6,160 +6,191 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_exception
 #: model_terms:ir.ui.view,arch_db:stock_exception.view_picking_form
+#, fuzzy
 msgid "<strong>There are exceptions blocking this stock picking:</strong>"
-msgstr ""
+msgstr "<strong>Hai excepcións que bloquean este albará:</strong>"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_exception_rule__model
+#, fuzzy
 msgid "Apply on"
-msgstr ""
+msgstr "Aplicar en"
 
 #. module: stock_exception
 #: model_terms:ir.ui.view,arch_db:stock_exception.view_picking_internal_search
+#, fuzzy
 msgid "Blocked in Draft"
-msgstr ""
+msgstr "Bloqueado en borrador"
 
 #. module: stock_exception
 #: model_terms:ir.ui.view,arch_db:stock_exception.view_picking_form
+#, fuzzy
 msgid ""
 "Click here to be able to confirm this stock picking regardless of the "
 "exceptions."
 msgstr ""
+"Prema aquí para poder confirmar este albará independentemente das excepcións."
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_exception
 #: model:exception.rule,name:stock_exception.sm_excep_product_uom_qty_check
+#, fuzzy
 msgid "Demand Quantity not positive"
-msgstr ""
+msgstr "Cantidade demandada non positiva"
 
 #. module: stock_exception
 #: model:exception.rule,description:stock_exception.sm_excep_product_uom_qty_check
+#, fuzzy
 msgid "Demand quantity must be positive"
-msgstr ""
+msgstr "A cantidade demandada debe ser positiva"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_exception
 #: model:ir.model,name:stock_exception.model_exception_rule
+#, fuzzy
 msgid "Exception Rule"
-msgstr ""
+msgstr "Regra de excepción"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_picking__exception_ids
+#, fuzzy
 msgid "Exceptions"
-msgstr ""
+msgstr "Excepcións"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_picking__exceptions_summary
+#, fuzzy
 msgid "Exceptions Summary"
-msgstr ""
+msgstr "Resumo de excepcións"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__exception_ids
+#, fuzzy
 msgid "Exceptions to resolve"
-msgstr ""
+msgstr "Excepcións por resolver"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__ignore
 #: model:ir.model.fields,field_description:stock_exception.field_stock_move__ignore_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_picking__ignore_exception
 #: model_terms:ir.ui.view,arch_db:stock_exception.view_picking_form
+#, fuzzy
 msgid "Ignore Exceptions"
-msgstr ""
+msgstr "Ignorar excepcións"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_picking__main_exception_id
+#, fuzzy
 msgid "Main Exception"
-msgstr ""
+msgstr "Excepción principal"
 
 #. module: stock_exception
 #: model:exception.rule,description:stock_exception.sp_excep_no_partner
 #: model:exception.rule,name:stock_exception.sp_excep_no_partner
+#, fuzzy
 msgid "No Partner"
-msgstr ""
+msgstr "Sen socio"
 
 #. module: stock_exception
 #: model:ir.actions.act_window,name:stock_exception.action_stock_exception_confirm
+#, fuzzy
 msgid "Outstanding exceptions to manage"
-msgstr ""
+msgstr "Excepcións pendentes de xestión"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_exception_rule__picking_ids
+#, fuzzy
 msgid "Pickings"
-msgstr ""
+msgstr "Albarás"
 
 #. module: stock_exception
 #: model:ir.actions.act_window,name:stock_exception.action_stock_test_tree
 #: model:ir.ui.menu,name:stock_exception.menu_stock_test
+#, fuzzy
 msgid "Stock Exception Rules"
-msgstr ""
+msgstr "Regras de excepción de existencias"
 
 #. module: stock_exception
 #: model:ir.model,name:stock_exception.model_stock_move
 #: model:ir.model.fields.selection,name:stock_exception.selection__exception_rule__model__stock_move
+#, fuzzy
 msgid "Stock Move"
-msgstr ""
+msgstr "Movemento de existencias"
 
 #. module: stock_exception
 #: model:ir.model.fields,field_description:stock_exception.field_stock_exception_confirm__related_model_id
 #: model:ir.model.fields.selection,name:stock_exception.selection__exception_rule__model__stock_picking
+#, fuzzy
 msgid "Stock Picking"
-msgstr ""
+msgstr "Albará"
 
 #. module: stock_exception
 #: model:ir.model,name:stock_exception.model_stock_exception_confirm
+#, fuzzy
 msgid "Stock exception wizard"
-msgstr ""
+msgstr "Asistente de excepción de existencias"
 
 #. module: stock_exception
 #: model:ir.actions.server,name:stock_exception.ir_cron_test_stock_picking_except_ir_actions_server
 #: model:ir.cron,cron_name:stock_exception.ir_cron_test_stock_picking_except
+#, fuzzy
 msgid "Stock: Test Draft Pickings Exception"
-msgstr ""
+msgstr "Existencias: probar excepción de albarás en borrador"
 
 #. module: stock_exception
 #: model:ir.model,name:stock_exception.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
