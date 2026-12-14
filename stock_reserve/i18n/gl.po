@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-07-28 02:58+0000\n"
-"PO-Revision-Date: 2026-05-23 04:28+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_product_product__reservation_count
@@ -120,18 +120,21 @@ msgstr ""
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__product_packaging_qty
+#, fuzzy
 msgid "Amount of product packagings demanded."
-msgstr ""
+msgstr "Cantidade de envases solicitados."
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__product_packaging_qty_done
+#, fuzzy
 msgid "Amount of product packagings done."
-msgstr ""
+msgstr "Cantidade de envases feitos."
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__analytic_distribution
+#, fuzzy
 msgid "Analytic"
-msgstr ""
+msgstr "Analítico"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__analytic_account_line_id
@@ -140,13 +143,15 @@ msgstr "Liña de conta analítica"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__analytic_distribution_search
+#, fuzzy
 msgid "Analytic Distribution Search"
-msgstr ""
+msgstr "Busca de distribución analítica"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__analytic_precision
+#, fuzzy
 msgid "Analytic Precision"
-msgstr ""
+msgstr "Precisión analítica"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__ordered_available_to_promise_qty
@@ -168,8 +173,9 @@ msgstr ""
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__bom_line_id
+#, fuzzy
 msgid "BoM Line"
-msgstr ""
+msgstr "Liña de LdM"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__procure_method
@@ -189,13 +195,15 @@ msgstr ""
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__byproduct_id
+#, fuzzy
 msgid "By-product line that generated the move in a manufacturing order"
-msgstr ""
+msgstr "Liña de subprodutos que xerou o movemento nunha orde de fabricación"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__byproduct_id
+#, fuzzy
 msgid "By-products"
-msgstr ""
+msgstr "Subprodutos"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_uom_category_id
@@ -237,8 +245,9 @@ msgstr "Confirmado"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__consume_unbuild_id
+#, fuzzy
 msgid "Consumed Disassembly Order"
-msgstr ""
+msgstr "Orde de desmontaxe consumida"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__product_uom_category_id
@@ -251,23 +260,27 @@ msgstr ""
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__cost_share
+#, fuzzy
 msgid "Cost Share (%)"
-msgstr ""
+msgstr "Reparto de custos (%)"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__created_production_id
+#, fuzzy
 msgid "Created Production Order"
-msgstr ""
+msgstr "Orde de produción creada"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__created_purchase_line_id
+#, fuzzy
 msgid "Created Purchase Order Line"
-msgstr ""
+msgstr "Liña de pedido de compra creada"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__created_purchase_request_line_id
+#, fuzzy
 msgid "Created Purchase Request Line"
-msgstr ""
+msgstr "Liña de solicitude de compra creada"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__create_uid
@@ -281,6 +294,7 @@ msgstr "Creado en"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__product_qty_available
+#, fuzzy
 msgid ""
 "Current quantity of products.\n"
 "In a context with a single Stock Location, this includes goods stored at "
@@ -292,6 +306,13 @@ msgid ""
 "Otherwise, this includes goods stored in any Stock Location with 'internal' "
 "type."
 msgstr ""
+"Cantidade actual dos produtos.\n"
+"Nun contexto dunha soa localización de existencias, isto inclúe os bens "
+"almacenados nesta localización, ou calquera das súas fillas.\n"
+"Nun contexto dun só almacén, isto inclúe os bens almacenados na localización "
+"de existencias dese almacén, ou calquera das súas fillas.\n"
+"En calquera outro caso, isto inclúe os bens almacenados en calquera "
+"localización de existencias de tipo 'Interna'."
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__date_deadline
@@ -379,8 +400,9 @@ msgstr "Detalles visibles"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__unbuild_id
+#, fuzzy
 msgid "Disassembly Order"
-msgstr ""
+msgstr "Orde de desmontaxe"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__display_assign_serial
@@ -399,8 +421,9 @@ msgstr "Nome mostrado"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__is_done
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "Feito"
 
 #. module: stock_reserve
 #: model_terms:ir.ui.view,arch_db:stock_reserve.view_stock_reservation_search
@@ -414,8 +437,9 @@ msgstr "Asegure a rastrexabilidade dun produto almacenable no seu almacén."
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__order_finished_lot_id
+#, fuzzy
 msgid "Finished Lot/Serial Number"
-msgstr ""
+msgstr "Número de lote/serie terminado"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__next_serial
@@ -429,6 +453,7 @@ msgstr "Previsión de dispoñibilidade"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__product_virtual_available
+#, fuzzy
 msgid ""
 "Forecast quantity (computed as Quantity On Hand - Outgoing + Incoming)\n"
 "In a context with a single Stock Location, this includes goods stored in "
@@ -438,6 +463,13 @@ msgid ""
 "Otherwise, this includes goods stored in any Stock Location with 'internal' "
 "type."
 msgstr ""
+"Cantidade prevista (calculada como existencias reais - saíntes + entrantes)\n"
+"Nun contexto dunha única localización de existencias, isto inclúe os artigos "
+"que se almacenan nesta localización ou calquera localización filla.\n"
+"Nun contexto dun único almacén, isto inclúe os artigos que se almacenan na "
+"localización de existencias dese almacén ou calquera almacén fillo.\n"
+"En calquera outro caso, isto inclúe os artigos que se almacenan en calquera "
+"localización de existencias de tipo 'Interna'."
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__forecast_expected_date
@@ -494,8 +526,9 @@ msgstr "Se está marcado, poderá seleccionar paquetes completos para mover"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__ignore_exception
+#, fuzzy
 msgid "Ignore Exceptions"
-msgstr ""
+msgstr "Ignorar excepcións"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__from_immediate_transfer
@@ -509,8 +542,9 @@ msgstr "Inventario"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__inventory_justification_ids
+#, fuzzy
 msgid "Inventory justifications"
-msgstr ""
+msgstr "Xustificacións de inventario"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__is_locked
@@ -529,13 +563,15 @@ msgstr "É a cantidade realizada editable"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__inventory_justification_ids
+#, fuzzy
 msgid "Justifications"
-msgstr ""
+msgstr "Xustificacións"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__description_bom_line
+#, fuzzy
 msgid "Kit"
-msgstr ""
+msgstr "Kit"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation____last_update
@@ -564,8 +600,9 @@ msgstr "Localizacións"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__manual_consumption
+#, fuzzy
 msgid "Manual Consumption"
-msgstr ""
+msgstr "Consumo manual"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__picking_type_entire_packs
@@ -625,8 +662,9 @@ msgstr "Número de SN"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__operation_id
+#, fuzzy
 msgid "Operation To Consume"
-msgstr ""
+msgstr "Operación a consumir"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__picking_type_id
@@ -635,8 +673,9 @@ msgstr "Tipo de operación"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__allowed_operation_ids
+#, fuzzy
 msgid "Operations"
-msgstr ""
+msgstr "Operacións"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__partner_id
@@ -709,13 +748,15 @@ msgstr "Parte dun movemento entre localizacións"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_packaging_qty
+#, fuzzy
 msgid "Pkgs. Demand"
-msgstr ""
+msgstr "Env. solicitados"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_packaging_qty_done
+#, fuzzy
 msgid "Pkgs. Done"
-msgstr ""
+msgstr "Env. feitos"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__route_ids
@@ -751,13 +792,15 @@ msgstr "Produto"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_virtual_available
+#, fuzzy
 msgid "Product Forecasted Quantity"
-msgstr ""
+msgstr "Cantidade prognosticada de produto"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_qty_available
+#, fuzzy
 msgid "Product On Hand Quantity"
-msgstr ""
+msgstr "Cantidade dispoñible do produto"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_tmpl_id
@@ -786,13 +829,15 @@ msgstr "Produto con Seguimento"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__raw_material_production_id
+#, fuzzy
 msgid "Production Order for components"
-msgstr ""
+msgstr "Orde de produción para compoñentes"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__production_id
+#, fuzzy
 msgid "Production Order for finished products"
-msgstr ""
+msgstr "Orde de fabricación de produtos terminados"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__propagate_cancel
@@ -801,18 +846,21 @@ msgstr "Propagar cancelación e división"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__purchase_line_id
+#, fuzzy
 msgid "Purchase Order Line"
-msgstr ""
+msgstr "Liña de pedido de compra"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__purchase_request_allocation_ids
+#, fuzzy
 msgid "Purchase Request Allocation"
-msgstr ""
+msgstr "Asignación de solicitude de compra"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__purchase_request_ids
+#, fuzzy
 msgid "Purchase Requests"
-msgstr ""
+msgstr "Solicitudes de compra"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_qty_by_packaging_display
@@ -845,8 +893,9 @@ msgstr "Cantidade reservada"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__should_consume_qty
+#, fuzzy
 msgid "Quantity To Consume"
-msgstr ""
+msgstr "Cantidade a consumir"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__availability
@@ -927,8 +976,9 @@ msgstr "Reservado"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__sale_line_id
+#, fuzzy
 msgid "Sale Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__date
@@ -995,13 +1045,15 @@ msgstr "Estado"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__allocation_ids
+#, fuzzy
 msgid "Stock Request Allocation"
-msgstr ""
+msgstr "Asignación de solicitudes de existencias"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__stock_request_ids
+#, fuzzy
 msgid "Stock Requests"
-msgstr ""
+msgstr "Solicitudes de existencias"
 
 #. module: stock_reserve
 #: model:ir.model,name:stock_reserve.model_stock_reservation
@@ -1042,10 +1094,13 @@ msgstr "Método de subministración"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__cost_share
+#, fuzzy
 msgid ""
 "The percentage of the final production cost for this by-product. The total "
 "of all by-products' cost share must be smaller or equal to 100."
 msgstr ""
+"A porcentaxe do custo de produción final para este subproduto. O total da "
+"repartición de custos dos subprodutos debe ser menor ou igual a 100."
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__rule_id
@@ -1109,8 +1164,9 @@ msgstr "Tipo de operación"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__unit_factor
+#, fuzzy
 msgid "Unit Factor"
-msgstr ""
+msgstr "Factor unitario"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__price_unit
@@ -1139,8 +1195,9 @@ msgstr "Actualizar as cantidades en SO/PO"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__use_expiration_date
+#, fuzzy
 msgid "Use Expiration Date"
-msgstr ""
+msgstr "Usar data de caducidade"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__date_validity
@@ -1169,25 +1226,34 @@ msgstr "Almacén"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__weight
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "Peso"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__manual_consumption
+#, fuzzy
 msgid ""
 "When activated, then the registration of consumption for that component is "
 "recorded manually exclusively.\n"
 "If not activated, and any of the components consumption is edited manually "
 "on the manufacturing order, Odoo assumes manual consumption also."
 msgstr ""
+"Cando está activado, o rexistro do consumo dese compoñente realízase "
+"exclusivamente de forma manual.\n"
+"Se non está activado, e se edita manualmente o consumo de calquera dos "
+"compoñentes na orde de fabricación, Odoo asume que o consumo tamén é manual."
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__use_expiration_date
+#, fuzzy
 msgid ""
 "When this box is ticked, you have the possibility to specify dates to manage "
 "product expiration, on the product and on the corresponding lot/serial "
 "numbers"
 msgstr ""
+"Cando se marca esta caixa pode especificar datas para xestionar a caducidade "
+"dun produto, xa sexa no produto ou nos números de lote/serie."
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__additional
@@ -1201,8 +1267,9 @@ msgstr "Se este movemento é parte de movemento de localizacións de existencias
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__workorder_id
+#, fuzzy
 msgid "Work Order To Consume"
-msgstr ""
+msgstr "Orde de traballo a consumir"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__warehouse_id
