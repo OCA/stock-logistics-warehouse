@@ -6,162 +6,198 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,name:stock_lot_condition.condition_acceptable
+#, fuzzy
 msgid "Acceptable"
-msgstr ""
+msgstr "Aceptable"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: stock_lot_condition
 #: model_terms:ir.ui.view,arch_db:stock_lot_condition.stock_lot_condition_view_form
 #: model_terms:ir.ui.view,arch_db:stock_lot_condition.stock_lot_condition_view_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,name:stock_lot_condition.condition_as_new
+#, fuzzy
 msgid "As new"
-msgstr ""
+msgstr "Como novo"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__color
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "Cor"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot__condition_id
 #: model_terms:ir.ui.view,arch_db:stock_lot_condition.search_product_lot_filter
+#, fuzzy
 msgid "Condition"
-msgstr ""
+msgstr "Condición"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot__condition_note
+#, fuzzy
 msgid "Condition Note"
-msgstr ""
+msgstr "Nota da condición"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot__condition_required_note
+#, fuzzy
 msgid "Condition Required Note"
-msgstr ""
+msgstr "Nota obrigatoria da condición"
 
 #. module: stock_lot_condition
 #: model:ir.actions.act_window,name:stock_lot_condition.stock_lot_condition_action
+#, fuzzy
 msgid "Conditions"
-msgstr ""
+msgstr "Condicións"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,name:stock_lot_condition.condition_good
+#, fuzzy
 msgid "Good"
-msgstr ""
+msgstr "Bo"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,help:stock_lot_condition.field_stock_lot_condition__required_note
+#, fuzzy
 msgid ""
 "If this box is checked, it will be mandatory to indicate a text for this "
 "condition in lots."
 msgstr ""
+"Se esta caixa está marcada, será necesario indicar un texto para a condición "
+"nos lotes."
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_lot_condition
 #: model:ir.ui.menu,name:stock_lot_condition.menu_stock_lot_condition
+#, fuzzy
 msgid "Lot conditions"
-msgstr ""
+msgstr "Condicións de lote"
 
 #. module: stock_lot_condition
 #: model:ir.model,name:stock_lot_condition.model_stock_lot
+#, fuzzy
 msgid "Lot/Serial"
-msgstr ""
+msgstr "Lote/serie"
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,description:stock_lot_condition.condition_acceptable
+#, fuzzy
 msgid ""
 "May have cosmetic imperfections, scratches, dents, etc., but is still "
 "functional."
 msgstr ""
+"Pode ter imperfeccións estéticas, arañazos, abolladuras, etc., pero segue "
+"sendo funcional."
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,description:stock_lot_condition.condition_very_good
+#, fuzzy
 msgid "Minimal use, with minor cosmetic signs."
-msgstr ""
+msgstr "Uso mínimo, con pequenos signos estéticos."
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__required_note
+#, fuzzy
 msgid "Required note?"
-msgstr ""
+msgstr "Require nota?"
 
 #. module: stock_lot_condition
 #: model:ir.model.fields,field_description:stock_lot_condition.field_stock_lot_condition__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: stock_lot_condition
 #: model:ir.model,name:stock_lot_condition.model_stock_lot_condition
+#, fuzzy
 msgid "Stock Lot Condition"
-msgstr ""
+msgstr "Condición do lote de existencias"
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,description:stock_lot_condition.condition_as_new
+#, fuzzy
 msgid ""
 "The item is intact and works perfectly, but the packaging may be damaged."
 msgstr ""
+"O artigo está intacto e funciona perfectamente, o embalaxe pode estar danado."
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,name:stock_lot_condition.condition_very_good
+#, fuzzy
 msgid "Very good"
-msgstr ""
+msgstr "Moi bo"
 
 #. module: stock_lot_condition
 #: model:stock.lot.condition,description:stock_lot_condition.condition_good
+#, fuzzy
 msgid "Works perfectly, but with visible wear from normal use."
-msgstr ""
+msgstr "Funciona perfectamente, pero con desgaste visible do uso normal."
