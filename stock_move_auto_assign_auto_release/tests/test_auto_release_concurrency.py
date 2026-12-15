@@ -25,6 +25,13 @@ class TestAutoReleaseConcurrency(PromiseReleaseCommonCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+        cls.env = cls.env(
+            context=dict(
+                cls.env.context,
+                tracking_disable=True,
+                test_queue_job_no_delay=True,
+            )
+        )
         cls.wh.delivery_route_id.available_to_promise_defer_pull = True
         cls.shipping1 = cls._out_picking(
             cls._create_picking_chain(
