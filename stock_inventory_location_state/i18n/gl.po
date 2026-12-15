@@ -6,164 +6,199 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_inventory_location_state
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_inventory_group_form
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Locations</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Localizacións</span>"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields.selection,name:stock_inventory_location_state.selection__stock_inventory_location__state__done
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_search
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_tree
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "Feito"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__inventory_id
+#, fuzzy
 msgid "Inventory"
-msgstr ""
+msgstr "Inventario"
 
 #. module: stock_inventory_location_state
 #: model:ir.model,name:stock_inventory_location_state.model_stock_inventory
+#, fuzzy
 msgid "Inventory Adjustment Group"
-msgstr ""
+msgstr "Grupo de axuste de inventario"
 
 #. module: stock_inventory_location_state
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_tree
+#, fuzzy
 msgid "Inventory Lines"
-msgstr ""
+msgstr "Liñas de inventario"
 
 #. module: stock_inventory_location_state
 #. odoo-python
 #: code:addons/stock_inventory_location_state/models/stock_inventory.py:0
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.constraint,message:stock_inventory_location_state.constraint_stock_inventory_location_inventory_location_unique
+#, fuzzy
 msgid "Inventory location must be unique per inventory."
-msgstr ""
+msgstr "A localización do inventario debe ser única por inventario."
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__location_id
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "Localización"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory__done_location_count
+#, fuzzy
 msgid "Number of Done Sub-Locations"
-msgstr ""
+msgstr "Número de sublocalizacións feitas"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory__remaining_location_count
+#, fuzzy
 msgid "Number of Remaining Sub-Locations"
-msgstr ""
+msgstr "Número de sublocalizacións restantes"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory__location_count
+#, fuzzy
 msgid "Number of Sub-Locations"
-msgstr ""
+msgstr "Número de sublocalizacións"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields.selection,name:stock_inventory_location_state.selection__stock_inventory_location__state__pending
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_search
+#, fuzzy
 msgid "Pending"
-msgstr ""
+msgstr "Pendente"
 
 #. module: stock_inventory_location_state
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_tree
+#, fuzzy
 msgid "Re-open"
-msgstr ""
+msgstr "Reabrir"
 
 #. module: stock_inventory_location_state
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_tree
+#, fuzzy
 msgid "Start"
-msgstr ""
+msgstr "Iniciar"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields.selection,name:stock_inventory_location_state.selection__stock_inventory_location__state__started
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_search
+#, fuzzy
 msgid "Started"
-msgstr ""
+msgstr "Iniciado"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory_location__state
 #: model_terms:ir.ui.view,arch_db:stock_inventory_location_state.view_stock_inventory_location_search
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: stock_inventory_location_state
 #: model:ir.model,name:stock_inventory_location_state.model_stock_inventory_location
+#, fuzzy
 msgid "Stock Inventory Location"
-msgstr ""
+msgstr "Localización do inventario de existencias"
 
 #. module: stock_inventory_location_state
 #: model:ir.model.fields,field_description:stock_inventory_location_state.field_stock_inventory__sub_location_ids
+#, fuzzy
 msgid "Sub-Locations"
-msgstr ""
+msgstr "Sublocalizacións"
 
 #. module: stock_inventory_location_state
 #. odoo-python
 #: code:addons/stock_inventory_location_state/models/stock_inventory.py:0
+#, fuzzy
 msgid ""
 "The following locations have not been inventoried yet:\n"
 "%(locations)s\n"
 "You must finalize the corresponding sub-locations."
 msgstr ""
+"As seguintes localizacións aínda non foron inventariadas:\n"
+"%(locations)s\n"
+"Debe finalizar as sublocalizacións correspondentes."
 
 #. module: stock_inventory_location_state
 #. odoo-python
 #: code:addons/stock_inventory_location_state/models/stock_inventory_location.py:0
+#, fuzzy
 msgid "Unable to re-open: inventory %(name)s has been validated."
-msgstr ""
+msgstr "Non se pode reabrir: o inventario %(name)s foi validado."
 
 #. module: stock_inventory_location_state
 #. odoo-python
 #: code:addons/stock_inventory_location_state/models/stock_inventory_location.py:0
+#, fuzzy
 msgid "Unable to start inventory of location %(name)s: it isn't pending."
 msgstr ""
+"Non se pode iniciar o inventario da localización %(name)s: non está pendente."
 
 #. module: stock_inventory_location_state
 #. odoo-python
 #: code:addons/stock_inventory_location_state/models/stock_inventory_location.py:0
+#, fuzzy
 msgid ""
 "Unable to validate inventory of location %(name)s: it hasn't been started."
 msgstr ""
+"Non se pode validar o inventario da localización %(name)s: non se iniciou."
