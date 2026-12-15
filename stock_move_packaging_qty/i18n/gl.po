@@ -6,13 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_move_packaging_qty
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_operations
@@ -26,23 +28,26 @@ msgstr ""
 
 #. module: stock_move_packaging_qty
 #: model:ir.model.fields,field_description:stock_move_packaging_qty.field_stock_picking_type__automatic_done_packaging_calculation
+#, fuzzy
 msgid "Automatically Calculate Done Packaging Quantity"
-msgstr ""
+msgstr "Calcular automaticamente a cantidade de envases feitos"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model.fields,field_description:stock_move_packaging_qty.field_stock_move__product_packaging_quantity
 #: model:ir.model.fields,field_description:stock_move_packaging_qty.field_stock_move_line__product_packaging_quantity
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Done Packaging Quantity"
-msgstr ""
+msgstr "Cantidade de embalaxes feitas"
 
 #. module: stock_move_packaging_qty
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_move_line_tree_detailed
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_picking_move_tree
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_detailed_operation_tree
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Done Pkg."
-msgstr ""
+msgstr "Env. feitos"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model.fields,field_description:stock_move_packaging_qty.field_stock_move_line__product_packaging_id
@@ -51,51 +56,65 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_picking_move_tree
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_detailed_operation_tree
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Packaging"
-msgstr ""
+msgstr "Embalaxe"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model,name:stock_move_packaging_qty.model_stock_picking_type
+#, fuzzy
 msgid "Picking Type"
-msgstr ""
+msgstr "Tipo de albará"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model,name:stock_move_packaging_qty.model_stock_move_line
+#, fuzzy
 msgid "Product Moves (Stock Move Line)"
-msgstr ""
+msgstr "Movementos de produto (liña de movemento de existencias)"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model.fields,help:stock_move_packaging_qty.field_stock_move_line__product_packaging_quantity
+#, fuzzy
 msgid "Quantity done in Product Packaging"
-msgstr ""
+msgstr "Cantidade feita en envase de produto"
 
 #. module: stock_move_packaging_qty
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Reserved Packaging Quantity"
-msgstr ""
+msgstr "Cantidade de embalaxes reservadas"
 
 #. module: stock_move_packaging_qty
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_detailed_operation_tree
 #: model_terms:ir.ui.view,arch_db:stock_move_packaging_qty.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Reserved Pkg."
-msgstr ""
+msgstr "Env. reservados"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model,name:stock_move_packaging_qty.model_stock_move
+#, fuzzy
 msgid "Stock Move"
-msgstr ""
+msgstr "Movemento de existencias"
 
 #. module: stock_move_packaging_qty
 #: model:ir.model.fields,help:stock_move_packaging_qty.field_stock_picking_type__automatic_done_packaging_calculation
+#, fuzzy
 msgid ""
 "The system calculates Done Packaging Automatically on Stock Move Lines.\n"
 "Disable this to prevent automatic calculation."
 msgstr ""
+"O sistema calcula automaticamente os envases feitos nas liñas de movemento "
+"de existencias.\n"
+"Desactive esta opción para evitar o cálculo automático."
 
 #. module: stock_move_packaging_qty
 #. odoo-python
 #: code:addons/stock_move_packaging_qty/models/stock_move.py:0
+#, fuzzy
 msgid ""
 "There are %d move lines involved. Please set their product packaging done "
 "qty directly."
 msgstr ""
+"Hai %d liñas de movemento implicadas. Configure directamente a súa cantidade "
+"de envases feitos."
