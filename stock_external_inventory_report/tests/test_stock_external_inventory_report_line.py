@@ -251,6 +251,66 @@ class TestStockExternalInventoryReportLine(InventoryReportCommon):
         self.assertTrue(move)
         self.assertEqual(move.quantity, 5.0)
 
+    def test_apply_stock_overwrite_applies_the_delta_on_the_current_stock(self):
+        """The delta of the line is applied on the stock at the time of the apply."""
+        report = self._new_report()
+        quant_model = self.env["stock.quant"]
+        quant_model._update_available_quantity(
+            self.product, self.warehouse.lot_stock_id, 1.0
+        )
+        line = self.env["stock.external.inventory.report.line"].create(
+            {
+                "report_id": report.id,
+                "external_product_code": self.product.default_code,
+                "product_id": self.product.id,
+                "location_id": self.warehouse.lot_stock_id.id,
+                "external_qty": 6.0,
+                "odoo_qty": 1.0,
+            }
+        )
+        # the stock moves after the comparison
+        quant_model._update_available_quantity(
+            self.product, self.warehouse.lot_stock_id, 2.0
+        )
+
+        line.action_apply_stock_overwrite()
+
+        qty = quant_model._get_available_quantity(
+            self.product, self.warehouse.lot_stock_id
+        )
+        self.assertEqual(qty, 8.0)
+
+    def test_apply_stock_overwrite_with_duplicated_quants_reaches_the_quantity(self):
+        """The quantity of the line is reached when several quants share the key."""
+        report = self._new_report()
+        quant_model = self.env["stock.quant"].sudo()
+        location = self.warehouse.lot_stock_id
+        for qty in (2.0, 1.0):
+            quant_model.create(
+                {
+                    "product_id": self.product.id,
+                    "location_id": location.id,
+                    "quantity": qty,
+                }
+            )
+        line = self.env["stock.external.inventory.report.line"].create(
+            {
+                "report_id": report.id,
+                "external_product_code": self.product.default_code,
+                "product_id": self.product.id,
+                "location_id": location.id,
+                "external_qty": 5.0,
+                "odoo_qty": 3.0,
+            }
+        )
+
+        line.action_apply_stock_overwrite()
+
+        quants = quant_model.search(
+            [("product_id", "=", self.product.id), ("location_id", "=", location.id)]
+        )
+        self.assertEqual(sum(quants.mapped("quantity")), 5.0)
+
     def test_apply_stock_overwrite_without_existing_quant_creates_inventory_adjustment(
         self,
     ):

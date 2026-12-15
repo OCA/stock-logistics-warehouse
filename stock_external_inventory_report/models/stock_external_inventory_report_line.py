@@ -134,6 +134,8 @@ class StockExternalInventoryReportLine(models.Model):
 
     def action_apply_stock_overwrite(self):
         self = self._resolve_active_domain_fallback()
+        # TODO: the quants of the warehouse without a line in the report are
+        # not reset to 0, check if they should be.
 
         skipped = []
         for line in self:
@@ -221,22 +223,29 @@ class StockExternalInventoryReportLine(models.Model):
 
     def _apply_inventory_adjustment(self):
         self.ensure_one()
-        quant = self._get_inventory_adjustment_quant()
-        quant.inventory_quantity = self.external_qty
-        quant.user_id = self.env.user.id
-        quant.action_apply_inventory()
+        quants = self._get_inventory_adjustment_quants()
+        # The quants of the same product, location and lot are one stock: the
+        # first one takes the whole quantity and the others are emptied. The
+        # delta of the line is applied on what is in stock now, not on the
+        # quantity of the report, as the stock may have moved since the
+        # comparison.
+        quant = quants[:1]
+        quant.inventory_quantity = sum(quants.mapped("quantity")) + self.delta_qty
+        (quants - quant).inventory_quantity = 0.0
+        quants.user_id = self.env.user.id
+        quants.action_apply_inventory()
 
-    def _get_inventory_adjustment_quant(self):
+    def _get_inventory_adjustment_quants(self):
         self.ensure_one()
         quant_model = self.env["stock.quant"].with_context(inventory_mode=True)
-        quant = quant_model._gather(
+        quants = quant_model._gather(
             self.product_id,
             self.location_id,
             lot_id=self.lot_id or False,
             strict=True,
         )
-        if quant:
-            return quant[:1]
+        if quants:
+            return quants
         return quant_model.create(
             {
                 "product_id": self.product_id.id,
