@@ -6,100 +6,124 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model,name:stock_vertical_lift_empty_tray_check.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_vertical_lift_empty_tray_check
 #. odoo-python
 #: code:addons/stock_vertical_lift_empty_tray_check/models/vertical_lift_operation_pick.py:0
+#, fuzzy
 msgid "Empty check"
-msgstr ""
+msgstr "Comprobación de baleiro"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model_terms:ir.ui.view,arch_db:stock_vertical_lift_empty_tray_check.res_config_settings_view_form
+#, fuzzy
 msgid "Enable check empty vertical lift tray"
-msgstr ""
+msgstr "Activar a comprobación de baleiro da bandexa do elevador vertical"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model_terms:ir.ui.view,arch_db:stock_vertical_lift_empty_tray_check.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "If checked and the system thinks the vertical tray is\n"
 "                                empty, the operator will be asked to explicitly check\n"
 "                                if this is the case or not"
 msgstr ""
+"Se está marcado e o sistema pensa que a bandexa vertical está\n"
+"                                baleira, pedirase ao operador que comprobe "
+"explicitamente\n"
+"                                se é o caso ou non"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model_terms:ir.ui.view,arch_db:stock_vertical_lift_empty_tray_check.vertical_lift_operation_pick_zero_check_view_form
+#, fuzzy
 msgid "Is the tray empty?"
-msgstr ""
+msgstr "Está baleira a bandexa?"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model,name:stock_vertical_lift_empty_tray_check.model_vertical_lift_operation_pick_zero_check
+#, fuzzy
 msgid "Make sure the tray location is empty"
-msgstr ""
+msgstr "Asegúrese de que a localización da bandexa está baleira"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model_terms:ir.ui.view,arch_db:stock_vertical_lift_empty_tray_check.res_config_settings_view_form
+#, fuzzy
 msgid "Operator will verify when system detects an empty vertical tray"
 msgstr ""
+"O operador verificará cando o sistema detecte unha bandexa vertical baleira"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model_terms:ir.ui.view,arch_db:stock_vertical_lift_empty_tray_check.vertical_lift_operation_pick_zero_check_view_form
+#, fuzzy
 msgid "Tray Empty"
-msgstr ""
+msgstr "Bandexa baleira"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model_terms:ir.ui.view,arch_db:stock_vertical_lift_empty_tray_check.vertical_lift_operation_pick_zero_check_view_form
+#, fuzzy
 msgid "Tray Not Empty"
-msgstr ""
+msgstr "Bandexa non baleira"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model,name:stock_vertical_lift_empty_tray_check.model_vertical_lift_operation_pick
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_vertical_lift_operation_pick_zero_check__vertical_lift_operation_pick_id
+#, fuzzy
 msgid "Vertical Lift Operation Pick"
-msgstr ""
+msgstr "Operación de recollida do elevador vertical"
 
 #. module: stock_vertical_lift_empty_tray_check
 #: model:ir.model.fields,field_description:stock_vertical_lift_empty_tray_check.field_res_config_settings__vertical_lift_empty_tray_check
+#, fuzzy
 msgid "Vertical lift: Check Empty Tray"
-msgstr ""
+msgstr "Elevador vertical: comprobar bandexa baleira"
