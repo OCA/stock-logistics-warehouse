@@ -6,85 +6,107 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields,field_description:stock_mts_mto_rule.field_stock_rule__action
+#, fuzzy
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields.selection,name:stock_mts_mto_rule.selection__stock_rule__action__split_procurement
+#, fuzzy
 msgid "Choose between MTS and MTO"
-msgstr ""
+msgstr "Escolla entre MTS e MTO"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields,help:stock_mts_mto_rule.field_stock_warehouse__mto_mts_management
+#, fuzzy
 msgid ""
 "If this new route is selected on product form view, a purchase order will be"
 " created only if the virtual stock is less than 0 else, the product will be "
 "taken from stocks"
 msgstr ""
+"Se se selecciona esta nova ruta na vista formulario de produto, crearase un "
+"pedido de compra só se a cantidade virtual é menor de 0. Se non, collerase o "
+"produto desde existencias"
 
 #. module: stock_mts_mto_rule
 #. odoo-python
 #: code:addons/stock_mts_mto_rule/models/stock_rule.py:0
+#, fuzzy
 msgid ""
 "Inconsistency between the source locations of the mts and mto rules linked "
 "to the procurement rule: %s! It should be the same."
 msgstr ""
+"Incoherencia entre as localizacións de orixe das regras MTS e MTO vinculadas "
+"á regra de aprovisionamento: %s! Debería ser a mesma."
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields,field_description:stock_mts_mto_rule.field_stock_rule__mto_rule_id
+#, fuzzy
 msgid "MTO Rule"
-msgstr ""
+msgstr "Regra \"baixo pedido\""
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields,field_description:stock_mts_mto_rule.field_stock_warehouse__mts_mto_rule_id
+#, fuzzy
 msgid "MTO+MTS rule"
-msgstr ""
+msgstr "Regra MTO+MTS"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields,field_description:stock_mts_mto_rule.field_stock_rule__mts_rule_id
+#, fuzzy
 msgid "MTS Rule"
-msgstr ""
+msgstr "Regra \"baixo existencias\""
 
 #. module: stock_mts_mto_rule
 #. odoo-python
 #: code:addons/stock_mts_mto_rule/models/stock_warehouse.py:0
+#, fuzzy
 msgid "MTS+MTO"
-msgstr ""
+msgstr "MTS+MTO"
 
 #. module: stock_mts_mto_rule
 #. odoo-python
 #: code:addons/stock_mts_mto_rule/models/stock_warehouse.py:0
 #: model:stock.route,name:stock_mts_mto_rule.route_mto_mts
+#, fuzzy
 msgid "Make To Order + Make To Stock"
-msgstr ""
+msgstr "Baixo pedido + baixo existencias"
 
 #. module: stock_mts_mto_rule
 #. odoo-python
 #: code:addons/stock_mts_mto_rule/models/stock_rule.py:0
+#, fuzzy
 msgid "No MTS or MTO rule configured on procurement rule: %s!"
 msgstr ""
+"Non hai ningunha regra MTS ou MTO configurada na regra de aprovisionamento: "
+"%s!"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model,name:stock_mts_mto_rule.model_stock_rule
+#, fuzzy
 msgid "Stock Rule"
-msgstr ""
+msgstr "Regra de inventario"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model.fields,field_description:stock_mts_mto_rule.field_stock_warehouse__mto_mts_management
+#, fuzzy
 msgid "Use MTO+MTS rules"
-msgstr ""
+msgstr "Usar regras MTO+MTS"
 
 #. module: stock_mts_mto_rule
 #: model:ir.model,name:stock_mts_mto_rule.model_stock_warehouse
+#, fuzzy
 msgid "Warehouse"
-msgstr ""
+msgstr "Almacén"
