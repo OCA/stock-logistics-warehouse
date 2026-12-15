@@ -6,107 +6,134 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
 #: code:addons/stock_vlm_mgmt/models/stock_location_vlm_tray.py:0
+#, fuzzy
 msgid "%(user)s has requested a release of the trays from Odoo"
-msgstr ""
+msgstr "%(user)s solicitou unha liberación das bandexas desde Odoo"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid ""
 "&amp;nbsp;\n"
 "                        <i class=\"fa fa-info-circle\"/>&amp;nbsp;"
 msgstr ""
+"&amp;nbsp;\n"
+"                        <i class=\"fa fa-info-circle\"/>&amp;nbsp;"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "<i class=\"fa fa-exclamation-triangle\"/>&amp;nbsp;"
-msgstr ""
+msgstr "<i class=\"fa fa-exclamation-triangle\"/>&amp;nbsp;"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "<i class=\"fa fa-info-circle\"/>&amp;nbsp;Splitted from&amp;nbsp;"
-msgstr ""
+msgstr "<i class=\"fa fa-info-circle\"/>&amp;nbsp;Separado de&amp;nbsp;"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.svm_operation_picking_form_view
+#, fuzzy
 msgid ""
 "<i class=\"fa fa-rocket\"/>&amp;nbsp;\n"
 "                    Pending VLM tasks. Proceed to complete them.&amp;nbsp;"
 msgstr ""
+"<i class=\"fa fa-rocket\"/>&amp;nbsp;\n"
+"                    Tarefas VLM pendentes. Continúe para "
+"completalas.&amp;nbsp;"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_vlm_task_action
+#, fuzzy
 msgid "Actions to perform on vlm task exceptions"
-msgstr ""
+msgstr "Accións que realizar nas excepcións de tarefas VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.actions.act_window,help:stock_vlm_mgmt.action_stock_location_tray_type
+#, fuzzy
 msgid "Add a Location Tray Type"
-msgstr ""
+msgstr "Engadir un tipo de bandexa de localización"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,help:stock_vlm_mgmt.field_stock_location__vlm_address
+#, fuzzy
 msgid ""
 "An VLM normally will be behind some propietary proxy that handles several "
 "VLMs at once, so we need to set which one corresponds to this location"
 msgstr ""
+"Un VLM normalmente estará detrás dalgún proxy propietario que xestiona "
+"varios VLM á vez, polo que cómpre establecer cal corresponde a esta "
+"localización"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_vlm_tray_tree
+#, fuzzy
 msgid "Call"
-msgstr ""
+msgstr "Chamada"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_vlm_tray_form
+#, fuzzy
 msgid "Call tray"
-msgstr ""
+msgstr "Chamar bandexa"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__cols
+#, fuzzy
 msgid "Cols"
-msgstr ""
+msgstr "Columnas"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_form
+#, fuzzy
 msgid "Command"
-msgstr ""
+msgstr "Comando"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_quant_vlm_form
+#, fuzzy
 msgid "Content"
-msgstr ""
+msgstr "Contido"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task__task_type__count
+#, fuzzy
 msgid "Count"
-msgstr ""
+msgstr "Número"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__create_uid
@@ -114,8 +141,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__create_uid
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__create_uid
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__create_date
@@ -123,35 +151,43 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__create_date
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__create_date
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.actions.act_window,help:stock_vlm_mgmt.action_stock_location_tray_type
+#, fuzzy
 msgid ""
 "Define the number of rows and cols on a tray,\n"
 "                depending of the boxes size."
 msgstr ""
+"Defina o número de filas e columnas dunha bandexa,\n"
+"                dependendo do tamaño das caixas."
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__depth
+#, fuzzy
 msgid "Depth"
-msgstr ""
+msgstr "Profundidade"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__depth_per_cell
+#, fuzzy
 msgid "Depth Per Cell"
-msgstr ""
+msgstr "Profundidade por cela"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,help:stock_vlm_mgmt.field_stock_location_vlm_tray_type__depth
+#, fuzzy
 msgid "Depth of the tray in mm"
-msgstr ""
+msgstr "Profundidade da bandexa en mm"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_quant_inventory_tree
+#, fuzzy
 msgid "Details"
-msgstr ""
+msgstr "Detalles"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__display_name
@@ -159,13 +195,15 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__display_name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_tree
+#, fuzzy
 msgid "Do tasks"
-msgstr ""
+msgstr "Realizar tarefas"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task__state__done
@@ -173,58 +211,69 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_form
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_tree
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "Feito"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_search_view
+#, fuzzy
 msgid "Done tasks"
-msgstr ""
+msgstr "Tarefas feitas"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task_action__state__edit
+#, fuzzy
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_location__vlm_removal_strategy__fifo
+#, fuzzy
 msgid "FIFO"
-msgstr ""
+msgstr "FIFO"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task__task_type__get
+#, fuzzy
 msgid "Get"
-msgstr ""
+msgstr "Obter"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__has_pending_vlm_tasks
+#, fuzzy
 msgid "Has Pending Vlm Tasks"
-msgstr ""
+msgstr "Ten tarefas VLM pendentes"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_move_line__has_vlm_operation
+#, fuzzy
 msgid "Has Vlm Operation"
-msgstr ""
+msgstr "Ten operación VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__has_vlm_operations
+#, fuzzy
 msgid "Has Vlm Operations"
-msgstr ""
+msgstr "Ten operacións VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__has_vlm_pending_operations
+#, fuzzy
 msgid "Has Vlm Pending Operations"
-msgstr ""
+msgstr "Ten operacións VLM pendentes"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__height
+#, fuzzy
 msgid "Height"
-msgstr ""
+msgstr "Altura"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,help:stock_vlm_mgmt.field_stock_location_vlm_tray_type__height
+#, fuzzy
 msgid "Height of the tray in mm"
-msgstr ""
+msgstr "Altura da bandexa en mm"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__id
@@ -232,38 +281,45 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__image_512
+#, fuzzy
 msgid "Image 512"
-msgstr ""
+msgstr "Imaxe 512"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_location_vlm_tray
+#, fuzzy
 msgid "Individual trays in a Vertical Lift Module"
-msgstr ""
+msgstr "Bandexas individuais nun módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_location
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__is_full
+#, fuzzy
 msgid "Is Full"
-msgstr ""
+msgstr "Está chea"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__is_vlm
+#, fuzzy
 msgid "Is Vlm"
-msgstr ""
+msgstr "É VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_location__vlm_removal_strategy__lifo
+#, fuzzy
 msgid "LIFO"
-msgstr ""
+msgstr "LIFO"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__write_uid
@@ -271,8 +327,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__write_uid
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__write_uid
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__write_date
@@ -280,328 +337,394 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__write_date
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__write_date
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Layout"
-msgstr ""
+msgstr "Deseño"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_location__vlm_removal_strategy__optimal
+#, fuzzy
 msgid "Less carrier movements"
-msgstr ""
+msgstr "Menos movementos do transportador"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__location_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__location_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__location_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__location_id
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "Localización"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_search
+#, fuzzy
 msgid "Location Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa de localización"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.action_stock_location_tray_type
 #: model:ir.ui.menu,name:stock_vlm_mgmt.menu_stock_location_tray_type
+#, fuzzy
 msgid "Location Tray Types"
-msgstr ""
+msgstr "Tipos de bandexa de localización"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "Manual set"
-msgstr ""
+msgstr "Establecer manualmente"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__move_line_ids
+#, fuzzy
 msgid "Move Line"
-msgstr ""
+msgstr "Liña de movemento"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__name
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__next_vlm_task_id
+#, fuzzy
 msgid "Next Vlm Task"
-msgstr ""
+msgstr "Tarefa VLM seguinte"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "Next 🡺"
-msgstr ""
+msgstr "Seguinte 🡺"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
+#, fuzzy
 msgid "No implemented request connector for this vendor!"
-msgstr ""
+msgstr "Non hai ningún conector de solicitudes implementado para este provedor!"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/wizards/stock_vlm_task_action.py:0
+#, fuzzy
 msgid ""
 "No quantity was processed. Do you want to put the goods in another position?"
 " (you can also skip the task)"
 msgstr ""
+"Non se procesou ningunha cantidade. Quere poñer os bens noutra posición? "
+"(tamén pode omitir a tarefa)"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_form
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_tree
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_search_view
+#, fuzzy
 msgid "Operation"
-msgstr ""
+msgstr "Operación"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task__state__pending
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task_action__state__pending
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_form
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_tree
+#, fuzzy
 msgid "Pending"
-msgstr ""
+msgstr "Pendente"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_search_view
+#, fuzzy
 msgid "Pending tasks"
-msgstr ""
+msgstr "Tarefas pendentes"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.server,name:stock_vlm_mgmt.vlm_operation_bulk_task_action
+#, fuzzy
 msgid "Perform VLM Tasks"
-msgstr ""
+msgstr "Realizar tarefas do VLM"
 
 #. module: stock_vlm_mgmt
 #. odoo-javascript
 #: code:addons/stock_vlm_mgmt/static/src/js/vlm_request_button/vlm_request_views.xml:0
+#, fuzzy
 msgid "Perform tasks"
-msgstr ""
+msgstr "Realizar tarefas"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__pos_x
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__pos_x
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__pos_x
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__pos_x
+#, fuzzy
 msgid "Pos X"
-msgstr ""
+msgstr "Pos X"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__pos_y
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__pos_y
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__pos_y
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__pos_y
+#, fuzzy
 msgid "Pos Y"
-msgstr ""
+msgstr "Pos Y"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__previous_vlm_task_id
+#, fuzzy
 msgid "Previous Vlm Task"
-msgstr ""
+msgstr "Tarefa do VLM anterior"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__product_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__product_id
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_quant_search_view
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_move_line
+#, fuzzy
 msgid "Product Moves (Stock Move Line)"
-msgstr ""
+msgstr "Movementos de produto (liña de movemento de existencias)"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task__task_type__put
+#, fuzzy
 msgid "Put"
-msgstr ""
+msgstr "Colocación"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__quant_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__quant_id
+#, fuzzy
 msgid "Quant"
-msgstr ""
+msgstr "Canto"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__quantity_done
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__quantity_done
+#, fuzzy
 msgid "Quantity Done"
-msgstr ""
+msgstr "Cantidade feita"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__quantity_pending
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__quantity_pending
+#, fuzzy
 msgid "Quantity Pending"
-msgstr ""
+msgstr "Cantidade pendente"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/wizards/stock_vlm_task_action.py:0
+#, fuzzy
 msgid ""
 "Quantity mismatch! The quantity reported by the VLM is greater than original"
 " demand!. Please check it. If it's ok, you can fix it now and save the task "
 "manually."
 msgstr ""
+"Discrepancia de cantidade! A cantidade indicada polo VLM é maior ca a "
+"demanda orixinal!. Compruébea. Se é correcto, pode corrixila agora e gardar "
+"a tarefa manualmente."
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,help:stock_vlm_mgmt.field_stock_move_line__vlm_pending_quantity
+#, fuzzy
 msgid "Quantity pending on VLM Operations"
-msgstr ""
+msgstr "Cantidade pendente nas operacións do VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_quant
+#, fuzzy
 msgid "Quants"
-msgstr ""
+msgstr "Cantos"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__reference
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_quant_vlm_form
+#, fuzzy
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_form
+#, fuzzy
 msgid "Release trays"
-msgstr ""
+msgstr "Liberar bandexas"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__rows
+#, fuzzy
 msgid "Rows"
-msgstr ""
+msgstr "Filas"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__vlm_task_id
+#, fuzzy
 msgid "Selected task"
-msgstr ""
+msgstr "Tarefa seleccionada"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_vlm_task_form
+#, fuzzy
 msgid "Send task to the VLM"
-msgstr ""
+msgstr "Enviar a tarefa ao VLM"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Sizes"
-msgstr ""
+msgstr "Tamaños"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "Skip"
-msgstr ""
+msgstr "Saltar"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__skipped
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task_action__state__skipped
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "Skipped"
-msgstr ""
+msgstr "Omitida"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__splitted_vlm_task_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__splitted_vlm_task_id
+#, fuzzy
 msgid "Splitted Vlm Task"
-msgstr ""
+msgstr "Tarefa do VLM dividida"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "Start task"
-msgstr ""
+msgstr "Iniciar tarefa"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.svm_operation_picking_form_view
+#, fuzzy
 msgid "Start tasks"
-msgstr ""
+msgstr "Iniciar tarefas"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__state
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__task_type
+#, fuzzy
 msgid "Task Type"
-msgstr ""
+msgstr "Tipo de tarefa"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_location__vlm_vendor__test
+#, fuzzy
 msgid "Test"
-msgstr ""
+msgstr "Proba"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
+#, fuzzy
 msgid ""
 "The command response has been lost for unknown reasons. Did you perform the "
 "operation on the VLM? Make sure there aren't unconsistencies with the "
 "recorded data"
 msgstr ""
+"Perdeuse a resposta da orde por motivos descoñecidos. Realizou a operación "
+"no VLM? Asegúrese de que non haxa inconsistencias cos datos rexistrados"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
+#, fuzzy
 msgid "The connection was refused by the VLM and couldn't be stablished."
-msgstr ""
+msgstr "O VLM rexeitou a conexión e non se puido establecer."
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/wizards/stock_vlm_task_action.py:0
+#, fuzzy
 msgid "The quantity reported is greater than the one set in the task!"
-msgstr ""
+msgstr "A cantidade indicada é maior ca a establecida na tarefa!"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
+#, fuzzy
 msgid "The task couldn't be performed due to a timeout in the request"
 msgstr ""
+"Non se puido realizar a tarefa debido a un tempo de espera esgotado na "
+"solicitude"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
+#, fuzzy
 msgid ""
 "The task couldn't be performed. Try again or check  the vertical lift module"
 " for hardware issues"
 msgstr ""
+"Non se puido realizar a tarefa. Ténteo de novo ou comprobe se o módulo de "
+"elevación vertical ten problemas de hardware"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_location.py:0
+#, fuzzy
 msgid "The task was cancelled by the VLM"
-msgstr ""
+msgstr "O VLM cancelou a tarefa"
 
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_vlm_task.py:0
+#, fuzzy
 msgid "There are no pending tasks to perform"
-msgstr ""
+msgstr "Non hai tarefas pendentes que realizar"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__tray_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__tray_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__tray_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__tray_id
+#, fuzzy
 msgid "Tray"
-msgstr ""
+msgstr "Bandexa"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Tray Configuration"
-msgstr ""
+msgstr "Configuración da bandexa"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__tray_matrix
@@ -610,8 +733,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__tray_matrix
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__tray_matrix
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__tray_matrix
+#, fuzzy
 msgid "Tray Matrix"
-msgstr ""
+msgstr "Matriz da bandexa"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray__tray_type_id
@@ -619,242 +743,287 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__tray_type_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__tray_type_id
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_vlm_tray_cell_position_mixin__tray_type_id
+#, fuzzy
 msgid "Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_vlm_tray_form
+#, fuzzy
 msgid "Tray contents"
-msgstr ""
+msgstr "Contido da bandexa"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_vlm_tray_tree
+#, fuzzy
 msgid "Tray inventory"
-msgstr ""
+msgstr "Inventario de bandexas"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_vlm_tray_form
+#, fuzzy
 msgid "Tray layout"
-msgstr ""
+msgstr "Disposición da bandexa"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_vlm_tray_cell_position_mixin
+#, fuzzy
 msgid "Tray position helpers"
-msgstr ""
+msgstr "Asistentes de posición da bandexa"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_form
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_quant_search_view
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_search_view
+#, fuzzy
 msgid "Trays"
-msgstr ""
+msgstr "Bandexas"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_quant_search_view
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_search_view
+#, fuzzy
 msgid "VLM"
-msgstr ""
+msgstr "VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.action_vlm_task_action
+#, fuzzy
 msgid "VLM Operation Action"
-msgstr ""
+msgstr "Acción de operación do VLM"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "VLM Operation action needed"
-msgstr ""
+msgstr "Acción de operación do VLM necesaria"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_form
+#, fuzzy
 msgid "VLM Structure"
-msgstr ""
+msgstr "Estrutura do VLM"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.svm_operation_picking_form_view
+#, fuzzy
 msgid "VLM Tasks"
-msgstr ""
+msgstr "Tarefas do VLM"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
+#, fuzzy
 msgid "VLM Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa do VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_location_vlm_tray_type
+#, fuzzy
 msgid "VLM Tray configuration"
-msgstr ""
+msgstr "Configuración de bandexas do VLM"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_form
+#, fuzzy
 msgid "VLM backend configuration"
-msgstr ""
+msgstr "Configuración do backend do VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.ui.menu,name:stock_vlm_mgmt.menu_vlm_config
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_search
+#, fuzzy
 msgid "Vertical Lift Module"
-msgstr ""
+msgstr "Módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.location_quant_form_action
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.location_quant_vlm_action
 #: model:ir.ui.menu,name:stock_vlm_mgmt.menu_vlm_quant
+#, fuzzy
 msgid "Vertical Lift Module Quants"
-msgstr ""
+msgstr "Quants do módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.vlm_task_action
 #: model:ir.ui.menu,name:stock_vlm_mgmt.vlm_task_menu
+#, fuzzy
 msgid "Vertical Lift Module Tasks"
-msgstr ""
+msgstr "Tarefas do módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.location_vlm_tray_action
 #: model:ir.ui.menu,name:stock_vlm_mgmt.menu_vlm_config_trays
+#, fuzzy
 msgid "Vertical Lift Module Trays"
-msgstr ""
+msgstr "Bandexas de módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_location_search
+#, fuzzy
 msgid "Vertical Lift Module locations"
-msgstr ""
+msgstr "Localizacións de módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_quant_vlm
+#, fuzzy
 msgid "Vertical Lift Module structure inside the quant"
-msgstr ""
+msgstr "Estrutura do módulo de elevación vertical dentro do quant"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model,name:stock_vlm_mgmt.model_stock_vlm_task
+#, fuzzy
 msgid "Vertical Lift Module task"
-msgstr ""
+msgstr "Tarefa de módulo de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model:ir.actions.act_window,name:stock_vlm_mgmt.vlm_location_action
 #: model:ir.ui.menu,name:stock_vlm_mgmt.vlm_locations_menu
+#, fuzzy
 msgid "Vertical Lift Modules"
-msgstr ""
+msgstr "Módulos de elevación vertical"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_quant_tree
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_quant_tree_editable
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_quant_tree_inventory_editable
+#, fuzzy
 msgid "View in VLM"
-msgstr ""
+msgstr "Ver no VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_address
+#, fuzzy
 msgid "Vlm Address"
-msgstr ""
+msgstr "Enderezo VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_hostname
+#, fuzzy
 msgid "Vlm Hostname"
-msgstr ""
+msgstr "Nome de host VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__vlm_move_line_ids
+#, fuzzy
 msgid "Vlm Move Line"
-msgstr ""
+msgstr "Liña de movemento VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_password
+#, fuzzy
 msgid "Vlm Password"
-msgstr ""
+msgstr "Contrasinal VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__vlm_pending_move_line_ids
+#, fuzzy
 msgid "Vlm Pending Move Line"
-msgstr ""
+msgstr "Liña de movemento pendente VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_move_line__vlm_pending_quantity
+#, fuzzy
 msgid "Vlm Pending Quantity"
-msgstr ""
+msgstr "Cantidade pendente VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_port
+#, fuzzy
 msgid "Vlm Port"
-msgstr ""
+msgstr "Porto VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant__vlm_quant_ids
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task__vlm_quant_id
+#, fuzzy
 msgid "Vlm Quant"
-msgstr ""
+msgstr "Quant VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_removal_strategy
+#, fuzzy
 msgid "Vlm Removal Strategy"
-msgstr ""
+msgstr "Estratexia de retirada VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_sequence_id
+#, fuzzy
 msgid "Vlm Sequence"
-msgstr ""
+msgstr "Secuencia VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_picking__vlm_task_ids
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__vlm_task_ids
+#, fuzzy
 msgid "Vlm Task"
-msgstr ""
+msgstr "Tarefa VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__vlm_tasks_partial
+#, fuzzy
 msgid "Vlm Tasks Partial"
-msgstr ""
+msgstr "Tarefas VLM parciais"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__vlm_tasks_progress
+#, fuzzy
 msgid "Vlm Tasks Progress"
-msgstr ""
+msgstr "Progreso das tarefas VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__vlm_tasks_total
+#, fuzzy
 msgid "Vlm Tasks Total"
-msgstr ""
+msgstr "Total de tarefas VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_tray_ids
+#, fuzzy
 msgid "Vlm Tray"
-msgstr ""
+msgstr "Bandexa VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_user
+#, fuzzy
 msgid "Vlm User"
-msgstr ""
+msgstr "Usuario VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location__vlm_vendor
+#, fuzzy
 msgid "Vlm Vendor"
-msgstr ""
+msgstr "Provedor VLM"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task__state__waiting
 #: model:ir.model.fields.selection,name:stock_vlm_mgmt.selection__stock_vlm_task_action__state__waiting
+#, fuzzy
 msgid "Waiting"
-msgstr ""
+msgstr "En espera"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_vlm_task_action__warning
+#, fuzzy
 msgid "Warning"
-msgstr ""
+msgstr "Advertencia"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__width
+#, fuzzy
 msgid "Width"
-msgstr ""
+msgstr "Largura"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_location_vlm_tray_type__width_per_cell
+#, fuzzy
 msgid "Width Per Cell"
-msgstr ""
+msgstr "Largura por cela"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,help:stock_vlm_mgmt.field_stock_location_vlm_tray_type__width
+#, fuzzy
 msgid "Width of the tray in mm"
-msgstr ""
+msgstr "Largura da bandexa en mm"
 
 #. module: stock_vlm_mgmt
 #: model:ir.model.fields,field_description:stock_vlm_mgmt.field_stock_quant_vlm__human_pos_x
@@ -875,20 +1044,24 @@ msgstr ""
 #. module: stock_vlm_mgmt
 #. odoo-python
 #: code:addons/stock_vlm_mgmt/models/stock_quant.py:0
+#, fuzzy
 msgid "You can't change the product"
-msgstr ""
+msgstr "Non pode cambiar o produto"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
+#, fuzzy
 msgid "mm /"
-msgstr ""
+msgstr "mm /"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.view_stock_location_tray_type_form
+#, fuzzy
 msgid "mm per cell"
-msgstr ""
+msgstr "mm por cela"
 
 #. module: stock_vlm_mgmt
 #: model_terms:ir.ui.view,arch_db:stock_vlm_mgmt.vlm_task_action_form_view
+#, fuzzy
 msgid "🡸 Previous"
-msgstr ""
+msgstr "🡸 Anterior"
