@@ -1,5 +1,6 @@
 # Copyright 2018 Tecnativa - Sergio Teruel
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+from odoo import Command
 from odoo.tests import Form, TransactionCase, tagged
 
 from odoo.addons.base.tests.common import DISABLED_MAIL_CONTEXT
@@ -32,6 +33,24 @@ class TestProductSecondaryUnit(TransactionCase):
         )
         cls.attribute_value_black = ProductAttributeValue.create(
             {"name": "test_black", "attribute_id": cls.attribute_color.id}
+        )
+        cls.serial_product = cls.env["product.product"].create(
+            {
+                "name": "Serial Product",
+                "uom_id": cls.product_uom_unit.id,
+                "type": "product",
+                "tracking": "serial",
+                "secondary_uom_ids": [
+                    Command.create(
+                        {
+                            "code": "A",
+                            "name": "Double",
+                            "uom_id": cls.product_uom_unit.id,
+                            "factor": 2,
+                        },
+                    )
+                ],
+            }
         )
         cls.product_template = cls.env["product.template"].create(
             {
@@ -233,3 +252,46 @@ class TestProductSecondaryUnit(TransactionCase):
         picking.action_confirm()
         self.assertEqual(len(picking.move_ids), 1)
         self.assertEqual(picking.move_ids.secondary_uom_qty, 2)
+
+    def _create_serial_move(self):
+        picking = self.StockPicking.create(
+            {
+                "location_id": self.location_supplier.id,
+                "location_dest_id": self.location_stock.id,
+                "picking_type_id": self.picking_type_in.id,
+            }
+        )
+        return self.env["stock.move"].create(
+            {
+                "name": "Test Move",
+                "product_id": self.serial_product.id,
+                "product_uom_qty": 2.0,
+                "picking_id": picking.id,
+                "location_id": self.location_supplier.id,
+                "location_dest_id": self.location_stock.id,
+                "secondary_uom_id": self.serial_product.secondary_uom_ids[0].id,
+            }
+        )
+
+    def test_generate_serial_move_line_commands(self):
+        # The detailed operations dialog shows these lines before they are saved
+        move = self._create_serial_move()
+        commands = move._generate_serial_move_line_commands(["001", "002"])
+        self.assertEqual(len(commands), 2)
+        for command in commands:
+            self.assertEqual(command[2]["secondary_uom_id"], move.secondary_uom_id.id)
+        move.next_serial = "001"
+        move._generate_serial_numbers(next_serial_count=2)
+        lines = move.move_line_ids
+        self.assertEqual(lines.mapped("lot_name"), ["001", "002"])
+        self.assertEqual(lines.secondary_uom_id, move.secondary_uom_id)
+        self.assertEqual(lines.mapped("secondary_uom_qty"), [0.5, 0.5])
+
+    def test_move_line_default_secondary_uom(self):
+        move = self._create_serial_move()
+        res = (
+            self.env["stock.move.line"]
+            .with_context(default_move_id=move.id)
+            .default_get(["move_id", "secondary_uom_id"])
+        )
+        self.assertEqual(res["secondary_uom_id"], move.secondary_uom_id.id)

@@ -1,3 +1,7 @@
+.. image:: https://odoo-community.org/readme-banner-image
+   :target: https://odoo-community.org/get-involved?utm_source=readme
+   :alt: Odoo Community Association
+
 ====================
 Stock Secondary Unit
 ====================
@@ -13,7 +17,7 @@ Stock Secondary Unit
 .. |badge1| image:: https://img.shields.io/badge/maturity-Production%2FStable-green.png
     :target: https://odoo-community.org/page/development-status
     :alt: Production/Stable
-.. |badge2| image:: https://img.shields.io/badge/licence-AGPL--3-blue.png
+.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
     :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
     :alt: License: AGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fstock--logistics--warehouse-lightgray.png?logo=github
@@ -47,6 +51,13 @@ To use this module you need to:
 #. Go to *Inventory tab* and set a second unit of measure.
 #. Push button 'Quantity on hand' and set quantities in stock for this product.
 #. Go to product list and you can see the secondary unit value.
+
+Serial numbers in a secondary unit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When serial numbers are assigned or pasted on a move with a secondary unit,
+the generated lines get the move's secondary unit, and so do lines added by
+hand in the detailed operations.
 
 Bug Tracker
 ===========
