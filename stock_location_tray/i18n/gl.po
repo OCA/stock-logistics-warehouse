@@ -6,42 +6,50 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: stock_location_tray
 #: model_terms:ir.actions.act_window,help:stock_location_tray.action_stock_location_tray_type
+#, fuzzy
 msgid "Add a Location Tray Type"
-msgstr ""
+msgstr "Engadir un tipo de bandexa de localización"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location__cell_in_tray_type_id
+#, fuzzy
 msgid "Cell Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa da cela"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location__tray_matrix
+#, fuzzy
 msgid "Cells"
-msgstr ""
+msgstr "Celas"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,help:stock_location_tray.field_stock_location__cell_name_format
+#, fuzzy
 msgid ""
 "Cells sub-locations generated in a tray will be named after this format. "
 "Replacement fields between curly braces are used to inject positions. {x}, "
@@ -49,272 +57,341 @@ msgid ""
 "formatting (such as padding, ...) can be done using the format specification"
 " at  https://docs.python.org/3/library/string.html#formatstrings"
 msgstr ""
+"As sublocalizacións de celas xeradas nunha bandexa nomearanse segundo este "
+"formato. Os campos de substitución entre chaves úsanse para inxectar "
+"posicións. {x}, {y} e {z} substituiranse pola súa posición correspondente. O "
+"formato complexo (como o recheo, ...) pódese facer usando a especificación "
+"de formato en https://docs.python.org/3/library/string.html#formatstrings"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_move_line_tray
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__cols
+#, fuzzy
 msgid "Cols"
-msgstr ""
+msgstr "Columnas"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_location_tray
 #: model_terms:ir.actions.act_window,help:stock_location_tray.action_stock_location_tray_type
+#, fuzzy
 msgid ""
 "Define the number of rows and cols on a tray, depending of the boxes\n"
 "size."
 msgstr ""
+"Defina o número de filas e columnas dunha bandexa, dependendo do tamaño das\n"
+"caixas."
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__depth
+#, fuzzy
 msgid "Depth"
-msgstr ""
+msgstr "Profundidade"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__depth_per_cell
+#, fuzzy
 msgid "Depth Per Cell"
-msgstr ""
+msgstr "Profundidade por cela"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,help:stock_location_tray.field_stock_location_tray_type__depth
+#, fuzzy
 msgid "Depth of the tray in mm"
-msgstr ""
+msgstr "Profundidade da bandexa en mm"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_move_line__tray_dest_matrix
+#, fuzzy
 msgid "Destination Cell"
-msgstr ""
+msgstr "Cela de destino"
 
 #. module: stock_location_tray
 #. odoo-python
 #: code:addons/stock_location_tray/models/stock_move_line.py:0
+#, fuzzy
 msgid "Destination Tray"
-msgstr ""
+msgstr "Bandexa de destino"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Disposition"
-msgstr ""
+msgstr "Disposición"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__height
+#, fuzzy
 msgid "Height"
-msgstr ""
+msgstr "Altura"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,help:stock_location_tray.field_stock_location_tray_type__height
+#, fuzzy
 msgid "Height of the tray in mm"
-msgstr ""
+msgstr "Altura da bandexa en mm"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_location_tray
 #: model:ir.model,name:stock_location_tray.model_stock_location
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__location_ids
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "Localización"
 
 #. module: stock_location_tray
 #. odoo-python
 #: code:addons/stock_location_tray/models/stock_location.py:0
+#, fuzzy
 msgid ""
 "Location %(display_name)s has sub-locations, it cannot be converted to a "
 "tray."
 msgstr ""
+"A localización %(display_name)s ten sublocalizacións, non se pode converter "
+"nunha bandexa."
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_search
+#, fuzzy
 msgid "Location Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa de localización"
 
 #. module: stock_location_tray
 #: model:ir.actions.act_window,name:stock_location_tray.action_stock_location_tray_type
 #: model:ir.ui.menu,name:stock_location_tray.menu_stock_location_tray_type
+#, fuzzy
 msgid "Location Tray Types"
-msgstr ""
+msgstr "Tipos de bandexa de localización"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Locations"
-msgstr ""
+msgstr "Localizacións"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location__cell_name_format
+#, fuzzy
 msgid "Name Format for Cells"
-msgstr ""
+msgstr "Formato de nome das celas"
 
 #. module: stock_location_tray
 #: model:ir.model,name:stock_location_tray.model_stock_move_line
+#, fuzzy
 msgid "Product Moves (Stock Move Line)"
-msgstr ""
+msgstr "Movementos de produto (liña de movemento de existencias)"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__rows
+#, fuzzy
 msgid "Rows"
-msgstr ""
+msgstr "Filas"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Show Destination Tray"
-msgstr ""
+msgstr "Mostrar a bandexa de destino"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Show Source Tray"
-msgstr ""
+msgstr "Mostrar a bandexa de orixe"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_move_line__show_tray_destination_location
+#, fuzzy
 msgid "Show Tray Destination Location"
-msgstr ""
+msgstr "Mostrar a localización de destino da bandexa"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_move_line__show_tray_source_location
+#, fuzzy
 msgid "Show Tray Source Location"
-msgstr ""
+msgstr "Mostrar a localización de orixe da bandexa"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Sizes"
-msgstr ""
+msgstr "Tamaños"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_move_line__tray_source_matrix
+#, fuzzy
 msgid "Source Cell"
-msgstr ""
+msgstr "Cela de orixe"
 
 #. module: stock_location_tray
 #. odoo-python
 #: code:addons/stock_location_tray/models/stock_move_line.py:0
+#, fuzzy
 msgid "Source Tray"
-msgstr ""
+msgstr "Bandexa de orixe"
 
 #. module: stock_location_tray
 #: model:ir.model,name:stock_location_tray.model_stock_location_tray_type
+#, fuzzy
 msgid "Stock Location Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa de localización de existencias"
 
 #. module: stock_location_tray
 #. odoo-python
 #: code:addons/stock_location_tray/models/stock_location_tray_type.py:0
+#, fuzzy
 msgid ""
 "The tray type %(name)s is used by the following locations and cannot be archived:\n"
 "\n"
 "%(location_bullets)s"
 msgstr ""
+"O tipo de bandexa %(name)s é usado polas seguintes localizacións e non se "
+"pode arquivar:\n"
+"\n"
+"%(location_bullets)s"
 
 #. module: stock_location_tray
 #. odoo-python
 #: code:addons/stock_location_tray/models/stock_location_tray_type.py:0
+#, fuzzy
 msgid ""
 "The tray type %(name)s is used by the following locations, it's size cannot be changed:\n"
 "\n"
 "%(location_bullets)s"
 msgstr ""
+"O tipo de bandexa %(name)s é usado polas seguintes localizacións, non se "
+"pode cambiar o seu tamaño:\n"
+"\n"
+"%(location_bullets)s"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_location_form
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_move_line_tray
+#, fuzzy
 msgid "Tray"
-msgstr ""
+msgstr "Bandexa"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location__tray_cell_contains_stock
+#, fuzzy
 msgid "Tray Cell Contains Stock"
-msgstr ""
+msgstr "A cela da bandexa contén existencias"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
+#, fuzzy
 msgid "Tray Configuration"
-msgstr ""
+msgstr "Configuración da bandexa"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__tray_matrix
+#, fuzzy
 msgid "Tray Matrix"
-msgstr ""
+msgstr "Matriz da bandexa"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location__tray_type_id
+#, fuzzy
 msgid "Tray Type"
-msgstr ""
+msgstr "Tipo de bandexa"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,help:stock_location_tray.field_stock_location__tray_cell_contains_stock
+#, fuzzy
 msgid "Used to know if a cell of a Tray location is empty."
 msgstr ""
+"Úsase para saber se unha cela dunha localización de bandexa está baleira."
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__width
+#, fuzzy
 msgid "Width"
-msgstr ""
+msgstr "Largura"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,field_description:stock_location_tray.field_stock_location_tray_type__width_per_cell
+#, fuzzy
 msgid "Width Per Cell"
-msgstr ""
+msgstr "Largura por cela"
 
 #. module: stock_location_tray
 #: model:ir.model.fields,help:stock_location_tray.field_stock_location_tray_type__width
+#, fuzzy
 msgid "Width of the tray in mm"
-msgstr ""
+msgstr "Largura da bandexa en mm"
 
 #. module: stock_location_tray
 #. odoo-python
 #: code:addons/stock_location_tray/tests/test_location.py:0
+#, fuzzy
 msgid "You can't disable locations %s because they still contain products."
 msgstr ""
+"Non se poden desactivar as localizacións %s porque aínda conteñen produtos."
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
+#, fuzzy
 msgid "mm /"
-msgstr ""
+msgstr "mm /"
 
 #. module: stock_location_tray
 #: model_terms:ir.ui.view,arch_db:stock_location_tray.view_stock_location_tray_type_form
+#, fuzzy
 msgid "mm per cell"
-msgstr ""
+msgstr "mm por cela"
