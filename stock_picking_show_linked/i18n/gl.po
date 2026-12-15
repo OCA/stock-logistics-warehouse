@@ -6,25 +6,30 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_picking_show_linked
 #: model_terms:ir.ui.view,arch_db:stock_picking_show_linked.stock_picking_show_linked_form_inherit
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Previous Transfer</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Traslado anterior</span>"
 
 #. module: stock_picking_show_linked
 #: model:ir.model.fields,field_description:stock_picking_show_linked.field_stock_picking__origin_picking_count
+#, fuzzy
 msgid "Origin Picking Count"
-msgstr ""
+msgstr "Conta de albarás de orixe"
 
 #. module: stock_picking_show_linked
 #: model:ir.model,name:stock_picking_show_linked.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
