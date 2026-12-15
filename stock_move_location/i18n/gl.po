@@ -6,296 +6,355 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__apply_putaway_strategy
+#, fuzzy
 msgid "Apply Putaway Strategy"
-msgstr ""
+msgstr "Aplicar a estratexia de colocación"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Apply putaway strategy for moving products"
-msgstr ""
+msgstr "Aplicar a estratexia de colocación para mover produtos"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__picking_id
+#, fuzzy
 msgid "Connected Picking"
-msgstr ""
+msgstr "Albará relacionado"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__create_uid
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__create_date
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__custom
+#, fuzzy
 msgid "Custom line"
-msgstr ""
+msgstr "Liña personalizada"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__destination_location_id
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__destination_location_id
+#, fuzzy
 msgid "Destination Location"
-msgstr ""
+msgstr "Localización de destino"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__destination_location_disable
+#, fuzzy
 msgid "Destination Location Disable"
-msgstr ""
+msgstr "Desactivación da localización de destino"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__display_name
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__edit_locations
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Edit Locations"
-msgstr ""
+msgstr "Editar localizacións"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__exclude_reserved_qty
+#, fuzzy
 msgid "Exclude Reserved Qty"
-msgstr ""
+msgstr "Excluír a cantidade reservada"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Exclude Reserved Quantities"
-msgstr ""
+msgstr "Excluír as cantidades reservadas"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_picking_form
+#, fuzzy
 msgid "Fill with stock"
-msgstr ""
+msgstr "Encher con existencias"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__owner_id
+#, fuzzy
 msgid "From Owner"
-msgstr ""
+msgstr "Do propietario"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__id
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Immediate Transfer"
-msgstr ""
+msgstr "Traslado inmediato"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__write_uid
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__write_date
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Lot/SN:"
-msgstr ""
+msgstr "Número de lote/serie:"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__lot_id
+#, fuzzy
 msgid "Lot/Serial Number"
-msgstr ""
+msgstr "Número de lote/serie"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__max_quantity
+#, fuzzy
 msgid "Maximum available quantity"
-msgstr ""
+msgstr "Cantidade máxima dispoñible"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__stock_move_location_line_ids
+#, fuzzy
 msgid "Move Location lines"
-msgstr ""
+msgstr "Liñas de movemento de localización"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.stock_picking_type_kanban
+#, fuzzy
 msgid "Move On Hand"
-msgstr ""
+msgstr "Mover existencias"
 
 #. module: stock_move_location
 #: model:ir.actions.act_window,name:stock_move_location.wiz_stock_move_location_action
 #: model:ir.ui.menu,name:stock_move_location.menuitem_move_location
+#, fuzzy
 msgid "Move from location..."
-msgstr ""
+msgstr "Mover desde localización..."
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__move_location_wizard_id
+#, fuzzy
 msgid "Move location Wizard"
-msgstr ""
+msgstr "Asistente para mover entre localizacións"
 
 #. module: stock_move_location
 #. odoo-python
 #: code:addons/stock_move_location/wizard/stock_move_location_line.py:0
+#, fuzzy
 msgid "Move quantity can not exceed max quantity or be negative"
-msgstr ""
+msgstr "A cantidade movida non pode superar a cantidade máxima nin ser negativa"
 
 #. module: stock_move_location
 #: model:ir.actions.act_window,name:stock_move_location.wiz_stock_quant_location_action
+#, fuzzy
 msgid "Move to location..."
-msgstr ""
+msgstr "Mover a localización..."
 
 #. module: stock_move_location
 #. odoo-python
 #: code:addons/stock_move_location/models/stock_picking.py:0
+#, fuzzy
 msgid "Moves lines already exists"
-msgstr ""
+msgstr "Move as liñas xa existentes"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__origin_location_id
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__origin_location_id
+#, fuzzy
 msgid "Origin Location"
-msgstr ""
+msgstr "Localización de orixe"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__origin_location_disable
+#, fuzzy
 msgid "Origin Location Disable"
-msgstr ""
+msgstr "Desactivación da localización de orixe"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__package_id
+#, fuzzy
 msgid "Package Number"
-msgstr ""
+msgstr "Número do paquete"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_stock_move__location_move
+#, fuzzy
 msgid "Part of move location"
-msgstr ""
+msgstr "Parte dun movemento entre localizacións"
 
 #. module: stock_move_location
 #: model:ir.model,name:stock_move_location.model_stock_picking_type
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location__picking_type_id
+#, fuzzy
 msgid "Picking Type"
-msgstr ""
+msgstr "Tipo de albará"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Planned Transfer"
-msgstr ""
+msgstr "Traslado planificado"
 
 #. module: stock_move_location
 #. odoo-python
 #: code:addons/stock_move_location/models/stock_picking.py:0
+#, fuzzy
 msgid "Please choose a source end location"
-msgstr ""
+msgstr "Seleccione unha localización final de orixe"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__product_uom_id
+#, fuzzy
 msgid "Product Unit of Measure"
-msgstr ""
+msgstr "Unidade de medida do produto"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__move_quantity
+#, fuzzy
 msgid "Quantity to move"
-msgstr ""
+msgstr "Cantidade que mover"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__reserved_quantity
+#, fuzzy
 msgid "Reserved Quantity"
-msgstr ""
+msgstr "Cantidade reservada"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_stock_picking_type__show_move_onhand
+#, fuzzy
 msgid "Show Move On hand stock"
-msgstr ""
+msgstr "Mostrar as existencias dispoñibles"
 
 #. module: stock_move_location
 #: model:ir.model.fields,help:stock_move_location.field_stock_picking_type__show_move_onhand
+#, fuzzy
 msgid ""
 "Show a button 'Move On Hand' in the Inventory Dashboard to initiate the "
 "process to move the products in stock at the origin location."
 msgstr ""
+"Mostre un botón \"Mover existencias\" no panel de control do inventario para "
+"iniciar o proceso de mover os produtos en existencias na localización de "
+"orixe."
 
 #. module: stock_move_location
 #: model:ir.model,name:stock_move_location.model_stock_move
+#, fuzzy
 msgid "Stock Move"
-msgstr ""
+msgstr "Movemento de existencias"
 
 #. module: stock_move_location
 #: model:ir.model.fields,field_description:stock_move_location.field_wiz_stock_move_location_line__total_quantity
+#, fuzzy
 msgid "Total existence quantity"
-msgstr ""
+msgstr "Cantidade total en existencias"
 
 #. module: stock_move_location
 #: model:ir.model,name:stock_move_location.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "Unit of Measure"
-msgstr ""
+msgstr "Unidade de medida"
 
 #. module: stock_move_location
 #: model_terms:ir.ui.view,arch_db:stock_move_location.view_wiz_stock_move_location_form_stock_move_location
+#, fuzzy
 msgid "UoM"
-msgstr ""
+msgstr "UdM"
 
 #. module: stock_move_location
 #: model:ir.model.fields,help:stock_move_location.field_stock_move__location_move
+#, fuzzy
 msgid "Whether this move is a part of stock_location moves"
-msgstr ""
+msgstr "Se este movemento forma parte dos movementos de stock_location"
 
 #. module: stock_move_location
 #: model:ir.model,name:stock_move_location.model_wiz_stock_move_location
+#, fuzzy
 msgid "Wizard move location"
-msgstr ""
+msgstr "Asistente para mover entre localizacións"
 
 #. module: stock_move_location
 #: model:ir.model,name:stock_move_location.model_wiz_stock_move_location_line
+#, fuzzy
 msgid "Wizard move location line"
-msgstr ""
+msgstr "Asistente de liña de movemento entre localizacións"
 
 #. module: stock_move_location
 #: model:ir.model.fields,help:stock_move_location.field_wiz_stock_move_location__destination_location_disable
+#, fuzzy
 msgid "technical field to disable the edition of destination location."
-msgstr ""
+msgstr "campo técnico para desactivar a edición da localización de destino."
 
 #. module: stock_move_location
 #: model:ir.model.fields,help:stock_move_location.field_wiz_stock_move_location__origin_location_disable
+#, fuzzy
 msgid "technical field to disable the edition of origin location."
-msgstr ""
+msgstr "campo técnico para desactivar a edición da localización de orixe."
