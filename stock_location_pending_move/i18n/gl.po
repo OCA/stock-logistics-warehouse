@@ -6,77 +6,100 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_location_pending_move
 #: model:ir.model,name:stock_location_pending_move.model_stock_location
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,field_description:stock_location_pending_move.field_stock_location__pending_in_move_ids
+#, fuzzy
 msgid "Pending In Move"
-msgstr ""
+msgstr "Movemento de entrada pendente"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,field_description:stock_location_pending_move.field_stock_location__pending_in_move_line_ids
+#, fuzzy
 msgid "Pending In Move Line"
-msgstr ""
+msgstr "Liña de movemento de entrada pendente"
 
 #. module: stock_location_pending_move
 #: model_terms:ir.ui.view,arch_db:stock_location_pending_move.stock_location_form_view
+#, fuzzy
 msgid "Pending Moves"
-msgstr ""
+msgstr "Movementos pendentes"
 
 #. module: stock_location_pending_move
 #: model_terms:ir.ui.view,arch_db:stock_location_pending_move.stock_location_form_view
+#, fuzzy
 msgid "Pending Operations"
-msgstr ""
+msgstr "Operacións pendentes"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,field_description:stock_location_pending_move.field_stock_location__pending_out_move_ids
+#, fuzzy
 msgid "Pending Out Move"
-msgstr ""
+msgstr "Movemento de saída pendente"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,field_description:stock_location_pending_move.field_stock_location__pending_out_move_line_ids
+#, fuzzy
 msgid "Pending Out Move Line"
-msgstr ""
+msgstr "Liña de movemento de saída pendente"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,help:stock_location_pending_move.field_stock_location__pending_in_move_line_ids
+#, fuzzy
 msgid ""
 "Technical field: the pending incoming stock move lines for the location"
 msgstr ""
+"Campo técnico: as liñas de movemento de existencias de entrada pendentes da "
+"localización"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,help:stock_location_pending_move.field_stock_location__pending_in_move_ids
+#, fuzzy
 msgid "Technical field: the pending incoming stock moves for the location"
 msgstr ""
+"Campo técnico: os movementos de existencias de entrada pendentes da "
+"localización"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,help:stock_location_pending_move.field_stock_location__pending_out_move_line_ids
+#, fuzzy
 msgid ""
 "Technical field: the pending outgoing stock move lines for the location"
 msgstr ""
+"Campo técnico: as liñas de movemento de existencias de saída pendentes da "
+"localización"
 
 #. module: stock_location_pending_move
 #: model:ir.model.fields,help:stock_location_pending_move.field_stock_location__pending_out_move_ids
+#, fuzzy
 msgid "Technical field: the pending outgoing stock moves for the location"
 msgstr ""
+"Campo técnico: os movementos de existencias de saída pendentes da "
+"localización"
 
 #. module: stock_location_pending_move
 #: model_terms:ir.ui.view,arch_db:stock_location_pending_move.stock_location_form_view
+#, fuzzy
 msgid "These are the pending stock moves."
-msgstr ""
+msgstr "Estes son os movementos de existencias pendentes."
 
 #. module: stock_location_pending_move
 #: model_terms:ir.ui.view,arch_db:stock_location_pending_move.stock_location_form_view
+#, fuzzy
 msgid "These are the pending stock operations."
-msgstr ""
+msgstr "Estas son as operacións de existencias pendentes."
