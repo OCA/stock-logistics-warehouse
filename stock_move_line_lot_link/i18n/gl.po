@@ -6,27 +6,32 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_move_line_lot_link
 #: model_terms:ir.ui.view,arch_db:stock_move_line_lot_link.view_stock_move_line_detailed_operation_tree
 #: model_terms:ir.ui.view,arch_db:stock_move_line_lot_link.view_stock_move_line_operation_tree
+#, fuzzy
 msgid "Lot/Serial Number Link"
-msgstr ""
+msgstr "Ligazón do número de lote/serie"
 
 #. module: stock_move_line_lot_link
 #. odoo-python
 #: code:addons/stock_move_line_lot_link/models/stock_move_line.py:0
+#, fuzzy
 msgid "No lot or serial number linked to this move line!"
-msgstr ""
+msgstr "Non hai ningún lote ou número de serie ligado a esta liña de movemento!"
 
 #. module: stock_move_line_lot_link
 #: model:ir.model,name:stock_move_line_lot_link.model_stock_move_line
+#, fuzzy
 msgid "Product Moves (Stock Move Line)"
-msgstr ""
+msgstr "Movementos de produto (liña de movemento de existencias)"
