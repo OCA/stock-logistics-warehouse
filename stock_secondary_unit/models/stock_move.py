@@ -27,6 +27,27 @@ class StockMove(models.Model):
     def onchange_product_uom_for_secondary(self):
         self._onchange_helper_product_uom_for_secondary()
 
+    @api.onchange("product_id")
+    def _onchange_product_id_stock_secondary_unit(self):
+        secondary_uom = self.product_id._get_stock_secondary_uom()
+        if self.secondary_uom_id != secondary_uom:
+            self.secondary_uom_id = secondary_uom
+            if secondary_uom:
+                self.secondary_uom_qty = 1.0
+
+    @api.model_create_multi
+    def create(self, vals_list):
+        # Moves whose origin decides the secondary unit (e.g. a purchase line)
+        # pass secondary_uom_id explicitly, even when empty, so keep it.
+        for vals in vals_list:
+            if "secondary_uom_id" in vals or not vals.get("product_id"):
+                continue
+            product = self.env["product.product"].browse(vals["product_id"])
+            secondary_uom = product._get_stock_secondary_uom()
+            if secondary_uom:
+                vals["secondary_uom_id"] = secondary_uom.id
+        return super().create(vals_list)
+
     @api.model
     def _prepare_merge_moves_distinct_fields(self):
         """Don't merge moves with distinct secondary units"""
