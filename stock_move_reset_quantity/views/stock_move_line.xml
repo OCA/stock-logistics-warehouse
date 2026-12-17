@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="view_stock_move_line_detailed_operation_tree" model="ir.ui.view">
         <field name="name">stock.move.line.list reset quantity</field>
