@@ -18,6 +18,11 @@ msgstr ""
 "X-Generator: Weblate 5.15.2\n"
 
 #. module: stock_secondary_unit
+#: model_terms:ir.ui.view,arch_db:stock_secondary_unit.product_view_kanban_catalog
+msgid "<span class=\"mx-1\">/</span>"
+msgstr ""
+
+#. module: stock_secondary_unit
 #: model_terms:ir.ui.view,arch_db:stock_secondary_unit.product_form_view_procurement_button
 #: model_terms:ir.ui.view,arch_db:stock_secondary_unit.product_template_form_view_procurement_button
 msgid "<span class=\"o_stat_text\">Secondary Unit</span>"
