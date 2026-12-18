@@ -1,11 +1,12 @@
 [project]
 name = "odoo-addons-oca-stock-logistics-warehouse"
-version = "19.0.20261217.0"
+version = "19.0.20261218.0"
 dependencies = [
     "odoo-addon-account_move_line_product==19.0.*",
     "odoo-addon-stock_demand_estimate==19.0.*",
     "odoo-addon-stock_demand_estimate_matrix==19.0.*",
     "odoo-addon-stock_external_inventory_report==19.0.*",
+    "odoo-addon-stock_external_inventory_report_queue==19.0.*",
     "odoo-addon-stock_inventory==19.0.*",
     "odoo-addon-stock_inventory_discrepancy==19.0.*",
     "odoo-addon-stock_inventory_justification==19.0.*",
