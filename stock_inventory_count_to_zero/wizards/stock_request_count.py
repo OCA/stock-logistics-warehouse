@@ -7,16 +7,14 @@ from odoo import fields, models
 class StockRequestCount(models.TransientModel):
     _inherit = "stock.request.count"
     set_count = fields.Selection(
-        selection_add=[("zero", "Set to zero")], ondelete={"zero": "cascade"}
+        selection=[("empty", "Leave Empty"), ("zero", "Set to zero")],
+        default="empty",
+        string="Count",
     )
 
     def action_request_count(self):
-        if self.set_count == "zero":
-            self.quant_ids.filtered(
-                lambda q: not q.inventory_quantity_set
+        for request in self.filtered(lambda wizard: wizard.set_count == "zero"):
+            request._get_quants_to_count().filtered(
+                lambda quant: not quant.inventory_quantity_set
             ).action_set_inventory_quantity_recount_to_zero()
-            self.quant_ids.with_context(inventory_mode=True).write(
-                self._get_values_to_write()
-            )
-        else:
-            return super().action_request_count()
+        return super().action_request_count()
