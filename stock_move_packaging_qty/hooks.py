@@ -1,14 +1,27 @@
 from psycopg2.extras import Json
 
+from odoo.tools import sql
+
 
 def pre_init_hook(env):
-    """Initialices product_packaging_quantity with the data of product_packaging_qty."""
-    # Read initial data from orm because product_packaging_qty is computed store False
-    sml_data = (
-        env["stock.move.line"]
-        .search([("move_id.product_packaging_id", "!=", False)])
-        .read(["product_packaging_qty"])
-    )
+    """Initialize actual packaging counts using native packaging units."""
+    for move in env["stock.move"].search([("packaging_uom_id", "=", False)]):
+        move.packaging_uom_id = move.product_id.uom_id
+    if sql.column_exists(env.cr, "stock_move_line", "product_packaging_quantity"):
+        return
+    sml_data = [
+        {
+            "id": line.id,
+            "product_packaging_qty": line.product_uom_id._compute_quantity(
+                line.quantity, line.move_id.packaging_uom_id, round=False
+            )
+            if line.move_id.packaging_uom_id != line.product_id.uom_id
+            else 0,
+        }
+        for line in env["stock.move.line"].search(
+            [("move_id.packaging_uom_id", "!=", False)]
+        )
+    ]
     # Create unexisting column
     env.cr.execute(
         "ALTER TABLE stock_move_line ADD COLUMN IF NOT EXISTS "

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version='1.0' encoding='utf-8' ?>
 <data>
     <record id="stock_picking_view_form_packaging" model="ir.ui.view">
         <field name="name">stock.picking.form</field>
@@ -7,25 +7,23 @@
         <field name="arch" type="xml">
             <!-- Packaging quantity -->
             <xpath
-                expr="//field[@name='move_ids_without_package']/list/field[@name='product_uom_qty']"
+                expr="//field[@name='move_ids']/list/field[@name='product_uom_qty']"
                 position="after"
             >
+                <field name="has_packaging" column_invisible="True" />
                 <field
                     name="product_packaging_quantity"
-                    groups="product.group_stock_packaging"
+                    groups="uom.group_uom"
                     readonly="not product_id or not is_quantity_done_editable or move_lines_count != 1"
-                    invisible="not product_packaging_id"
+                    invisible="not has_packaging"
                 />
-                <xpath expr="//field[@name='product_packaging_id']" position="move" />
+                <xpath expr="//field[@name='packaging_uom_id']" position="move" />
             </xpath>
             <xpath
-                expr="//field[@name='move_ids_without_package']/list/field[@name='product_uom_qty']"
-                position="before"
+                expr="//field[@name='move_ids']/list/field[@name='packaging_uom_qty']"
+                position="attributes"
             >
-                <field
-                    name="product_packaging_qty"
-                    groups="product.group_stock_packaging"
-                />
+                <attribute name="optional">show</attribute>
             </xpath>
         </field>
     </record>
