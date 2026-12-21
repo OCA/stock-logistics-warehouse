@@ -661,3 +661,48 @@ class TestStockInventory(BaseCommon):
         self.assertIn(quant_parent.id, found_ids)
         self.assertIn(quant_child.id, found_ids)
         self.assertNotIn(quant_grandchild.id, found_ids)
+
+    def test_16_multiple_inventories_different_categories_same_location(self):
+        parent_categ = self.env["product.category"].create({"name": "Parent Categ"})
+        other_categ = self.env["product.category"].create(
+            {"name": "Other Categ", "parent_id": parent_categ.id}
+        )
+        other_product = self.env["product.product"].create(
+            {
+                "name": "Product in Other Categ",
+                "type": "consu",
+                "is_storable": True,
+                "categ_id": other_categ.id,
+            }
+        )
+        self.quant_model.create(
+            {
+                "product_id": other_product.id,
+                "quantity": 10.0,
+                "location_id": self.location3.id,
+            }
+        )
+        inventories = self.inventory_model.create(
+            [
+                {
+                    "name": f"Inventory {categ.name}",
+                    "product_selection": "category",
+                    "location_ids": [self.location3.id],
+                    "category_id": categ.id,
+                }
+                for categ in self.product_categ | other_categ
+            ]
+        )
+        for inventory in inventories:
+            inventory.action_state_to_in_progress()
+        self.assertEqual(set(inventories.mapped("state")), {"in_progress"})
+        parent_inventory = self.inventory_model.create(
+            {
+                "name": "Inventory Parent Categ",
+                "product_selection": "category",
+                "location_ids": [self.location3.id],
+                "category_id": parent_categ.id,
+            }
+        )
+        with self.assertRaises(ValidationError):
+            parent_inventory.action_state_to_in_progress()

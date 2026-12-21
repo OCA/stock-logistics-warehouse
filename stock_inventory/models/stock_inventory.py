@@ -308,6 +308,8 @@ class InventoryAdjustmentsGroup(models.Model):
                 "Blocking adjustments: %(blocking_names)s"
             )
 
+        if self.product_selection == "category":
+            search_filter = self._get_domain_category_quants(search_filter)
         quants = self.env["stock.quant"].search(search_filter)
         if quants:
             inventory_ids = self.env["stock.inventory"].search(
