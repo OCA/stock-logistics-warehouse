@@ -4,7 +4,7 @@
         <canvas
             t-ref="canvas"
             t-on-click="(ev) => this._onClick(ev)"
-            t-att-style="props.clickAction ? 'cursor: pointer' : ''"
+            t-att-style="canOpenCell ? 'cursor: pointer' : ''"
         />
     </t>
 </templates>

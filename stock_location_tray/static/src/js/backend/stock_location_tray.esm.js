@@ -78,8 +78,16 @@ export class LocationTrayMatrixField extends Component {
         return this.props.options?.click_action;
     }
 
+    get canOpenCell() {
+        return Boolean(
+            this.props.clickAction &&
+                this.props.record.resId &&
+                !this.props.record.dirty
+        );
+    }
+
     async _onClick(ev) {
-        if (!this.isSet || !this.props.clickAction) {
+        if (!this.isSet || !this.canOpenCell || (await this.props.record.isDirty())) {
             return;
         }
 

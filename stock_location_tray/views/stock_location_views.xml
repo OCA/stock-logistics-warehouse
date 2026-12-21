@@ -3,8 +3,29 @@
     <record id="view_location_form" model="ir.ui.view">
         <field name="name">stock.location.form.tray.type</field>
         <field name="model">stock.location</field>
-        <field name="inherit_id" ref="stock.view_location_form" />
+        <field
+            name="inherit_id"
+            ref="stock_location_position.stock_location_form_inherit"
+        />
         <field name="arch" type="xml">
+            <xpath
+                expr="//group[@name='position']/field[@name='posx']"
+                position="attributes"
+            >
+                <attribute name="readonly">cell_in_tray_type_id</attribute>
+            </xpath>
+            <xpath
+                expr="//group[@name='position']/field[@name='posy']"
+                position="attributes"
+            >
+                <attribute name="readonly">cell_in_tray_type_id</attribute>
+            </xpath>
+            <xpath
+                expr="//group[@name='position']/field[@name='posz']"
+                position="attributes"
+            >
+                <attribute name="readonly">cell_in_tray_type_id</attribute>
+            </xpath>
             <group name="additional_info" position="after">
                 <group string="Tray" name="tray">
                     <field name="tray_type_id" invisible="cell_in_tray_type_id" />

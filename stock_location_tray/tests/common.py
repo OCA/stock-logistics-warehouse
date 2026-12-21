@@ -2,6 +2,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
 from odoo.tests.common import TransactionCase
+from odoo.tools import convert_file
 
 
 class LocationTrayTypeCase(TransactionCase):
@@ -10,7 +11,18 @@ class LocationTrayTypeCase(TransactionCase):
         super().setUpClass()
         cls.wh = cls.env.ref("stock.warehouse0")
         cls.stock_location = cls.env.ref("stock.stock_location_stock")
-        cls.product = cls.env.ref("product.product_delivery_02")
+        cls.product = cls.env["product.product"].create(
+            {"name": "Tray test product", "is_storable": True}
+        )
+        # Reuse installed fixtures; rewriting an in-use tray type is forbidden.
+        if not cls.env.ref(
+            "stock_location_tray.stock_location_tray_demo", raise_if_not_found=False
+        ):
+            for filename in (
+                "demo/stock_location_tray_type_demo.xml",
+                "demo/stock_location_demo.xml",
+            ):
+                convert_file(cls.env, "stock_location_tray", filename, {}, mode="init")
         cls.tray_location = cls.env.ref("stock_location_tray.stock_location_tray_demo")
         cls.tray_type_small_8x = cls.env.ref(
             "stock_location_tray.stock_location_tray_type_small_8x"

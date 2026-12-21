@@ -36,7 +36,7 @@ class StockLocationTrayType(models.Model):
             if not width:
                 record.width_per_cell = 0.0
                 continue
-            record.width_per_cell = width / record.cols
+            record.width_per_cell = width / record.cols if record.cols else 0.0
 
     @api.depends("depth", "rows")
     def _compute_depth_per_cell(self):
@@ -45,7 +45,7 @@ class StockLocationTrayType(models.Model):
             if not depth:
                 record.depth_per_cell = 0.0
                 continue
-            record.depth_per_cell = depth / record.rows
+            record.depth_per_cell = depth / record.rows if record.rows else 0.0
 
     @api.depends("rows", "cols")
     def _compute_tray_matrix(self):
@@ -54,7 +54,7 @@ class StockLocationTrayType(models.Model):
             # the tray, we generate a "full" tray, we'll
             # see all the boxes on the web widget.
             # (0 means empty, 1 means used)
-            cells = self._generate_cells_matrix(default_state=1)
+            cells = record._generate_cells_matrix(default_state=1)
             record.tray_matrix = {"selected": [], "cells": cells}
 
     def _generate_cells_matrix(self, default_state=0):
@@ -62,9 +62,20 @@ class StockLocationTrayType(models.Model):
 
     @api.constrains("active")
     def _location_check_active(self):
-        for record in self.filtered(lambda r: not r.active and r.location_ids):
+        for record in self.filtered(lambda r: not r.active):
+            domain = [("tray_type_id", "=", record.id)]
+            if (
+                not self.env["stock.location"]
+                .sudo()
+                .with_context(active_test=False)
+                .search_count(domain, limit=1)
+            ):
+                continue
             location_bullets = [
-                f" - {location.display_name}" for location in record.location_ids
+                f" - {location.display_name}"
+                for location in self.env["stock.location"]
+                .with_context(active_test=False)
+                .search(domain)
             ]
             raise exceptions.ValidationError(
                 self.env._(
@@ -78,9 +89,22 @@ class StockLocationTrayType(models.Model):
     @api.constrains("rows", "cols")
     def _location_check_rows_cols(self):
         for record in self:
-            if record.location_ids:
+            if record.rows <= 0 or record.cols <= 0:
+                raise exceptions.ValidationError(
+                    self.env._("Tray rows and columns must be strictly positive.")
+                )
+            domain = [("tray_type_id", "=", record.id)]
+            if (
+                self.env["stock.location"]
+                .sudo()
+                .with_context(active_test=False)
+                .search_count(domain, limit=1)
+            ):
                 location_bullets = [
-                    f" - {location.display_name}" for location in record.location_ids
+                    f" - {location.display_name}"
+                    for location in self.env["stock.location"]
+                    .with_context(active_test=False)
+                    .search(domain)
                 ]
                 raise exceptions.ValidationError(
                     self.env._(

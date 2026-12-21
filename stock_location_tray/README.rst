@@ -1,3 +1,7 @@
+.. image:: https://odoo-community.org/readme-banner-image
+   :target: https://odoo-community.org/get-involved?utm_source=readme
+   :alt: Odoo Community Association
+
 ==============
 Location Trays
 ==============
@@ -13,17 +17,17 @@ Location Trays
 .. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status
     :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/licence-AGPL--3-blue.png
+.. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
     :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
     :alt: License: AGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fstock--logistics--warehouse-lightgray.png?logo=github
-    :target: https://github.com/OCA/stock-logistics-warehouse/tree/18.0/stock_location_tray
+    :target: https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_location_tray
     :alt: OCA/stock-logistics-warehouse
 .. |badge4| image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :target: https://translation.odoo-community.org/projects/stock-logistics-warehouse-18-0/stock-logistics-warehouse-18-0-stock_location_tray
+    :target: https://translation.odoo-community.org/projects/stock-logistics-warehouse-19-0/stock-logistics-warehouse-19-0-stock_location_tray
     :alt: Translate me on Weblate
 .. |badge5| image:: https://img.shields.io/badge/runboat-Try%20me-875A7B.png
-    :target: https://runboat.odoo-community.org/builds?repo=OCA/stock-logistics-warehouse&target_branch=18.0
+    :target: https://runboat.odoo-community.org/builds?repo=OCA/stock-logistics-warehouse&target_branch=19.0
     :alt: Try me on Runboat
 
 |badge1| |badge2| |badge3| |badge4| |badge5|
@@ -35,7 +39,7 @@ rows of the tray type
 
 |image1|
 
-.. |image1| image:: https://raw.githubusercontent.com/OCA/stock-logistics-warehouse/18.0/stock_location_tray/static/description/location-tray.png
+.. |image1| image:: https://raw.githubusercontent.com/OCA/stock-logistics-warehouse/19.0/stock_location_tray/static/description/location-tray.png
 
 **Table of contents**
 
@@ -68,8 +72,30 @@ The tray type of a tray can be changed as long as none of its cell
 contains products. When changed, it archives the cells and creates new
 ones as configured on the new tray type.
 
+Rows and columns must be positive. A tray type used by an active or
+archived location cannot be resized or archived. Tray cells cannot be
+replaced while stock movements still refer to them. Complete or cancel
+those movements first. This includes detailed-operation and final
+destinations. Active routing and putaway rules must also be updated
+before their cells can be replaced. Operation-type defaults and
+reordering rules must not reference cells being replaced. Stock,
+reservations and unapplied inventory counts must be cleared first,
+including stock held in transit cells.
+
+Cells replaced by a configuration change remain archived when the tray
+or an ancestor location is restored. Their records and historical
+transfer links are preserved. Generated cell coordinates are read-only
+in the location form. New stock movements cannot use retired cells or
+their descendants. For returns from historical cells, configure an
+active return destination on the operation type. Last Used putaway skips
+retired history and keeps its native fallback.
+
 The matrix widget on Tray locations can be clicked to reach a
 sub-location. Blue squares represent the locations that contain goods.
+Save a location and its configuration before clicking its matrix. Extra
+cells and duplicate coordinates cannot be added to a generated grid.
+Completed transfer corrections that would change stock in retired cells
+are blocked; use an adjustment in an active location instead.
 
 Known issues / Roadmap
 ======================
@@ -87,7 +113,7 @@ Bug Tracker
 Bugs are tracked on `GitHub Issues <https://github.com/OCA/stock-logistics-warehouse/issues>`_.
 In case of trouble, please check there if your issue has already been reported.
 If you spotted it first, help us to smash it by providing a detailed and welcomed
-`feedback <https://github.com/OCA/stock-logistics-warehouse/issues/new?body=module:%20stock_location_tray%0Aversion:%2018.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
+`feedback <https://github.com/OCA/stock-logistics-warehouse/issues/new?body=module:%20stock_location_tray%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
 
 Do not contact contributors directly about support or help with technical issues.
 
@@ -127,6 +153,6 @@ OCA, or the Odoo Community Association, is a nonprofit organization whose
 mission is to support the collaborative development of Odoo features and
 promote its widespread use.
 
-This module is part of the `OCA/stock-logistics-warehouse <https://github.com/OCA/stock-logistics-warehouse/tree/18.0/stock_location_tray>`_ project on GitHub.
+This module is part of the `OCA/stock-logistics-warehouse <https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_location_tray>`_ project on GitHub.
 
 You are welcome to contribute. To learn how please visit https://odoo-community.org/page/Contribute.

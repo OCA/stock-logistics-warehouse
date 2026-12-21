@@ -15,7 +15,6 @@ class TestStockMoveLine(LocationTrayTypeCase):
         cell2 = self._cell_for(tray_z, x=7, y=3)
         move = StockMove.create(
             {
-                "name": "test_in_1",
                 "location_id": cell1.id,
                 "location_dest_id": cell2.id,
                 "product_id": self.product.id,

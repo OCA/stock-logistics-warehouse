@@ -46,6 +46,23 @@ class TestLocationTrayType(LocationTrayTypeCase):
         self.assertEqual(action["domain"], [("tray_type_id", "in", tray_type.ids)])
         self.assertEqual(action["context"], {"default_tray_type_id": tray_type.id})
 
+    def test_tray_matrix_several_tray_types(self):
+        tray_types = self.env["stock.location.tray.type"].create(
+            [
+                {"name": "Batch 2x3", "code": "B23", "rows": 2, "cols": 3},
+                {"name": "Batch 1x4", "code": "B14", "rows": 1, "cols": 4},
+            ]
+        )
+        tray_types._compute_tray_matrix()
+        self.assertEqual(
+            tray_types[0].tray_matrix,
+            {"selected": [], "cells": [[1, 1, 1], [1, 1, 1]]},
+        )
+        self.assertEqual(
+            tray_types[1].tray_matrix,
+            {"selected": [], "cells": [[1, 1, 1, 1]]},
+        )
+
     def test_check_active(self):
         location = self.tray_location
         location.tray_type_id = self.used_tray_type

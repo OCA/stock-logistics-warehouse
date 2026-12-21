@@ -5,6 +5,18 @@ from odoo import api, fields, models
 
 from odoo.addons.base_sparse_field.models.fields import Serialized
 
+_STOCK_FIELDS = (
+    "location_id",
+    "location_dest_id",
+    "quantity",
+    "product_uom_id",
+    "lot_id",
+    "package_id",
+    "result_package_id",
+    "owner_id",
+    "product_id",
+)
+
 
 class StockMoveLine(models.Model):
     _inherit = "stock.move.line"
@@ -19,6 +31,16 @@ class StockMoveLine(models.Model):
     show_tray_destination_location = fields.Boolean(
         compute="_compute_show_tray_location"
     )
+
+    @api.constrains(*_STOCK_FIELDS)
+    def _check_retired_tray_locations(self):
+        (self.location_id | self.location_dest_id)._check_not_retired_tray_cell()
+
+    def write(self, vals):
+        # Native corrections reverse old quants before updating the endpoints.
+        if "quant_id" in vals or any(name in vals for name in _STOCK_FIELDS):
+            (self.location_id | self.location_dest_id)._check_not_retired_tray_cell()
+        return super().write(vals)
 
     @api.depends("location_id", "location_dest_id")
     def _compute_tray_matrix(self):
