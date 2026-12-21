@@ -149,7 +149,7 @@ class VerticalLiftOperationPut(models.Model):
 
         lot = self.env["stock.lot"].search([("name", "=", barcode)])
         if lot:
-            return self._find_move_line_for_lot(package)
+            return self._find_move_line_for_lot(lot)
 
         product = self.env["product.product"].search([("barcode", "=", barcode)])
         if not product:
