@@ -6,7 +6,7 @@
 {
     "name": "Stock Warehouse Quarantine Location",
     "summary": "Quarantine location on warehouses",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "category": "Inventory",
     "author": "Camptocamp, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/stock-logistics-warehouse",

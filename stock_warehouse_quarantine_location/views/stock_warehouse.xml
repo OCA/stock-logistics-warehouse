@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="view_warehouse_inherit_quarantine_location" model="ir.ui.view">
         <field name="name">stock.warehouse.form.quarantine.location</field>
