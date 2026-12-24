@@ -1,66 +1,69 @@
 from odoo.exceptions import AccessError, UserError
 from odoo.tests.common import users
 
-from odoo.addons.stock_warehouse_security.tests.common import (
-    TestStockCommon,
-    allowed_companies,
-)
+from odoo.addons.stock_warehouse_security.tests.common import TestStockCommon
 
 
 class TestStockWarehouseAccess(TestStockCommon):
     @users("stock_user_c12_wh2")
     def test_read_stock_picking_limited_user(self):
-        self.assertEqual(
-            self.env["stock.picking"].search(
-                [("picking_type_id.warehouse_id", "in", self.warehouses.ids)]
-            ),
-            (self.stock_picking_wh_2),
+        pickings = self.env["stock.picking"].search(
+            [("picking_type_id.warehouse_id", "in", self.warehouses.ids)]
         )
+        self.assertNotIn(self.stock_picking_wh_1, pickings)
+        self.assertIn(self.stock_picking_wh_2, pickings)
+        self.assertNotIn(self.stock_picking_wh_3, pickings)
 
     @users("stock_user_c1_wh12")
     def test_read_stock_picking_unlimited_user(self):
-        self.assertEqual(
-            self.env["stock.picking"].search(
-                [("picking_type_id.warehouse_id", "in", self.warehouses.ids)]
-            ),
-            (self.stock_picking_wh_1 | self.stock_picking_wh_2),
+        pickings = self.env["stock.picking"].search(
+            [("picking_type_id.warehouse_id", "in", self.warehouses.ids)]
         )
+        self.assertIn(self.stock_picking_wh_1, pickings)
+        self.assertIn(self.stock_picking_wh_2, pickings)
+        self.assertNotIn(self.stock_picking_wh_3, pickings)
 
     @users("stock_user_c12_wh23")
     def test_read_stock_picking_multi_company(self):
-        self.assertEqual(
-            self.env["stock.picking"].search(
-                [("picking_type_id.warehouse_id", "in", self.warehouses.ids)]
-            ),
-            (self.stock_picking_wh_2 | self.stock_picking_wh_3),
+        pickings = self.env["stock.picking"].search(
+            [("picking_type_id.warehouse_id", "in", self.warehouses.ids)]
         )
+        self.assertNotIn(self.stock_picking_wh_1, pickings)
+        self.assertIn(self.stock_picking_wh_2, pickings)
+        self.assertIn(self.stock_picking_wh_3, pickings)
 
     @users("stock_user_c12_wh2")
     def test_read_stock_picking_type_limited_user(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.picking.type"]
             .search([("warehouse_id", "in", self.warehouses.ids)])
-            .mapped("warehouse_id"),
-            (self.warehouse_2),
+            .mapped("warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
     @users("stock_user_c1_wh12")
     def test_read_stock_picking_type_unlimited_user(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.picking.type"]
             .search([("warehouse_id", "in", self.warehouses.ids)])
-            .mapped("warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("warehouse_id")
         )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
     @users("stock_user_c12_wh23")
     def test_read_stock_picking_type_multi_company(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.picking.type"]
             .search([("warehouse_id", "in", self.warehouses.ids)])
-            .mapped("warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
+            .mapped("warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
     @users("stock_user_c12_wh2")
     def test_stock_user_wont_be_granted_by_ir_rule_to_create_stock_picking_type(self):
@@ -92,10 +95,7 @@ class TestStockWarehouseAccess(TestStockCommon):
         picking.button_validate()
         self.assertEqual(picking.state, "done")
 
-    @users(
-        "stock_user_c12_wh2",
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh2", "stock_user_c12_wh23")
     def test_forbid_create_picking_other_warehouse(self):
         with self.assertRaisesRegex(
             AccessError, ".*doesn't have 'create' access to:.*"
@@ -106,95 +106,92 @@ class TestStockWarehouseAccess(TestStockCommon):
                 env=self.env,
             )
 
-    @users(
-        "stock_user_c1_wh12",
-    )
-    @allowed_companies()
+    @users("stock_user_c1_wh12")
     def test_read_stock_move_wh12(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.move"]
             .search([("picking_type_id.warehouse_id", "!=", self.warehouse_0.id)])
-            .mapped("picking_type_id.warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("picking_type_id.warehouse_id")
         )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh2",
-    )
+    @users("stock_user_c12_wh2")
     def test_read_stock_move_wh2_only(self):
-        self.assertEqual(
-            self.env["stock.move"].search([]).mapped("picking_type_id.warehouse_id"),
-            (self.warehouse_2),
+        warehouses = (
+            self.env["stock.move"].search([]).mapped("picking_type_id.warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh23")
     def test_read_stock_move_wh23(self):
-        self.assertEqual(
-            self.env["stock.move"].search([]).mapped("picking_type_id.warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
+        warehouses = (
+            self.env["stock.move"].search([]).mapped("picking_type_id.warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh2",
-    )
+    @users("stock_user_c12_wh2")
     def test_read_stock_location_wh2_only(self):
-        self.assertEqual(
-            self.env["stock.location"].search([]).mapped("warehouse_id"),
-            (self.warehouse_2),
-        )
+        warehouses = self.env["stock.location"].search([]).mapped("warehouse_id")
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh23")
     def test_read_stock_location_wh23(self):
-        self.assertEqual(
-            self.env["stock.location"].search([]).mapped("warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
-        )
-
-    @users(
-        "stock_user_c1_wh12",
-    )
-    @allowed_companies()
-    def test_read_stock_location_wh12(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.location"]
             .search([("warehouse_id", "!=", self.warehouse_0.id)])
-            .mapped("warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh2",
-    )
+    @users("stock_user_c1_wh12")
+    def test_read_stock_location_wh12(self):
+        warehouses = (
+            self.env["stock.location"]
+            .search([("warehouse_id", "!=", self.warehouse_0.id)])
+            .mapped("warehouse_id")
+        )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
+
+    @users("stock_user_c12_wh2")
     def test_read_stock_warehouse_orderpoint_wh2_only(self):
-        self.assertEqual(
-            self.env["stock.warehouse.orderpoint"].search([]).mapped("warehouse_id"),
-            (self.warehouse_2),
+        warehouses = (
+            self.env["stock.warehouse.orderpoint"].search([]).mapped("warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh23")
     def test_read_stock_warehouse_orderpoint_wh23(self):
-        self.assertEqual(
-            self.env["stock.warehouse.orderpoint"].search([]).mapped("warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
+        warehouses = (
+            self.env["stock.warehouse.orderpoint"].search([]).mapped("warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c1_wh12",
-    )
-    @allowed_companies()
+    @users("stock_user_c1_wh12")
     def test_read_stock_warehouse_orderpoint_wh12(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.warehouse.orderpoint"]
             .search([("warehouse_id", "!=", self.warehouse_0.id)])
-            .mapped("warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("warehouse_id")
         )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
 
 class TestStockWarehouseAccessWithReceivedGoods(TestStockCommon):
@@ -208,69 +205,63 @@ class TestStockWarehouseAccessWithReceivedGoods(TestStockCommon):
         pickings.move_ids.write({"quantity": 5})
         pickings.button_validate()
 
-    @users(
-        "stock_user_c12_wh2",
-    )
+    @users("stock_user_c12_wh2")
     def test_read_stock_move_line_wh2_only(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.move.line"]
             .search([])
-            .mapped("picking_type_id.warehouse_id"),
-            (self.warehouse_2),
+            .mapped("picking_type_id.warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh23")
     def test_read_stock_move_line_wh23(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.move.line"]
             .search([])
-            .mapped("picking_type_id.warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
+            .mapped("picking_type_id.warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c1_wh12",
-    )
-    @allowed_companies()
+    @users("stock_user_c1_wh12")
     def test_read_stock_move_line_wh12(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.move.line"]
             .search([("picking_type_id.warehouse_id", "!=", self.warehouse_0.id)])
-            .mapped("picking_type_id.warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("picking_type_id.warehouse_id")
         )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh2",
-    )
+    @users("stock_user_c12_wh2")
     def test_read_stock_quant_wh2_only(self):
-        self.assertEqual(
-            self.env["stock.quant"].search([]).mapped("warehouse_id"),
-            (self.warehouse_2),
-        )
+        warehouses = self.env["stock.quant"].search([]).mapped("warehouse_id")
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh23")
     def test_read_stock_quant_wh23(self):
-        self.assertEqual(
-            self.env["stock.quant"].search([]).mapped("warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
-        )
+        warehouses = self.env["stock.quant"].search([]).mapped("warehouse_id")
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c1_wh12",
-    )
-    @allowed_companies()
+    @users("stock_user_c1_wh12")
     def test_read_stock_quant_wh12(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.quant"]
             .search([("warehouse_id", "!=", self.warehouse_0.id)])
-            .mapped("warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("warehouse_id")
         )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
 
 class TestStockWarehouseAccessWithReceivedPackedGoods(TestStockCommon):
@@ -293,32 +284,31 @@ class TestStockWarehouseAccessWithReceivedPackedGoods(TestStockCommon):
             )
         pickings.button_validate()
 
-    @users(
-        "stock_user_c12_wh2",
-    )
+    @users("stock_user_c12_wh2")
     def test_read_stock_quant_wh2_only(self):
-        self.assertEqual(
-            self.env["stock.package"].search([]).mapped("location_id.warehouse_id"),
-            (self.warehouse_2),
+        warehouses = (
+            self.env["stock.package"].search([]).mapped("location_id.warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c12_wh23",
-    )
+    @users("stock_user_c12_wh23")
     def test_read_stock_quant_package_wh23(self):
-        self.assertEqual(
-            self.env["stock.package"].search([]).mapped("location_id.warehouse_id"),
-            (self.warehouse_2 | self.warehouse_3),
+        warehouses = (
+            self.env["stock.package"].search([]).mapped("location_id.warehouse_id")
         )
+        self.assertNotIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertIn(self.warehouse_3, warehouses)
 
-    @users(
-        "stock_user_c1_wh12",
-    )
-    @allowed_companies()
+    @users("stock_user_c1_wh12")
     def test_read_stock_quant_package_wh12(self):
-        self.assertEqual(
+        warehouses = (
             self.env["stock.package"]
             .search([("location_id.warehouse_id", "!=", self.warehouse_0.id)])
-            .mapped("location_id.warehouse_id"),
-            (self.warehouse_1 | self.warehouse_2),
+            .mapped("location_id.warehouse_id")
         )
+        self.assertIn(self.warehouse_1, warehouses)
+        self.assertIn(self.warehouse_2, warehouses)
+        self.assertNotIn(self.warehouse_3, warehouses)

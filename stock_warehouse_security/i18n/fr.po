@@ -34,12 +34,3 @@ msgstr ""
 #, fuzzy
 msgid "User"
 msgstr "Utilisateurs"
-
-#~ msgid "Display Name"
-#~ msgstr "Nom affiché"
-
-#~ msgid "ID"
-#~ msgstr "ID"
-
-#~ msgid "Last Modified on"
-#~ msgstr "Dernière modification le"
