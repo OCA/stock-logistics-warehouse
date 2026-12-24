@@ -76,6 +76,7 @@ msgid "Can be reserved"
 msgstr ""
 
 #. module: stock_reserve_sale
+#: model_terms:ir.ui.view,arch_db:stock_reserve_sale.sale_stock_reserve_confirm_view_form
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
 msgid "Cancel"
 msgstr ""
@@ -112,7 +113,25 @@ msgid "Confirm Release of Stock Reservations"
 msgstr ""
 
 #. module: stock_reserve_sale
+#. odoo-python
+#: code:addons/stock_reserve_sale/wizard/sale_stock_reserve.py:0
+#, python-format
+msgid "Confirm Reservation"
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model:ir.model,name:stock_reserve_sale.model_sale_stock_reserve_confirm
+msgid "Confirm Stock Reservation"
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model_terms:ir.ui.view,arch_db:stock_reserve_sale.sale_stock_reserve_confirm_view_form
+msgid "Confirm reservation"
+msgstr ""
+
+#. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__create_uid
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__create_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__create_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__create_uid
 msgid "Created by"
@@ -120,6 +139,7 @@ msgstr ""
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__create_date
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__create_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__create_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__create_date
 msgid "Created on"
@@ -132,9 +152,15 @@ msgstr ""
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__display_name
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__display_name
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__display_name
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__display_name
 msgid "Display Name"
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model:ir.model.fields,help:stock_reserve_sale.field_sale_stock_reserve_line__has_tracking
+msgid "Ensure the traceability of a storable product in your warehouse."
 msgstr ""
 
 #. module: stock_reserve_sale
@@ -159,6 +185,7 @@ msgstr ""
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__id
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__id
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__id
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__id
 msgid "ID"
@@ -178,6 +205,7 @@ msgstr ""
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve____last_update
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm____last_update
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line____last_update
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release____last_update
 msgid "Last Modified on"
@@ -185,6 +213,7 @@ msgstr ""
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__write_uid
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__write_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__write_uid
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__write_uid
 msgid "Last Updated by"
@@ -192,6 +221,7 @@ msgstr ""
 
 #. module: stock_reserve_sale
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve__write_date
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__write_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__write_date
 #: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_release__write_date
 msgid "Last Updated on"
@@ -205,6 +235,11 @@ msgstr ""
 #. module: stock_reserve_sale
 #: model:ir.model.fields,help:stock_reserve_sale.field_sale_stock_reserve__location_dest_id
 msgid "Location where the system will reserve the products."
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__lot_ids
+msgid "Lots/Serial Numbers"
 msgstr ""
 
 #. module: stock_reserve_sale
@@ -286,6 +321,7 @@ msgid "Reservation Transfers"
 msgstr ""
 
 #. module: stock_reserve_sale
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_confirm__reserve_id
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_form
 msgid "Reserve"
 msgstr ""
@@ -429,17 +465,26 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock_reserve_sale/wizard/sale_stock_reserve_line.py:0
 #, python-format
+msgid "The quantity to reserve of %(product)s cannot be negative."
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model_terms:ir.ui.view,arch_db:stock_reserve_sale.sale_stock_reserve_confirm_view_form
 msgid ""
-"The quantity to reserve of %(product)s must be between 0 and the ordered "
-"quantity."
+"The selected quantity exceeds the ordered quantity.\n"
+"                Do you want to update the order quantity and continue?"
 msgstr ""
 
 #. module: stock_reserve_sale
 #. odoo-python
 #: code:addons/stock_reserve_sale/wizard/sale_stock_reserve.py:0
 #, python-format
-msgid ""
-"There is nothing to reserve. Set a quantity to reserve on at least one line."
+msgid "There are no products to reserve."
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model:ir.model.fields,field_description:stock_reserve_sale.field_sale_stock_reserve_line__has_tracking
+msgid "Tracking"
 msgstr ""
 
 #. module: stock_reserve_sale
@@ -455,6 +500,11 @@ msgstr ""
 #. module: stock_reserve_sale
 #: model_terms:ir.ui.view,arch_db:stock_reserve_sale.view_sale_stock_reserve_release_form
 msgid "UoM"
+msgstr ""
+
+#. module: stock_reserve_sale
+#: model_terms:ir.ui.view,arch_db:stock_reserve_sale.sale_stock_reserve_confirm_view_form
+msgid "Update and Reserve"
 msgstr ""
 
 #. module: stock_reserve_sale
