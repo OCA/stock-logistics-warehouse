@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2023 Moduon Team S.L.
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0) -->
+<data>
+    <template id="report_picking" inherit_id="stock.report_picking">
+        <xpath
+            expr="//span[@t-field='move.packaging_uom_qty']/.."
+            position="attributes"
+        >
+            <attribute
+                name="t-if"
+            >move.packaging_uom_id and (move.packaging_uom_id != move.product_uom or (move.has_packaging and move.packaging_uom_id.compare(move.product_packaging_quantity, move.quantity) != 0))</attribute>
+        </xpath>
+        <xpath expr="//span[@t-field='move.packaging_uom_qty']" position="replace">
+            <span
+                t-if="move.has_packaging"
+                t-field="move.product_packaging_quantity"
+                t-options="{'widget': 'float'}"
+            />
+            <span
+                t-else=""
+                t-field="move.packaging_uom_qty"
+                t-options="{'widget': 'float'}"
+            />
+        </xpath>
+        <xpath expr="//span[@t-field='line.product_uom_id']" position="after">
+            <span
+                t-if="line.has_packaging and (line.packaging_uom_id != line.product_uom_id or line.packaging_uom_id.compare(line.product_packaging_quantity, line.quantity) != 0)"
+                groups="uom.group_uom"
+            >
+                (<span t-field="line.product_packaging_quantity" /> <span
+                t-field="line.packaging_uom_id"
+            />)
+            </span>
+        </xpath>
+    </template>
+    <template
+        id="stock_report_delivery_has_serial_move_line"
+        inherit_id="stock.stock_report_delivery_has_serial_move_line"
+    >
+        <xpath expr="//td[@name='move_line_lot_quantity']/t" position="attributes">
+            <attribute
+                name="t-if"
+            >move_line.packaging_uom_id and (move_line.packaging_uom_id != move_line.product_uom_id or (move_line.has_packaging and move_line.packaging_uom_id.compare(move_line.product_packaging_quantity, move_line.quantity) != 0))</attribute>
+        </xpath>
+        <xpath
+            expr="//td[@name='move_line_lot_quantity']//span[@t-out='move_line.product_uom_id._compute_quantity(move_line.quantity, move_line.move_id.packaging_uom_id)']"
+            position="replace"
+        >
+            <span
+                t-if="move_line.has_packaging"
+                class="text-muted"
+                t-field="move_line.product_packaging_quantity"
+            />
+            <span
+                t-else=""
+                class="text-muted"
+                t-out="move_line.product_uom_id._compute_quantity(move_line.quantity, move_line.packaging_uom_id)"
+            />
+        </xpath>
+    </template>
+    <template
+        id="stock_report_delivery_aggregated_move_lines"
+        inherit_id="stock.stock_report_delivery_aggregated_move_lines"
+    >
+        <xpath
+            expr="//td[@name='move_line_aggregated_quantity']/t"
+            position="attributes"
+        >
+            <attribute
+                name="t-if"
+            >aggregated_lines[line]['packaging_uom_id'] and (aggregated_lines[line]['packaging_uom_id'] != aggregated_lines[line]['product_uom'] or (aggregated_lines[line]['packaging_uom_id'] != aggregated_lines[line]['product'].uom_id and aggregated_lines[line]['packaging_uom_id'].compare(aggregated_lines[line]['packaging_quantity'], aggregated_lines[line]['quantity']) != 0))</attribute>
+        </xpath>
+    </template>
+</data>
