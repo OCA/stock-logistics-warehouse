@@ -1,8 +1,7 @@
 # Do NOT update manually; changes here will be overwritten by Copier
-_commit: v1.29
+_commit: v1.49
 _src_path: git+https://github.com/OCA/oca-addons-repo-template
 additional_ruff_rules: []
-ci: GitHub
 convert_readme_fragments_to_markdown: true
 enable_checklog_odoo: true
 generate_requirements_txt: true
@@ -17,8 +16,10 @@ odoo_test_flavor: Both
 odoo_version: 18.0
 org_name: Odoo Community Association (OCA)
 org_slug: OCA
+postgres_image: ''
 rebel_module_groups: []
-repo_description: stock-logistics-warehouse
+repo_description: Extend the stock related models (warehouse, location, picking, move...)
+    but without impact flows and processes. It's mainly adding fields or buttons.
 repo_name: stock-logistics-warehouse
 repo_slug: stock-logistics-warehouse
 repo_website: https://github.com/OCA/stock-logistics-warehouse
