@@ -22,6 +22,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[account_move_line_product](account_move_line_product/) | 20.0.1.0.0 |  | Displays the product in the journal entries and items
 [stock_demand_estimate](stock_demand_estimate/) | 20.0.1.0.0 |  | Allows to create demand estimates.
 [stock_demand_estimate_matrix](stock_demand_estimate_matrix/) | 20.0.1.0.0 |  | Allows to create demand estimates.
 [stock_location_position](stock_location_position/) | 20.0.1.0.0 |  | Add coordinate attributes on stock location.
