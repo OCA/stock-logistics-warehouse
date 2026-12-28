@@ -23,6 +23,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [stock_demand_estimate](stock_demand_estimate/) | 20.0.1.0.0 |  | Allows to create demand estimates.
+[stock_demand_estimate_matrix](stock_demand_estimate_matrix/) | 20.0.1.0.0 |  | Allows to create demand estimates.
 [stock_location_position](stock_location_position/) | 20.0.1.0.0 |  | Add coordinate attributes on stock location.
 [stock_picking_show_linked](stock_picking_show_linked/) | 20.0.1.0.0 |  | Access related pickings of chained routes from the picking view
 [stock_warehouse_calendar](stock_warehouse_calendar/) | 20.0.1.0.0 | <a href='https://github.com/JordiBForgeFlow'><img src='https://github.com/JordiBForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiBForgeFlow'/></a> | Adds a calendar to the Warehouse
