@@ -1,8 +1,6 @@
 # Copyright 2019 ForgeFlow S.L. (https://www.forgeflow.com)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
 
-from datetime import datetime
-
 from dateutil.rrule import MONTHLY
 
 from odoo import Command, fields
@@ -77,8 +75,7 @@ class TestStockDemandEstimate(TransactionCase):
 
     def test_01_demand_estimate_wizard(self):
         """Tests creation of demand estimates using wizard."""
-        sheets = self.env["stock.demand.estimate.sheet"].search([])
-        list(map(lambda sheet: sheet.unlink(), sheets))
+        self.env["stock.demand.estimate.sheet"].search([]).unlink()
         wiz = self.env["stock.demand.estimate.wizard"]
         wiz = wiz.create(
             {
@@ -264,8 +261,8 @@ class TestStockDemandEstimate(TransactionCase):
         )
         sheet_values = wizard._prepare_demand_estimate_sheet()
         expected_values = {
-            "date_start": datetime.strptime("2023-01-01", "%Y-%m-%d").date(),
-            "date_end": datetime.strptime("2023-12-31", "%Y-%m-%d").date(),
+            "date_start": fields.Date.to_date("2023-01-01"),
+            "date_end": fields.Date.to_date("2023-12-31"),
             "date_range_type_id": self.drt_monthly.id,
             "location_id": self.location.id,
             "company_id": self.company.id,

@@ -1,3 +1,3 @@
 - Jordi Ballester Alomar \<<jordi.ballester@forgeflow.com>\>
-- Lois Rilo \<<lois.rilo@forgeflow.com>\>
+- Lois Rilo Antelo \<<lois.rilo@forgeflow.com>\>
 - Pimolnat Suntian \<<pimolnats@ecosoft.co.th>\>
