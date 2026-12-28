@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="stock_inventory_request_count_form_view" model="ir.ui.view">
+        <field name="model">stock.request.count</field>
+        <field name="inherit_id" ref="stock.stock_inventory_request_count_form_view" />
+        <field name="arch" type="xml">
+            <field name="inventory_date" position="after">
+                <field name="set_count" />
+            </field>
+        </field>
+    </record>
+</odoo>
