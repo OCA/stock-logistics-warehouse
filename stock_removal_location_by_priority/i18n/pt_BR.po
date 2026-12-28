@@ -10,8 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-05-31 02:38+0000\n"
 "PO-Revision-Date: 2024-05-22 23:59+0000\n"
-"Last-Translator: Rodrigo Macedo <sottomaiormacedotec@users.noreply."
-"translation.odoo-community.org>\n"
+"Last-Translator: Rodrigo Macedo "
+"<sottomaiormacedotec@users.noreply.translation.odoo-community.org>\n"
 "Language-Team: Portuguese (Brazil) (https://www.transifex.com/oca/teams/"
 "23907/pt_BR/)\n"
 "Language: pt_BR\n"
@@ -41,6 +41,7 @@ msgstr "Quantidades"
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_quant__removal_priority
 #: model:res.groups,name:stock_removal_location_by_priority.group_removal_priority
+#: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
 msgid "Removal Priority"
 msgstr "Prioridade de remoção"
 
@@ -54,13 +55,6 @@ msgstr ""
 "ambos os locais."
 
 #. module: stock_removal_location_by_priority
-#. odoo-python
-#: code:addons/stock_removal_location_by_priority/models/stock_quant.py:0
-#, python-format
-msgid "Removal strategy %s not implemented."
-msgstr "Estratégia de remoção %s não implementada."
-
-#. module: stock_removal_location_by_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_quant__removal_priority
 msgid "This priority applies when removing stock and incoming dates are equal."
@@ -72,3 +66,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
 msgid "Use <i>Removal Priority</i> in Locations"
 msgstr "Use <i>Removal Priority</i> em locais"
+
+#, python-format
+#~ msgid "Removal strategy %s not implemented."
+#~ msgstr "Estratégia de remoção %s não implementada."
