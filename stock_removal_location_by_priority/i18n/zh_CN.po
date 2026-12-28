@@ -40,6 +40,7 @@ msgstr "数量分析"
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_quant__removal_priority
 #: model:res.groups,name:stock_removal_location_by_priority.group_removal_priority
+#: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
 msgid "Removal Priority"
 msgstr "移除优先级"
 
@@ -51,13 +52,6 @@ msgid ""
 msgstr "当两个位置的传入日期相等时，将应用删除优先级。"
 
 #. module: stock_removal_location_by_priority
-#. odoo-python
-#: code:addons/stock_removal_location_by_priority/models/stock_quant.py:0
-#, python-format
-msgid "Removal strategy %s not implemented."
-msgstr "未执行删除策略%s。"
-
-#. module: stock_removal_location_by_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_quant__removal_priority
 msgid "This priority applies when removing stock and incoming dates are equal."
@@ -67,3 +61,7 @@ msgstr "当删除库存且输入日期相等时，将应用此优先级。"
 #: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
 msgid "Use <i>Removal Priority</i> in Locations"
 msgstr "使用 <i>移除优先级</i> 位置"
+
+#, python-format
+#~ msgid "Removal strategy %s not implemented."
+#~ msgstr "未执行删除策略%s。"

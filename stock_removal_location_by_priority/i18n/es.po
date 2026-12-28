@@ -40,6 +40,7 @@ msgstr "Cantidades"
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,field_description:stock_removal_location_by_priority.field_stock_quant__removal_priority
 #: model:res.groups,name:stock_removal_location_by_priority.group_removal_priority
+#: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
 msgid "Removal Priority"
 msgstr "Prioridad de retirada"
 
@@ -53,13 +54,6 @@ msgstr ""
 "en ambas ubicaciones."
 
 #. module: stock_removal_location_by_priority
-#. odoo-python
-#: code:addons/stock_removal_location_by_priority/models/stock_quant.py:0
-#, python-format
-msgid "Removal strategy %s not implemented."
-msgstr "Estrategia de retirada %s no implementada."
-
-#. module: stock_removal_location_by_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_location__removal_priority
 #: model:ir.model.fields,help:stock_removal_location_by_priority.field_stock_quant__removal_priority
 msgid "This priority applies when removing stock and incoming dates are equal."
@@ -71,3 +65,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock_removal_location_by_priority.view_stock_config_settings
 msgid "Use <i>Removal Priority</i> in Locations"
 msgstr "Utilice la <i>Prioridad de eliminación</i> en las ubicaciones"
+
+#, python-format
+#~ msgid "Removal strategy %s not implemented."
+#~ msgstr "Estrategia de retirada %s no implementada."
