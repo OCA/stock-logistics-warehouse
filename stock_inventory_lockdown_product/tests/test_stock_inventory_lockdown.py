@@ -109,3 +109,33 @@ class StockInventoryLocationTest(TestStockCommon):
         move.picked = True
         with self.assertRaises(ValidationError):
             move._action_done()
+
+    def test_move_product_in_inventory_to_inventory_location_should_pass(self):
+        inventory = self.env["stock.inventory"].create(
+            {
+                "name": "Lock down location",
+                "location_ids": [(4, self.internal_location.id)],
+                "product_ids": [(4, self.productA.id)],
+                "product_selection": "manual",
+            }
+        )
+        inventory.action_state_to_in_progress()
+        inventory_location = self.env["stock.location"].search(
+            [
+                ("usage", "=", "inventory"),
+                ("company_id", "in", [False, self.env.company.id]),
+            ],
+            limit=1,
+        )
+        move = self.create_stock_move(
+            product=self.productA,
+            origin_id=self.internal_location.id,
+            dest_id=inventory_location.id,
+        )
+        move.reference = "Test inventory move"
+        move._action_confirm()
+        move._action_assign()
+        move._set_quantity_done(5)
+        move.picked = True
+        move._action_done()
+        self.env.flush_all()
