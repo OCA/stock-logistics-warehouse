@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="view_stock_location_tray_type_form" model="ir.ui.view">
         <field name="name">stock.location.tray.type.form</field>
@@ -111,8 +111,8 @@ size.
         </field>
     </record>
     <menuitem
-        action="action_stock_location_tray_type"
         id="menu_stock_location_tray_type"
+        action="action_stock_location_tray_type"
         parent="stock.menu_warehouse_config"
         sequence="10"
     />

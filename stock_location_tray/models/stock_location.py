@@ -5,8 +5,6 @@ from collections import defaultdict
 
 from odoo import api, exceptions, fields, models
 
-from odoo.addons.base_sparse_field.models.fields import Serialized
-
 
 class StockLocation(models.Model):
     _inherit = "stock.location"
@@ -21,7 +19,7 @@ class StockLocation(models.Model):
         compute="_compute_tray_cell_contains_stock",
         help="Used to know if a cell of a Tray location is empty.",
     )
-    tray_matrix = Serialized(string="Cells", compute="_compute_tray_matrix")
+    tray_matrix = fields.Json(string="Cells", compute="_compute_tray_matrix")
     cell_name_format = fields.Char(
         string="Name Format for Cells",
         default=lambda self: self._default_cell_name_format(),
@@ -51,7 +49,7 @@ class StockLocation(models.Model):
     def _compute_tray_matrix(self):
         for location in self:
             if not (location.tray_type_id or location.cell_in_tray_type_id):
-                location.tray_matrix = {}
+                location.tray_matrix = False
                 continue
             location.tray_matrix = location._tray_matrix_for_widget()
 

@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <templates xml:space="preserve">
     <t t-name="stock_location_tray.LocationTrayMatrix">
-        <canvas
-            t-ref="canvas"
-            t-on-click="(ev) => this._onClick(ev)"
-            t-att-style="props.clickAction ? 'cursor: pointer' : ''"
-        />
+        <div t-if="this.cells.length" t-att-style="this.gridStyle">
+            <t t-foreach="this.cells" t-as="cell" t-key="cell.key">
+                <button
+                    type="button"
+                    t-att-disabled="!this.props.clickAction"
+                    t-att-title="'X' + (cell.x + 1) + ' Y' + (cell.y + 1)"
+                    t-att-style="'min-height:26px;border-radius:3px;background:' + (cell.occupied ? '#4e6bfd' : '#ffffff') + ';border:' + (cell.selected ? '4px solid #08a647' : '1px solid #adb5bd')"
+                    t-on-click="() => this.onCell(cell)"
+                />
+            </t>
+        </div>
     </t>
 </templates>

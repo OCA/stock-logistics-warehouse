@@ -39,17 +39,15 @@ class TestLocation(LocationTrayTypeCase):
                 # we show the entire tray, not a cell
                 "selected": [],
                 # we have no stock in this location
-                # fmt: off
                 "cells": [
                     [0, 0, 0, 0],
                     [0, 0, 0, 0],
                 ],
-                # fmt: on
             },
         )
         saved_tray_type = self.tray_location.tray_type_id
         self.tray_location.tray_type_id = False
-        self.assertEqual(self.tray_location.tray_matrix, {})
+        self.assertIs(self.tray_location.tray_matrix, False)
         subloc = self.tray_location.create({"name": "Sub Location"})
         self.tray_location.write({"child_ids": [(6, 0, subloc.id)]})
         message = "Location %s has sub-locations, it cannot be converted to a tray."
@@ -83,12 +81,10 @@ class TestLocation(LocationTrayTypeCase):
                 #   [0, 0, 0, 1],
                 #   [1, 1, 0, 0],
                 #
-                # fmt: off
                 "cells": [
                     [1, 1, 0, 0],
                     [0, 0, 0, 1],
                 ],
-                # fmt: on
             },
         )
 
@@ -121,14 +117,12 @@ class TestLocation(LocationTrayTypeCase):
                 # fields as they make sense for humans. Here, they are offset
                 # by -1 to have the indexes in the matrix.
                 "selected": [6, 2],
-                # fmt: off
                 "cells": [
                     [1, 0, 0, 0, 0, 0, 0, 0],
                     [0, 0, 1, 0, 0, 0, 0, 0],
                     [0, 0, 0, 0, 0, 0, 1, 0],
                     [0, 0, 0, 0, 0, 0, 0, 0],
                 ],
-                # fmt: on
             },
         )
 
@@ -198,7 +192,6 @@ class TestLocation(LocationTrayTypeCase):
             (tray_type.width_per_cell, tray_type.depth_per_cell),
         )
         from_left, from_bottom = cell.tray_cell_center_position()
-        # fmt: off
         expected_left = (
             (total_width / number_of_x)  # width of a cell
             * 2  # we want the center of the cell x3, so we want 2 full cells
@@ -209,7 +202,6 @@ class TestLocation(LocationTrayTypeCase):
             * 1  # we want the center of the cell y2, so we want 1 full cells
             + ((total_depth / number_of_y) / 2)  # + the half of our cell
         )
-        # fmt: on
         self.assertEqual(from_left, expected_left)
         self.assertEqual(from_bottom, expected_bottom)
 

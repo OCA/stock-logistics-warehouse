@@ -3,16 +3,14 @@
 
 from odoo import api, fields, models
 
-from odoo.addons.base_sparse_field.models.fields import Serialized
-
 
 class StockMoveLine(models.Model):
     _inherit = "stock.move.line"
 
-    tray_source_matrix = Serialized(
+    tray_source_matrix = fields.Json(
         string="Source Cell", compute="_compute_tray_matrix"
     )
-    tray_dest_matrix = Serialized(
+    tray_dest_matrix = fields.Json(
         string="Destination Cell", compute="_compute_tray_matrix"
     )
     show_tray_source_location = fields.Boolean(compute="_compute_show_tray_location")

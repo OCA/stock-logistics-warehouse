@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="view_stock_move_line_operation_tree" model="ir.ui.view">
         <field name="name">stock.move.line.operations.tree.tray.type</field>
         <field name="model">stock.move.line</field>
-        <field name="inherit_id" ref="stock.view_stock_move_line_operation_tree" />
+        <field name="inherit_id" ref="stock.view_move_line_tree_detailed" />
         <field name="arch" type="xml">
             <xpath expr="//field[@name='location_dest_id'][2]" position="after">
                 <field name="show_tray_destination_location" column_invisible="True" />
@@ -30,7 +30,7 @@
     <record id="view_stock_move_line_tray" model="ir.ui.view">
         <field name="name">stock.move.line.tray</field>
         <field name="model">stock.move.line</field>
-        <field name="priority">1000</field>
+        <field name="priority" eval="1000" />
         <field name="arch" type="xml">
             <form string="Tray" create="0" edit="0" delete="0">
                 <group

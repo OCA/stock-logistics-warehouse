@@ -1,15 +1,15 @@
 # Copyright 2019 Camptocamp SA
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import api, exceptions, fields, models
+from typing import ClassVar
 
-from odoo.addons.base_sparse_field.models.fields import Serialized
+from odoo import api, exceptions, fields, models
 
 
 class StockLocationTrayType(models.Model):
     _name = "stock.location.tray.type"
     _description = "Stock Location Tray Type"
-    _rec_names_search = ["name", "code"]
+    _rec_names_search: ClassVar[list[str]] = ["name", "code"]
 
     name = fields.Char(required=True)
     code = fields.Char(required=True)
@@ -24,7 +24,7 @@ class StockLocationTrayType(models.Model):
     depth_per_cell = fields.Float(compute="_compute_depth_per_cell")
 
     active = fields.Boolean(default=True)
-    tray_matrix = Serialized(compute="_compute_tray_matrix")
+    tray_matrix = fields.Json(compute="_compute_tray_matrix")
     location_ids = fields.One2many(
         comodel_name="stock.location", inverse_name="tray_type_id"
     )

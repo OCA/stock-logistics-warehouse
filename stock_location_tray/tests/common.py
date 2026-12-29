@@ -2,15 +2,53 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
 from odoo.tests.common import TransactionCase
+from odoo.tools.convert import convert_file
+
+
+def load_demo_fixture(env, module, filenames, required_xmlids):
+    """Load module fixtures in the test transaction if demo is absent."""
+    present = []
+    for xmlid in required_xmlids:
+        record = env.ref(xmlid, raise_if_not_found=False)
+        present.append(bool(record and record.exists()))
+    if all(present):
+        return
+    if any(present):
+        raise AssertionError(f"Incomplete demo fixture for {module}")
+    # Odoo.sh can execute tests before its separate force-demo step.
+    # Do not commit or enable global demo loading from a test.
+    demo_env = env(su=True, context=dict(env.context, install_demo=True))
+    idref = {}
+    for filename in filenames:
+        convert_file(demo_env, module, filename, idref, mode="init", noupdate=True)
+        demo_env.cr.flush()
+    for xmlid in required_xmlids:
+        assert env.ref(xmlid).exists(), xmlid
+
+
+def load_tray_demo(env):
+    load_demo_fixture(
+        env,
+        "stock_location_tray",
+        ("demo/stock_location_tray_type_demo.xml", "demo/stock_location_demo.xml"),
+        (
+            "stock_location_tray.stock_location_tray_type_small_8x",
+            "stock_location_tray.stock_location_tray_demo",
+            "stock_location_tray.stock_location_tray_demo_x3y2",
+        ),
+    )
 
 
 class LocationTrayTypeCase(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+        load_tray_demo(cls.env)
         cls.wh = cls.env.ref("stock.warehouse0")
         cls.stock_location = cls.env.ref("stock.stock_location_stock")
-        cls.product = cls.env.ref("product.product_delivery_02")
+        cls.product = cls.env["product.product"].create(
+            {"name": "Tray test product", "type": "consu", "is_storable": True}
+        )
         cls.tray_location = cls.env.ref("stock_location_tray.stock_location_tray_demo")
         cls.tray_type_small_8x = cls.env.ref(
             "stock_location_tray.stock_location_tray_type_small_8x"

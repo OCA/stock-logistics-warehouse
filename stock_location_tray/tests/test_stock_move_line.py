@@ -15,11 +15,10 @@ class TestStockMoveLine(LocationTrayTypeCase):
         cell2 = self._cell_for(tray_z, x=7, y=3)
         move = StockMove.create(
             {
-                "name": "test_in_1",
                 "location_id": cell1.id,
                 "location_dest_id": cell2.id,
                 "product_id": self.product.id,
-                "product_uom": self.product.uom_id.id,
+                "uom_id": self.product.uom_id.id,
                 "product_uom_qty": 2.0,
             }
         )
@@ -28,7 +27,7 @@ class TestStockMoveLine(LocationTrayTypeCase):
                 "move_id": move.id,
                 "product_id": move.product_id.id,
                 "quantity": 1,
-                "product_uom_id": move.product_uom.id,
+                "uom_id": move.uom_id.id,
                 "location_id": move.location_id.id,
                 "location_dest_id": move.location_dest_id.id,
             }
@@ -43,26 +42,22 @@ class TestStockMoveLine(LocationTrayTypeCase):
             move_line.tray_source_matrix,
             {
                 "selected": [2, 0],
-                # fmt: off
                 "cells": [
                     [0, 0, 1, 0],
                     [0, 0, 0, 0],
                 ],
-                # fmt: on
             },
         )
         self.assertEqual(
             move_line.tray_dest_matrix,
             {
                 "selected": [6, 2],
-                # fmt: off
                 "cells": [
                     [0, 0, 0, 0, 0, 0, 0, 0],
                     [0, 0, 0, 0, 0, 0, 0, 0],
                     [0, 0, 0, 0, 0, 0, 0, 0],
                     [0, 0, 0, 0, 0, 0, 0, 0],
                 ],
-                # fmt: on
             },
         )
 

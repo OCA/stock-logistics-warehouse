@@ -27,14 +27,12 @@ class TestLocationTrayType(LocationTrayTypeCase):
             {
                 "selected": [],  # no selection as this is the "model"
                 # a "full" matrix is generated for display on the UI
-                # fmt: off
                 "cells": [
                     [1, 1, 1, 1, 1, 1],
                     [1, 1, 1, 1, 1, 1],
                     [1, 1, 1, 1, 1, 1],
                     [1, 1, 1, 1, 1, 1],
                 ],
-                # fmt: on
             },
         )
         self.assertEqual(len(tray_type.name_search()), 11)
