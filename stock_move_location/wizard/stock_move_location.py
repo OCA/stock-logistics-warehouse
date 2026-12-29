@@ -67,22 +67,28 @@ class StockMoveLocationWizard(models.TransientModel):
                 rec.destination_location_disable = True
 
     @api.depends_context("company")
-    @api.depends("origin_location_id")
+    @api.depends("origin_location_id", "destination_location_id")
     def _compute_picking_type_id(self):
         for rec in self:
             picking_type = self.env["stock.picking.type"]
-            base_domain = [
-                ("code", "=", "internal"),
-                ("warehouse_id.company_id", "=", self.company_id.id),
-            ]
+            base_domain = rec._get_picking_type_domain()
             if rec.origin_location_id:
                 location_id = rec.origin_location_id
                 if (
                     location_id
                     and rec.picking_type_id
                     and rec.picking_type_id.default_location_src_id == location_id
+                    and (
+                        not rec.destination_location_id
+                        or rec.picking_type_id.default_location_dest_id
+                        == rec.destination_location_id
+                    )
                 ):
                     continue
+                if rec.destination_location_id:
+                    picking_type = first(
+                        rec._get_picking_types_by_locations(base_domain)
+                    )
                 while location_id and not picking_type:
                     domain = [("default_location_src_id", "=", location_id.id)]
                     domain = expression.AND([base_domain, domain])
@@ -92,6 +98,44 @@ class StockMoveLocationWizard(models.TransientModel):
             if not picking_type:
                 picking_type = picking_type.search(base_domain, limit=1)
             rec.picking_type_id = picking_type.id
+
+    def _get_picking_type_domain(self):
+        self.ensure_one()
+        return [
+            ("code", "=", "internal"),
+            ("warehouse_id.company_id", "=", self.company_id.id),
+        ]
+
+    def _get_picking_types_by_locations(self, domain):
+        self.ensure_one()
+        domain = expression.AND(
+            [
+                domain,
+                [
+                    (
+                        "default_location_src_id",
+                        "parent_of",
+                        self.origin_location_id.id,
+                    ),
+                    (
+                        "default_location_dest_id",
+                        "parent_of",
+                        self.destination_location_id.id,
+                    ),
+                ],
+            ]
+        )
+        return (
+            self.env["stock.picking.type"]
+            .search(domain)
+            .sorted(
+                lambda picking_type: (
+                    picking_type.default_location_src_id.parent_path.count("/"),
+                    picking_type.default_location_dest_id.parent_path.count("/"),
+                ),
+                reverse=True,
+            )
+        )
 
     @api.model
     def default_get(self, fields):
