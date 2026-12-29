@@ -1,0 +1,8 @@
+id,name,model_id,group_id/id,operation,domain
+access_vertical_lift_shuttle_stock_user,access_vertical_lift_shuttle stock user,vertical.lift.shuttle,stock.group_stock_user,r,
+access_vertical_lift_shuttle_manager,access_vertical_lift_shuttle stock manager,vertical.lift.shuttle,stock.group_stock_manager,crud,
+access_vertical_lift_operation_pick_stock_user,access_vertical_lift_operation_pick stock user,vertical.lift.operation.pick,stock.group_stock_user,crud,
+access_vertical_lift_operation_put_stock_user,access_vertical_lift_operation_put stock user,vertical.lift.operation.put,stock.group_stock_user,crud,
+access_vertical_lift_operation_inventory_stock_user,access_vertical_lift_operation_inventory stock user,vertical.lift.operation.inventory,stock.group_stock_user,crud,
+access_vertical_lift_command,vertical_lift_command,vertical.lift.command,base.group_user,r,
+access_vertical_lift_manual_barcode,Vertical lift manual barcode,vertical.lift.manual.barcode,stock.group_stock_user,crud,

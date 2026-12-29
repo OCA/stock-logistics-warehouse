@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <record id="sequence_kardex_command" model="ir.sequence">
+        <field name="name">Vertical Lift Commands</field>
+        <field name="code">vertical.lift.command</field>
+        <field name="prefix">L</field>
+        <field name="padding">6</field>
+        <field name="company_id" eval="False" />
+    </record>
+</odoo>

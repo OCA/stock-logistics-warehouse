@@ -1,0 +1,912 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_vertical_lift
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-11-26 16:46+0000\n"
+"Last-Translator: Matjaz Mozetic <matjaz@luxim.si>\n"
+"Language-Team: none\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
+"n%100==4 ? 2 : 3;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/stock_location.py:0
+msgid "<br/>Laser pointer on x%(x)s y%(y)s (%(left)smm, %(bottom)smm)"
+msgstr "<br/>Laserski kazalnik na x%(x)s y%(y)s (%(left)s mm, %(bottom)s mm)"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_kanban
+msgid ""
+"<i class=\"fa fa-ellipsis-v\" role=\"img\" aria-label=\"Manage\" "
+"title=\"Manage\"/>"
+msgstr ""
+"<i class=\"fa fa-ellipsis-v\" role=\"img\" aria-label=\"Upravljaj\" "
+"title=\"Upravljaj\"/>"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_transfer_screen_view
+msgid "<span>/</span>"
+msgstr "<span>/</span>"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.packagings
+msgid "<span>1</span>"
+msgstr "<span>1</span>"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.packagings
+msgid "<span>: </span>"
+msgstr "<span>: </span>"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__answer
+msgid "Answer"
+msgstr "Odgovor"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+msgid "Back to settings"
+msgstr "Nazaj na nastavitve"
+
+#. module: stock_vertical_lift
+#. odoo-javascript
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+#: code:addons/stock_vertical_lift/static/src/js/vertical_lift.esm.js:0
+msgid "Barcode"
+msgstr "Črtna koda"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+msgid "Barcode Input"
+msgstr "Vnos črtne kode"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle___barcode_scanned
+msgid "Barcode Scanned"
+msgstr "Črtna koda skenirana"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/stock_location.py:0
+msgid "Cannot fetch a vertical lift tray on location %s"
+msgstr "Predala vertikalnega skladišča ni mogoče priklicati na lokaciji %s"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__cell
+msgid "Cell"
+msgstr "Celica"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_matrix
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_matrix
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_matrix
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_matrix
+msgid "Cells"
+msgstr "Celice"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_stock_location__vertical_lift_location
+msgid "Check this box to use it as the view for Vertical Lift Shuttles."
+msgstr ""
+"Označite to polje, če jo želite uporabiti kot prikaz za dvigalne module "
+"vertikalnega skladišča."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__command
+msgid "Command"
+msgstr "Ukaz"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_res_company
+msgid "Companies"
+msgstr "Družbe"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_res_config_settings
+msgid "Config Settings"
+msgstr "Nastavitve"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_base.py:0
+#: code:addons/stock_vertical_lift/tests/common.py:0
+#: code:addons/stock_vertical_lift/tests/test_inventory.py:0
+msgid "Congrats, you cleared the queue!"
+msgstr "Čestitamo, izpraznili ste čakalno vrsto!"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__picking_partner_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__picking_partner_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_partner_id
+msgid "Contact"
+msgstr "Stik"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_qty
+msgid "Counted Quantity"
+msgstr "Prešteta količina"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__create_uid
+msgid "Created by"
+msgstr "Ustvaril"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__create_date
+msgid "Created on"
+msgstr "Ustvarjeno"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__current_move_line_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__current_move_line_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__current_move_line_id
+msgid "Current Move Line"
+msgstr "Trenutna postavka premika"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__quant_id
+msgid "Current Quant"
+msgstr "Trenutni kvant"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__product_uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr "Privzeta enota mere pri operacijah z zalogami."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__location_dest_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__location_dest_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__location_dest_id
+msgid "Destination"
+msgstr "Cilj"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__display_name
+msgid "Display Name"
+msgstr "Prikazani naziv"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+msgid "Dropdown menu"
+msgstr "Spustni meni"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__error
+msgid "Error"
+msgstr "Napaka"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_stock_move_line_operation_tree
+msgid "Fetch Destination Tray"
+msgstr "Prikliči ciljni predal"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_location_form
+msgid "Fetch Shuttle Tray"
+msgstr "Prikliči predal dvigalnega modula"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_stock_move_line_operation_tree
+msgid "Fetch Source Tray"
+msgstr "Prikliči izvorni predal"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__hardware
+msgid "Hardware"
+msgstr "Strojna oprema"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__command_ids
+msgid "Hardware commands"
+msgstr "Ukazi strojne opreme"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__id
+msgid "ID"
+msgstr "ID"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped
+msgid ""
+"If this flag is set, it means that when the move was being processed in the "
+"Vertical Lift, the operator decided to skip its processing."
+msgstr ""
+"Če je ta zastavica nastavljena, pomeni, da se je operater med obdelavo "
+"premika v vertikalnem skladišču odločil preskočiti njegovo obdelavo."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__vertical_lift_shuttle__mode__inventory
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+msgid "Inventory"
+msgstr "Inventar"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_stock_location
+msgid "Inventory Locations"
+msgstr "Lokacije inventarja"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_inventory_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_inventory_screen_view
+msgid "Inventory Screen"
+msgstr "Zaslon inventarja"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__inverse_vertical_lift_shuttle_ids
+msgid "Inverse Vertical Lift Shuttle"
+msgstr "Obratni dvigalni modul vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__vertical_lift_location
+msgid "Is a Vertical Lift View Location?"
+msgstr "Je lokacija prikaza vertikalnega skladišča?"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__last_quantity_input
+msgid "Last Quantity Input"
+msgstr "Zadnji vnos količine"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__write_uid
+msgid "Last Updated by"
+msgstr "Zadnji posodobil"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__write_date
+msgid "Last Updated on"
+msgstr "Zadnjič posodobljeno"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+msgid "Lift Simulation"
+msgstr "Simulacija dvigala"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__location_id
+msgid "Location"
+msgstr "Lokacija"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__lot_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__lot_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__lot_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__lot_id
+msgid "Lot/Serial Number"
+msgstr "Lot/serijska številka"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+msgid "Menu"
+msgstr "Meni"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__mode
+msgid "Mode"
+msgstr "Način"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_kanban
+msgid "Mode:"
+msgstr "Način:"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_pick.py:0
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+msgid "Move Lines"
+msgstr "Postavke"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_company__vertical_lift_pick_skipped_last
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_skipped_last
+msgid ""
+"Move lines skipped by the operator are proposed again only once the other "
+"move lines have been processed."
+msgstr ""
+"Postavke premikov, ki jih je izvajalec preskočil, se znova predlagajo šele, "
+"ko so obdelane vse druge postavke premikov."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__name
+msgid "Name"
+msgstr "Naziv"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+msgid "Network"
+msgstr "Omrežje"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+msgid "No free space for tray type %(name)s in this shuttle."
+msgstr "V tem dvigalnem modulu ni prostega prostora za tip predala %(name)s."
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_pick.py:0
+msgid "No location found for barcode %(barcode)s"
+msgstr "Za črtno kodo %(barcode)s ni najdene lokacije"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+msgid "No move line found for barcode %(barcode)s"
+msgstr "Za črtno kodo %(barcode)s ni najdene postavke premika"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+msgid "No tray type found for barcode %(barcode)s"
+msgstr "Za črtno kodo %(barcode)s ni najdenega tipa predala"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__number_of_ops
+msgid "Number of Operations"
+msgstr "Število operacij"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__number_of_ops_all
+msgid "Number of Operations in all shuttles"
+msgstr "Število operacij v vseh dvigalnih modulih"
+
+#. module: stock_vertical_lift
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_base_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_inventory_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_pick_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_put_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_transfer_shuttle_id_unique
+msgid "One pick can be run at a time for a shuttle."
+msgstr "Za dvigalni modul se lahko hkrati izvaja samo en prevzem."
+
+#. module: stock_vertical_lift
+#: model_terms:ir.actions.act_window,help:stock_vertical_lift.vertical_lift_shuttle_action
+msgid "Open the Shuttle Interface."
+msgstr "Odprite vmesnik dvigalnega modula."
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/stock_location.py:0
+msgid "Opening tray %(name)s."
+msgstr "Odpiranje predala %(name)s."
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+msgid "Operations"
+msgstr "Operacije"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__number_of_ops
+msgid "Operations to Process"
+msgstr "Operacije za obdelavo"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__package_id
+msgid "Package"
+msgstr "Pakiranje"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_packagings
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__product_packagings
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__product_packagings
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__product_packagings
+msgid "Packaging"
+msgstr "Pakiranje"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__vertical_lift_shuttle__mode__pick
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+msgid "Pick"
+msgstr "Prevzem"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_pick_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_pick_screen_view
+msgid "Pick Screen"
+msgstr "Zaslon prevzema"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_company__vertical_lift_pick_skipped_last
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_skipped_last
+msgid "Pick skipped lines last"
+msgstr "Preskočene postavke komisioniraj na koncu"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_company__vertical_lift_pick_by_priority
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_by_priority
+msgid "Pick urgent transfers first"
+msgstr "Najprej komisioniraj nujne prenose"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__port
+msgid "Port"
+msgstr "Vrata"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__product_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__product_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__product_id
+msgid "Product"
+msgstr "Proizvod"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "Premiki proizvoda (postavka premika zaloge)"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+msgid "Propose skipped move lines once the others are done"
+msgstr "Predlagaj preskočene postavke premikov, ko so vse druge obdelane"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+msgid "Propose the move lines of the most urgent transfers first"
+msgstr "Najprej predlagaj postavke premikov najnujnejših prenosov"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_company__vertical_lift_pick_by_priority
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_by_priority
+msgid ""
+"Propose the move lines of the most urgent transfers first, using the "
+"transfer's priority and scheduled date."
+msgstr ""
+"Najprej predlagaj postavke premikov najnujnejših prenosov glede na "
+"prioriteto in načrtovani datum posameznega prenosa."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__vertical_lift_shuttle__mode__put
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+msgid "Put"
+msgstr "Vstavi"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_put_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_put_screen_view
+msgid "Put-Away Screen"
+msgstr "Zaslon uskladiščenja"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__quantity
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__quantity
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__quantity
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_inventory_screen_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_transfer_screen_view
+msgid "Quantity"
+msgstr "Količina"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__quantity_input
+msgid "Quantity Input"
+msgstr "Vnos količine"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_inventory.py:0
+#: model:ir.model,name:stock_vertical_lift.model_stock_quant
+msgid "Quants"
+msgstr "Kvanti"
+
+#. module: stock_vertical_lift
+#: model:product.template,name:stock_vertical_lift.product_recovery_socks_product_template
+msgid "Recovery Socks"
+msgstr "Nogavice za okrevanje"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick__picking_origin
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put__picking_origin
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_origin
+msgid "Reference of the document"
+msgstr "Sklic dokumenta"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+msgid "Release"
+msgstr "Izpusti"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_location_form
+msgid "Release Shuttle Tray"
+msgstr "Sprosti predal dvigalnega modula"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+msgid "Release tray"
+msgstr "Sprosti predal"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+msgid "Releasing tray"
+msgstr "Sproščanje predala"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_button_view
+msgid "Reopen Screen"
+msgstr "Ponovno odpri zaslon"
+
+#. module: stock_vertical_lift
+#: model:product.template,name:stock_vertical_lift.product_running_socks_product_template
+msgid "Running Socks"
+msgstr "Tekaške nogavice"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+msgid "Save"
+msgstr "Shrani"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+msgid "Save & Release"
+msgstr "Shrani in sprosti"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_config_settings__vertical_lift_secret
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+msgid "Secret for Vertical Lift API"
+msgstr "Skrivnost za API vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__server
+msgid "Server"
+msgstr "Strežnik"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_kanban
+msgid "Settings"
+msgstr "Nastavitve"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__shuttle_id
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__shuttle
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+msgid "Shuttle"
+msgstr "Dvigalni modul"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+msgid "Shuttle Name"
+msgstr "Naziv dvigalnega modula"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_pick_screen_view
+msgid "Skip"
+msgstr "Preskoči"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped_date
+msgid "Skipped in Vertical Lift on"
+msgstr "Datum in čas preskočitve postavke v vertikalnem skladišču"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped
+msgid "Skipped in Vertical Lift?"
+msgstr "Preskočeno v vertikalnem skladišču?"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__picking_origin
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__picking_origin
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_origin
+msgid "Source Document"
+msgstr "Izvorni dokument"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__state
+msgid "State"
+msgstr "Stanje"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_stock_move
+msgid "Stock Move"
+msgstr "Premik zaloge"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_qty
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_qty
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_qty
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_qty
+msgid "Stock Quantity"
+msgstr "Količina zaloge"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_base__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__location_id
+msgid ""
+"The Shuttle source location for Pick operations and destination location for "
+"Put operations."
+msgstr ""
+"Izvorna lokacija dvigalnega modula za operacije prevzema in ciljna lokacija "
+"za operacije vstavljanja."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__package_id
+msgid "The package containing this quant"
+msgstr "Pakiranje, ki vsebuje ta kvant"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__product_qty
+msgid "The product's counted quantity."
+msgstr "Prešteta količina proizvoda."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick__picking_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put__picking_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_id
+msgid "The stock operation where the packing has been made"
+msgstr "Skladiščna operacija, pri kateri je bilo izvedeno pakiranje"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__picking_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__picking_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_id
+msgid "Transfer"
+msgstr "Premestitev"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__tray
+msgid "Tray"
+msgstr "Predal"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_type_code
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_type_code
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_type_code
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_type_code
+msgid "Tray Code"
+msgstr "Koda predala"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_location_id
+msgid "Tray Location"
+msgstr "Lokacija predala"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_name
+msgid "Tray Name"
+msgstr "Naziv predala"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_type_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_type_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_type_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_type_id
+msgid "Tray Type"
+msgstr "Tip predala"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_uom_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__product_uom_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__product_uom_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__product_uom_id
+msgid "Unit of Measure"
+msgstr "Enota mere"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_command.py:0
+msgid "Unknown record %(name)s"
+msgstr "Neznan zapis %(name)s"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__use_tls
+msgid "Use Tls"
+msgstr "Uporabi TLS"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_base___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle___barcode_scanned
+msgid "Value of the last barcode scanned."
+msgstr "Vrednost zadnje skenirane črtne kode."
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+msgid "Vertical Lift"
+msgstr "Vertikalno skladišče"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_quant__vertical_lift_done
+msgid "Vertical Lift Done"
+msgstr "Vertikalno skladišče končano"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__vertical_lift_kind
+msgid "Vertical Lift Kind"
+msgstr "Vrsta vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_base
+msgid "Vertical Lift Operation - Base"
+msgstr "Operacija vertikalnega skladišča - osnova"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_transfer
+msgid "Vertical Lift Operation - Transfer"
+msgstr "Operacija vertikalnega skladišča - transfer"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_inventory
+msgid "Vertical Lift Operation Inventory"
+msgstr "Operacija inventarja vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_pick
+msgid "Vertical Lift Operation Pick"
+msgstr "Operacija prevzema vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_put
+msgid "Vertical Lift Operation Put"
+msgstr "Operacija vstavljanja vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_shuttle
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__vertical_lift_shuttle_id
+msgid "Vertical Lift Shuttle"
+msgstr "Dvigalni modul vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.actions.act_window,name:stock_vertical_lift.vertical_lift_shuttle_action
+#: model:ir.ui.menu,name:stock_vertical_lift.vertical_lift_shuttle
+msgid "Vertical Lift Shuttles"
+msgstr "Dvigalni moduli vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_quant__vertical_lift_tray_id
+msgid "Vertical Lift Tray"
+msgstr "Predal vertikalnega skladišča"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__view
+msgid "View"
+msgstr "Prikaz"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped_date
+msgid ""
+"When the operator decided to skip this move line while it was being "
+"processed in the Vertical Lift. Skipped lines are proposed again once the "
+"other lines are processed, oldest skip first."
+msgstr ""
+"Kdaj je operater med obdelavo v vertikalnem skladišču preskočil to postavko "
+"premika. Ko so vse druge postavke obdelane, sistem znova predlaga preskočene "
+"postavke v vrstnem redu, v katerem so bile preskočene."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_x
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_x
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_x
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_x
+msgid "X"
+msgstr "X"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_y
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_y
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_y
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_y
+msgid "Y"
+msgstr "Y"
+
+#. module: stock_vertical_lift
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_shuttle_location_id_unique
+msgid "You cannot have two shuttles using the same location."
+msgstr "Dva dvigalna modula ne moreta uporabljati iste lokacije."
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_command
+msgid "commands sent to the shuttle"
+msgstr "ukazi, poslani dvigalnemu modulu"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__server
+msgid "hostname or IP address of the server"
+msgstr "ime gostitelja ali IP-naslov strežnika"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__port
+msgid "network port of the server on which to send the message"
+msgstr "omrežna vrata strežnika, na katera se pošlje sporočilo"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__use_tls
+msgid "set this if the server expects TLS wrapped communication"
+msgstr "nastavite to, če strežnik pričakuje komunikacijo, ovito s TLS"
+
+#~ msgid "Action to input a barcode"
+#~ msgstr "Dejanje za vnos črtne kode"
+
+#~ msgid "Confirm"
+#~ msgstr "Potrdi"

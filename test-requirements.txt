@@ -1,0 +1,4 @@
+
+# Temporary unreleased dependencies
+odoo-addon-web-notify @ git+https://github.com/KKamaa/web.git@6b43310708568b16b45e517b079a3a69a2a57aff#subdirectory=web_notify
+odoo-addon-stock-location-tray @ git+https://github.com/KKamaa/stock-logistics-warehouse.git@0df2f62f015d1ae6885f98c0f76391a8c9d83c65#subdirectory=stock_location_tray

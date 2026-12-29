@@ -1,0 +1,1041 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_vertical_lift
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:30+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/stock_location.py:0
+#, fuzzy
+msgid "<br/>Laser pointer on x%(x)s y%(y)s (%(left)smm, %(bottom)smm)"
+msgstr "<br/>Punteiro láser en x%(x)s y%(y)s (%(left)smm, %(bottom)smm)"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_kanban
+#, fuzzy
+msgid "<i class=\"fa fa-ellipsis-v\" role=\"img\" aria-label=\"Manage\" title=\"Manage\"/>"
+msgstr ""
+"<i class=\"fa fa-ellipsis-v\" role=\"img\" aria-label=\"Xestionar\" "
+"title=\"Xestionar\"/>"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_transfer_screen_view
+msgid "<span>/</span>"
+msgstr ""
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.packagings
+msgid "<span>1</span>"
+msgstr ""
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.packagings
+msgid "<span>: </span>"
+msgstr ""
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__answer
+#, fuzzy
+msgid "Answer"
+msgstr "Resposta"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+#, fuzzy
+msgid "Back to settings"
+msgstr "Volver aos axustes"
+
+#. module: stock_vertical_lift
+#. odoo-javascript
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+#: code:addons/stock_vertical_lift/static/src/js/vertical_lift.esm.js:0
+#, fuzzy
+msgid "Barcode"
+msgstr "Código de barras"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#, fuzzy
+msgid "Barcode Input"
+msgstr "Entrada de código de barras"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer___barcode_scanned
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle___barcode_scanned
+#, fuzzy
+msgid "Barcode Scanned"
+msgstr "Código de barras escaneado"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/stock_location.py:0
+#, fuzzy
+msgid "Cannot fetch a vertical lift tray on location %s"
+msgstr "Non se pode coller unha bandexa do elevador vertical na localización %s"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__cell
+#, fuzzy
+msgid "Cell"
+msgstr "Cela"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_matrix
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_matrix
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_matrix
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_matrix
+#, fuzzy
+msgid "Cells"
+msgstr "Celas"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_stock_location__vertical_lift_location
+#, fuzzy
+msgid "Check this box to use it as the view for Vertical Lift Shuttles."
+msgstr ""
+"Marque esta caixa para usalo como vista para as lanzadeiras de elevación "
+"vertical."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__command
+#, fuzzy
+msgid "Command"
+msgstr "Comando"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_res_company
+#, fuzzy
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_res_config_settings
+#, fuzzy
+msgid "Config Settings"
+msgstr "Axustes de configuración"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_base.py:0
+#: code:addons/stock_vertical_lift/tests/common.py:0
+#: code:addons/stock_vertical_lift/tests/test_inventory.py:0
+#, fuzzy
+msgid "Congrats, you cleared the queue!"
+msgstr "Parabéns, baleirou a cola!"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__picking_partner_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__picking_partner_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_partner_id
+#, fuzzy
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_qty
+#, fuzzy
+msgid "Counted Quantity"
+msgstr "Cantidade contada"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__create_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__create_uid
+#, fuzzy
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__create_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__create_date
+#, fuzzy
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__current_move_line_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__current_move_line_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__current_move_line_id
+#, fuzzy
+msgid "Current Move Line"
+msgstr "Liña de movemento actual"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__quant_id
+#, fuzzy
+msgid "Current Quant"
+msgstr "Quant actual"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__product_uom_id
+#, fuzzy
+msgid "Default unit of measure used for all stock operations."
+msgstr ""
+"Unidade de medida predeterminada utilizada para todas as operacións de "
+"existencias."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__location_dest_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__location_dest_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__location_dest_id
+#, fuzzy
+msgid "Destination"
+msgstr "Destino"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__display_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__display_name
+#, fuzzy
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#, fuzzy
+msgid "Dropdown menu"
+msgstr "Menú despregable"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__error
+#, fuzzy
+msgid "Error"
+msgstr "Erro"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_stock_move_line_operation_tree
+#, fuzzy
+msgid "Fetch Destination Tray"
+msgstr "Coller a bandexa de destino"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_location_form
+#, fuzzy
+msgid "Fetch Shuttle Tray"
+msgstr "Coller a bandexa da lanzadeira"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_stock_move_line_operation_tree
+#, fuzzy
+msgid "Fetch Source Tray"
+msgstr "Coller a bandexa de orixe"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__hardware
+#, fuzzy
+msgid "Hardware"
+msgstr "Hardware"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__command_ids
+#, fuzzy
+msgid "Hardware commands"
+msgstr "Comandos de hardware"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__id
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped
+#, fuzzy
+msgid ""
+"If this flag is set, it means that when the move was being processed in the "
+"Vertical Lift, the operator decided to skip its processing."
+msgstr ""
+"Se esta marca está activada, significa que cando o movemento se estaba "
+"procesando no elevador vertical, o operador decidiu omitir o seu "
+"procesamento."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__vertical_lift_shuttle__mode__inventory
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+#, fuzzy
+msgid "Inventory"
+msgstr "Inventario"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_stock_location
+#, fuzzy
+msgid "Inventory Locations"
+msgstr "Localizacións de inventario"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_inventory_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_inventory_screen_view
+#, fuzzy
+msgid "Inventory Screen"
+msgstr "Pantalla de inventario"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__inverse_vertical_lift_shuttle_ids
+#, fuzzy
+msgid "Inverse Vertical Lift Shuttle"
+msgstr "Lanzadeira de elevación vertical inversa"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__vertical_lift_location
+#, fuzzy
+msgid "Is a Vertical Lift View Location?"
+msgstr "É unha localización de vista do elevador vertical?"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__last_quantity_input
+#, fuzzy
+msgid "Last Quantity Input"
+msgstr "Última cantidade introducida"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__write_uid
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__write_uid
+#, fuzzy
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__write_date
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__write_date
+#, fuzzy
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+#, fuzzy
+msgid "Lift Simulation"
+msgstr "Simulación do elevador"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__location_id
+#, fuzzy
+msgid "Location"
+msgstr "Localización"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__lot_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__lot_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__lot_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__lot_id
+#, fuzzy
+msgid "Lot/Serial Number"
+msgstr "Número de lote/serie"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+#, fuzzy
+msgid "Menu"
+msgstr "Menú"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__mode
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__mode
+#, fuzzy
+msgid "Mode"
+msgstr "Modo"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_kanban
+#, fuzzy
+msgid "Mode:"
+msgstr "Modo:"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_pick.py:0
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+#, fuzzy
+msgid "Move Lines"
+msgstr "Liñas de movemento"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_company__vertical_lift_pick_skipped_last
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_skipped_last
+#, fuzzy
+msgid ""
+"Move lines skipped by the operator are proposed again only once the other "
+"move lines have been processed."
+msgstr ""
+"As liñas de movemento omitidas polo operador vólvense propoñer só unha vez "
+"procesadas as demais liñas de movemento."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__name
+#, fuzzy
+msgid "Name"
+msgstr "Nome"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+#, fuzzy
+msgid "Network"
+msgstr "Rede"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+#, fuzzy
+msgid "No free space for tray type %(name)s in this shuttle."
+msgstr "Non hai espazo libre para o tipo de bandexa %(name)s nesta lanzadeira."
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_pick.py:0
+#, fuzzy
+msgid "No location found for barcode %(barcode)s"
+msgstr "Non se atopou ningunha localización para o código de barras %(barcode)s"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+#, fuzzy
+msgid "No move line found for barcode %(barcode)s"
+msgstr ""
+"Non se atopou ningunha liña de movemento para o código de barras %(barcode)s"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_put.py:0
+#, fuzzy
+msgid "No tray type found for barcode %(barcode)s"
+msgstr ""
+"Non se atopou ningún tipo de bandexa para o código de barras %(barcode)s"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__number_of_ops
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__number_of_ops
+#, fuzzy
+msgid "Number of Operations"
+msgstr "Número de operacións"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__number_of_ops_all
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__number_of_ops_all
+#, fuzzy
+msgid "Number of Operations in all shuttles"
+msgstr "Número de operacións en todas as lanzadeiras"
+
+#. module: stock_vertical_lift
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_base_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_inventory_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_pick_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_put_shuttle_id_unique
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_operation_transfer_shuttle_id_unique
+#, fuzzy
+msgid "One pick can be run at a time for a shuttle."
+msgstr "Só se pode executar unha recollida á vez por lanzadeira."
+
+#. module: stock_vertical_lift
+#: model_terms:ir.actions.act_window,help:stock_vertical_lift.vertical_lift_shuttle_action
+#, fuzzy
+msgid "Open the Shuttle Interface."
+msgstr "Abrir a interface da lanzadeira."
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/stock_location.py:0
+#, fuzzy
+msgid "Opening tray %(name)s."
+msgstr "Abrindo a bandexa %(name)s."
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+#, fuzzy
+msgid "Operations"
+msgstr "Operacións"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__number_of_ops
+#, fuzzy
+msgid "Operations to Process"
+msgstr "Operacións para procesar"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__package_id
+#, fuzzy
+msgid "Package"
+msgstr "Paquete"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_packagings
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__product_packagings
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__product_packagings
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__product_packagings
+#, fuzzy
+msgid "Packaging"
+msgstr "Embalaxe"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__vertical_lift_shuttle__mode__pick
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+#, fuzzy
+msgid "Pick"
+msgstr "Preparar"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_pick_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_pick_screen_view
+#, fuzzy
+msgid "Pick Screen"
+msgstr "Pantalla de recollida"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_company__vertical_lift_pick_skipped_last
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_skipped_last
+#, fuzzy
+msgid "Pick skipped lines last"
+msgstr "Recoller as liñas omitidas ao final"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_company__vertical_lift_pick_by_priority
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_by_priority
+#, fuzzy
+msgid "Pick urgent transfers first"
+msgstr "Recoller primeiro os traslados urxentes"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__port
+#, fuzzy
+msgid "Port"
+msgstr "Porto"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__product_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__product_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__product_id
+#, fuzzy
+msgid "Product"
+msgstr "Produto"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_stock_move_line
+#, fuzzy
+msgid "Product Moves (Stock Move Line)"
+msgstr "Movementos de produto (liña de movemento de existencias)"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+#, fuzzy
+msgid "Propose skipped move lines once the others are done"
+msgstr "Propoñer as liñas de movemento omitidas unha vez feitas as demais"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+#, fuzzy
+msgid "Propose the move lines of the most urgent transfers first"
+msgstr "Propoñer primeiro as liñas de movemento dos traslados máis urxentes"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_company__vertical_lift_pick_by_priority
+#: model:ir.model.fields,help:stock_vertical_lift.field_res_config_settings__vertical_lift_pick_by_priority
+#, fuzzy
+msgid ""
+"Propose the move lines of the most urgent transfers first, using the "
+"transfer's priority and scheduled date."
+msgstr ""
+"Propoñer primeiro as liñas de movemento dos traslados máis urxentes, usando "
+"a prioridade e a data prevista do traslado."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__vertical_lift_shuttle__mode__put
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+#, fuzzy
+msgid "Put"
+msgstr "Colocación"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_put_button_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_put_screen_view
+#, fuzzy
+msgid "Put-Away Screen"
+msgstr "Pantalla de colocación"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__quantity
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__quantity
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__quantity
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_inventory_screen_view
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_transfer_screen_view
+#, fuzzy
+msgid "Quantity"
+msgstr "Cantidade"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__quantity_input
+#, fuzzy
+msgid "Quantity Input"
+msgstr "Entrada de cantidade"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_operation_inventory.py:0
+#: model:ir.model,name:stock_vertical_lift.model_stock_quant
+#, fuzzy
+msgid "Quants"
+msgstr "Cantos"
+
+#. module: stock_vertical_lift
+#: model:product.template,name:stock_vertical_lift.product_recovery_socks_product_template
+#, fuzzy
+msgid "Recovery Socks"
+msgstr "Calcetíns de recuperación"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick__picking_origin
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put__picking_origin
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_origin
+#, fuzzy
+msgid "Reference of the document"
+msgstr "Referencia do documento"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#, fuzzy
+msgid "Release"
+msgstr "Versión"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.view_location_form
+#, fuzzy
+msgid "Release Shuttle Tray"
+msgstr "Liberar a bandexa da lanzadeira"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+#, fuzzy
+msgid "Release tray"
+msgstr "Liberar a bandexa"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_shuttle.py:0
+#, fuzzy
+msgid "Releasing tray"
+msgstr "Liberando a bandexa"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_button_view
+#, fuzzy
+msgid "Reopen Screen"
+msgstr "Reabrir a pantalla"
+
+#. module: stock_vertical_lift
+#: model:product.template,name:stock_vertical_lift.product_running_socks_product_template
+#, fuzzy
+msgid "Running Socks"
+msgstr "Calcetíns para correr"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#, fuzzy
+msgid "Save"
+msgstr "Gardar"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_base_screen_view
+#, fuzzy
+msgid "Save & Release"
+msgstr "Gardar e liberar"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_res_config_settings__vertical_lift_secret
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+#, fuzzy
+msgid "Secret for Vertical Lift API"
+msgstr "Segredo para a API do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__server
+#, fuzzy
+msgid "Server"
+msgstr "Servidor"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_kanban
+#, fuzzy
+msgid "Settings"
+msgstr "Axustes"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_command__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__shuttle_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__shuttle_id
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__shuttle
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_form_menu
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+#, fuzzy
+msgid "Shuttle"
+msgstr "Lanzadeira"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_shuttle_view_form
+#, fuzzy
+msgid "Shuttle Name"
+msgstr "Nome da lanzadeira"
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.vertical_lift_operation_pick_screen_view
+#, fuzzy
+msgid "Skip"
+msgstr "Saltar"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped_date
+#, fuzzy
+msgid "Skipped in Vertical Lift on"
+msgstr "Omitido no elevador vertical o"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped
+#, fuzzy
+msgid "Skipped in Vertical Lift?"
+msgstr "Omitido no elevador vertical?"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__picking_origin
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__picking_origin
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_origin
+#, fuzzy
+msgid "Source Document"
+msgstr "Documento de orixe"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_base__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__state
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__state
+#, fuzzy
+msgid "State"
+msgstr "Estado"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_stock_move
+#, fuzzy
+msgid "Stock Move"
+msgstr "Movemento de existencias"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_qty
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_qty
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_qty
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_qty
+#, fuzzy
+msgid "Stock Quantity"
+msgstr "Cantidade en existencias"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_base__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer__location_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__location_id
+#, fuzzy
+msgid ""
+"The Shuttle source location for Pick operations and destination location for"
+" Put operations."
+msgstr ""
+"A localización de orixe da lanzadeira para as operacións de recollida e a "
+"localización de destino para as operacións de colocación."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__package_id
+#, fuzzy
+msgid "The package containing this quant"
+msgstr "O paquete que contén este quant"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory__product_qty
+#, fuzzy
+msgid "The product's counted quantity."
+msgstr "A cantidade contada do produto."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick__picking_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put__picking_id
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_id
+#, fuzzy
+msgid "The stock operation where the packing has been made"
+msgstr "A operación de existencias na que se creou o paquete"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__picking_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__picking_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__picking_id
+#, fuzzy
+msgid "Transfer"
+msgstr "Traslado"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__tray
+#, fuzzy
+msgid "Tray"
+msgstr "Bandexa"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_type_code
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_type_code
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_type_code
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_type_code
+#, fuzzy
+msgid "Tray Code"
+msgstr "Código da bandexa"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_location_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_location_id
+#, fuzzy
+msgid "Tray Location"
+msgstr "Localización da bandexa"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_name
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_name
+#, fuzzy
+msgid "Tray Name"
+msgstr "Nome da bandexa"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_type_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_type_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_type_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_type_id
+#, fuzzy
+msgid "Tray Type"
+msgstr "Tipo de bandexa"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__product_uom_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__product_uom_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__product_uom_id
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__product_uom_id
+#, fuzzy
+msgid "Unit of Measure"
+msgstr "Unidade de medida"
+
+#. module: stock_vertical_lift
+#. odoo-python
+#: code:addons/stock_vertical_lift/models/vertical_lift_command.py:0
+#, fuzzy
+msgid "Unknown record %(name)s"
+msgstr "Rexistro descoñecido %(name)s"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_shuttle__use_tls
+#, fuzzy
+msgid "Use Tls"
+msgstr "Usar TLS"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_base___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_inventory___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_pick___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_put___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_operation_transfer___barcode_scanned
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle___barcode_scanned
+#, fuzzy
+msgid "Value of the last barcode scanned."
+msgstr "Valor do último código de barras escaneado."
+
+#. module: stock_vertical_lift
+#: model_terms:ir.ui.view,arch_db:stock_vertical_lift.res_config_settings_view_form
+#, fuzzy
+msgid "Vertical Lift"
+msgstr "Elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_quant__vertical_lift_done
+#, fuzzy
+msgid "Vertical Lift Done"
+msgstr "Feito no elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__vertical_lift_kind
+#, fuzzy
+msgid "Vertical Lift Kind"
+msgstr "Tipo de elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_base
+#, fuzzy
+msgid "Vertical Lift Operation - Base"
+msgstr "Operación do elevador vertical - Base"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_transfer
+#, fuzzy
+msgid "Vertical Lift Operation - Transfer"
+msgstr "Operación do elevador vertical - Traslado"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_inventory
+#, fuzzy
+msgid "Vertical Lift Operation Inventory"
+msgstr "Operación de inventario do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_pick
+#, fuzzy
+msgid "Vertical Lift Operation Pick"
+msgstr "Operación de recollida do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_operation_put
+#, fuzzy
+msgid "Vertical Lift Operation Put"
+msgstr "Operación de colocación do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_shuttle
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_location__vertical_lift_shuttle_id
+#, fuzzy
+msgid "Vertical Lift Shuttle"
+msgstr "Lanzadeira do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.actions.act_window,name:stock_vertical_lift.vertical_lift_shuttle_action
+#: model:ir.ui.menu,name:stock_vertical_lift.vertical_lift_shuttle
+#, fuzzy
+msgid "Vertical Lift Shuttles"
+msgstr "Lanzadeiras do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_stock_quant__vertical_lift_tray_id
+#, fuzzy
+msgid "Vertical Lift Tray"
+msgstr "Bandexa do elevador vertical"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields.selection,name:stock_vertical_lift.selection__stock_location__vertical_lift_kind__view
+#, fuzzy
+msgid "View"
+msgstr "Vista"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_stock_move_line__vertical_lift_skipped_date
+#, fuzzy
+msgid ""
+"When the operator decided to skip this move line while it was being "
+"processed in the Vertical Lift. Skipped lines are proposed again once the "
+"other lines are processed, oldest skip first."
+msgstr ""
+"Cando o operador decidiu omitir esta liña de movemento mentres se procesaba "
+"no elevador vertical. As liñas omitidas propóñense de novo unha vez "
+"procesadas as demais liñas, primeiro as omitidas hai máis tempo."
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_x
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_x
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_x
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_x
+msgid "X"
+msgstr ""
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_inventory__tray_y
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_pick__tray_y
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_put__tray_y
+#: model:ir.model.fields,field_description:stock_vertical_lift.field_vertical_lift_operation_transfer__tray_y
+msgid "Y"
+msgstr ""
+
+#. module: stock_vertical_lift
+#: model:ir.model.constraint,message:stock_vertical_lift.constraint_vertical_lift_shuttle_location_id_unique
+#, fuzzy
+msgid "You cannot have two shuttles using the same location."
+msgstr "Non pode ter dúas lanzadeiras usando a mesma localización."
+
+#. module: stock_vertical_lift
+#: model:ir.model,name:stock_vertical_lift.model_vertical_lift_command
+#, fuzzy
+msgid "commands sent to the shuttle"
+msgstr "comandos enviados á lanzadeira"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__server
+#, fuzzy
+msgid "hostname or IP address of the server"
+msgstr "nome de host ou enderezo IP do servidor"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__port
+#, fuzzy
+msgid "network port of the server on which to send the message"
+msgstr "porto de rede do servidor ao que enviar a mensaxe"
+
+#. module: stock_vertical_lift
+#: model:ir.model.fields,help:stock_vertical_lift.field_vertical_lift_shuttle__use_tls
+#, fuzzy
+msgid "set this if the server expects TLS wrapped communication"
+msgstr "Active isto se o servidor espera comunicación envolta en TLS"
