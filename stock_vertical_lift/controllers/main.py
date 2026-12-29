@@ -19,8 +19,8 @@ class VerticalLiftController(http.Controller):
             rec = request.env["vertical.lift.command"].sudo().record_answer(answer)
             return str(rec.id)
         else:
-            _logger.error("secret mismatch: %r", secret)
-            return Unauthorized()
+            _logger.warning("Vertical lift authentication failed")
+            raise Unauthorized()
 
     def _security_check(self, secret):
         if not secret or not secret.strip():
@@ -49,6 +49,6 @@ class VerticalLiftController(http.Controller):
         secret = (
             request.env["ir.config_parameter"]
             .sudo()
-            .get_param("stock_vertical_lift.secret", None)
+            .get_str("stock_vertical_lift.secret")
         )
         return secret

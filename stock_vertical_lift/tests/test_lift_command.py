@@ -18,9 +18,11 @@ class TestLiftCommand(VerticalLiftCase):
         command_id = self.shuttle.command_ids[0]
         message = "Unknown record"
         method_name = "odoo.addons.stock_vertical_lift.models.vertical_lift_command"
-        with mute_logger(method_name):
-            with self.assertRaisesRegex(exceptions.UserError, message):
-                command_id.record_answer("0|test|1")
+        with (
+            mute_logger(method_name),
+            self.assertRaisesRegex(exceptions.UserError, message),
+        ):
+            command_id.record_answer("0|test|1")
         command_id.record_answer(f"0|{command_id.name}|1")
         self.shuttle.command_ids.create(
             {
@@ -52,7 +54,7 @@ class TestLiftCommand(VerticalLiftCase):
         # Test 2: param ``stock_vertical_lift.delete_command_after_days`` set, but
         # the given value is not an integer
         # => command not deleted
-        param_obj.set_param(param_key, "asd")
+        param_obj.set_str(param_key, "asd")
         command_obj._autovacuum_commands()
         self.assertTrue(command.exists())
 
@@ -60,7 +62,7 @@ class TestLiftCommand(VerticalLiftCase):
         # the command is created later than the time limit (limit is 10 days, method is
         # executed 5 days after the command creation)
         # => command not deleted
-        param_obj.set_param(param_key, 10)
+        param_obj.set_str(param_key, "10")
         with freeze_time(fields.Date.add(create_date, days=5)):
             command_obj._autovacuum_commands()
         self.assertTrue(command.exists())
@@ -69,7 +71,7 @@ class TestLiftCommand(VerticalLiftCase):
         # the command is created earlier than the time limit (limit is 10 days, method
         # is executed 15 days after the command creation)
         # => command not deleted
-        param_obj.set_param(param_key, 10)
+        param_obj.set_str(param_key, "10")
         with freeze_time(fields.Date.add(create_date, days=15)):
             command_obj._autovacuum_commands()
         self.assertFalse(command.exists())

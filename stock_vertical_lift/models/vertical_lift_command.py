@@ -52,7 +52,7 @@ class VerticalLiftCommand(models.Model):
         _logger.info("Vacuuming ``vertical.lift.command`` records")
         count = 0
         param = self.env["ir.config_parameter"].sudo()
-        value = param.get_param("stock_vertical_lift.delete_command_after_days")
+        value = param.get_str("stock_vertical_lift.delete_command_after_days")
         if value:
             try:
                 days = int(value)  # ``value`` is a str, try casting to int

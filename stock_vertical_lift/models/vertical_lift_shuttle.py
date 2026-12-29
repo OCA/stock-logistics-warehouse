@@ -5,13 +5,13 @@ import socket
 import ssl
 
 from odoo import api, fields, models
+from odoo.exceptions import AccessError
 
 _logger = logging.getLogger(__name__)
 
 
 class VerticalLiftShuttle(models.Model):
     _name = "vertical.lift.shuttle"
-    _inherit = "barcodes.barcode_events_mixin"
     _description = "Vertical Lift Shuttle"
 
     name = fields.Char()
@@ -47,13 +47,10 @@ class VerticalLiftShuttle(models.Model):
         compute="_compute_number_of_ops",
         string="Operations to Process",
     )
-    _sql_constraints = [
-        (
-            "location_id_unique",
-            "UNIQUE(location_id)",
-            "You cannot have two shuttles using the same location.",
-        )
-    ]
+    _location_id_unique = models.Constraint(
+        "UNIQUE(location_id)",
+        "You cannot have two shuttles using the same location.",
+    )
 
     def _selection_hardware(self):
         return [("simulation", "Simulation")]
@@ -93,7 +90,7 @@ class VerticalLiftShuttle(models.Model):
         self.env["vertical.lift.command"].sudo().create(command_values)
         if self.hardware == "simulation":
             self.env.user.notify_info(
-                message=payload,
+                message=payload.decode("utf-8"),
                 title=self.env._("Lift Simulation"),
                 params=self._get_user_notification_params(),
             )
@@ -224,27 +221,49 @@ class VerticalLiftShuttle(models.Model):
         return action
 
     def action_manual_barcode(self):
+        self.ensure_one()
         return {
-            "type": "ir.actions.client",
-            "tag": "vertical_lift_manual_barcode",
+            "type": "ir.actions.act_window",
             "name": self.env._("Barcode"),
+            "res_model": "vertical.lift.manual.barcode",
+            "view_mode": "form",
+            "views": [
+                (
+                    self.env.ref(
+                        "stock_vertical_lift.vertical_lift_manual_barcode_form"
+                    ).id,
+                    "form",
+                )
+            ],
+            "target": "new",
+            "context": {"default_shuttle_id": self.id},
         }
 
-    # TODO: should the mode be changed on all the shuttles at the same time?
-    def switch_pick(self):
-        self.mode = "pick"
+    def _switch_mode(self, mode):
+        self.ensure_one()
+        self.check_access("read")
+        if not self.env.su and (
+            not self.env.user.has_group("stock.group_stock_user")
+            or (
+                self.location_id.company_id
+                and self.location_id.company_id not in self.env.companies
+            )
+        ):
+            raise AccessError(self.env._("You cannot operate this shuttle."))
+        # Stock operators may change the operating mode, but not the shuttle's
+        # configuration. Keep this privilege limited to the mode field.
+        self.sudo().mode = mode
         self.release_vertical_lift_tray()
         return self.action_open_screen()
+
+    def switch_pick(self):
+        return self._switch_mode("pick")
 
     def switch_put(self):
-        self.mode = "put"
-        self.release_vertical_lift_tray()
-        return self.action_open_screen()
+        return self._switch_mode("put")
 
     def switch_inventory(self):
-        self.mode = "inventory"
-        self.release_vertical_lift_tray()
-        return self.action_open_screen()
+        return self._switch_mode("inventory")
 
     def _hardware_vertical_lift_release_tray_payload(self):
         """Prepare "release" message to be sent to the vertical lift hardware

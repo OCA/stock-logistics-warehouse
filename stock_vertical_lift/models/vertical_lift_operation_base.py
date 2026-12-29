@@ -5,6 +5,7 @@ import logging
 from collections import namedtuple
 
 from odoo import api, fields, models
+from odoo.exceptions import UserError
 
 _logger = logging.getLogger(__name__)
 
@@ -20,7 +21,7 @@ def split_other_move_lines(move, move_lines):
     """
     other_move_lines = move.move_line_ids - move_lines
     if other_move_lines or move.state == "partially_available":
-        qty_to_split = move.product_uom_qty - sum(move_lines.mapped("quantity"))
+        qty_to_split = move.product_qty - sum(move_lines.mapped("quantity_product_uom"))
         backorder_move_vals = move._split(qty_to_split)
         backorder_move = move.create(backorder_move_vals)
         if not backorder_move:
@@ -71,15 +72,21 @@ def extract_and_action_done(move):
                 }
             )
             moves_todo.picking_id = new_picking.id
-            moves_todo.package_level_id.picking_id = new_picking.id
             moves_todo.move_line_ids.picking_id = new_picking.id
-            moves_todo.move_line_ids.package_level_id.picking_id = new_picking.id
             if moves_todo.state != "assigned":
                 moves_todo._action_assign()
             assert new_picking.state == "assigned"
+        moves_todo.picked = True
         new_picking.with_context(
             skip_backorder=True, skip_expired=True, skip_sms=True
         ).button_validate()
+        if new_picking.state != "done":
+            raise UserError(
+                move.env._(
+                    "The transfer requires additional validation. "
+                    "No line was completed."
+                )
+            )
     return True
 
 
@@ -90,7 +97,6 @@ class VerticalLiftOperationBase(models.AbstractModel):
     """Base model for shuttle operations (pick, put, inventory)"""
 
     _name = "vertical.lift.operation.base"
-    _inherit = "barcodes.barcode_events_mixin"
     _description = "Vertical Lift Operation - Base"
 
     name = fields.Char(related="shuttle_id.name")
@@ -122,13 +128,10 @@ class VerticalLiftOperationBase(models.AbstractModel):
     # default values to None
     Transition.__new__.__defaults__ = (None,) * len(Transition._fields)
 
-    _sql_constraints = [
-        (
-            "shuttle_id_unique",
-            "UNIQUE(shuttle_id)",
-            "One pick can be run at a time for a shuttle.",
-        )
-    ]
+    _shuttle_id_unique = models.Constraint(
+        "UNIQUE(shuttle_id)",
+        "One pick can be run at a time for a shuttle.",
+    )
 
     def _selection_states(self):
         return []
@@ -249,19 +252,26 @@ class VerticalLiftOperationBase(models.AbstractModel):
         """Called when the screen is opened"""
         self.reset_steps()
 
-    def onchange(self, values, field_names, field_onchange):
-        if "_barcode_scanned" not in field_names:
-            return super().onchange(values, field_names, field_onchange)
+    def action_scan_barcode(self, barcode):
+        self.ensure_one()
+        self.check_access("write")
+        if self.shuttle_id._model_for_mode[self.shuttle_id.mode] != self._name:
+            raise UserError(
+                self.env._("The shuttle mode has changed. Reopen the screen.")
+            )
+        self.on_barcode_scanned(barcode)
 
-        # _barcode_scanner is implemented (in the barcodes module) as an
-        # onchange, which is really annoying when we want it to act as a
-        # normal button and actually have side effect in the database
-        # (update line, go to the next step, ...). This override shorts the
-        # onchange call and calls the scanner method as a normal method.
-        self.on_barcode_scanned(values["_barcode_scanned"])
-        # We can't know which fields on_barcode_scanned changed, refresh
-        # everything.
-        return {"value": self.read()[0]}
+    def _action_current_screen(self):
+        self.ensure_one()
+        view = self.env.ref(self.shuttle_id._screen_view_for_mode[self.shuttle_id.mode])
+        return {
+            "type": "ir.actions.act_window",
+            "name": self.name,
+            "res_model": self._name,
+            "res_id": self.id,
+            "views": [(view.id, "form")],
+            "target": "main",
+        }
 
     @api.depends()
     def _compute_number_of_ops(self):
@@ -301,26 +311,26 @@ class VerticalLiftOperationBase(models.AbstractModel):
     def button_save(self):
         """Confirm the operation (set move to done, ...)"""
         self.ensure_one()
-        if not self.step() == "save":
+        if self.step() != "save":
             return
         return self.next_step()
 
     def button_release(self):
         """Release the operation, go to the next"""
         self.ensure_one()
-        if not self.step() == "release":
+        if self.step() != "release":
             return
         return self.next_step()
 
     def button_save_and_release(self):
         """Confirm the operation (set move to done, ...)"""
         self.ensure_one()
-        if not self.step() == "save":
+        if self.step() != "save":
             return
         res = self.button_save()
         if isinstance(res, dict):
             return res
-        if not self.step() == "release":
+        if self.step() != "release":
             return
         return self.button_release()
 
@@ -333,14 +343,24 @@ class VerticalLiftOperationBase(models.AbstractModel):
         )
 
     def _prepare_values_for_product_packaging(self, product):
-        return {"product": product}
+        return {
+            "product": product,
+            "packagings": [
+                {
+                    "name": unit.name,
+                    "qty": unit._compute_quantity(1, product.uom_id, round=False),
+                }
+                for unit in product._get_available_uoms() - product.uom_id
+            ],
+        }
 
     def _get_tray_qty(self, product, location):
-        domain = [("location_id", "=", location.id), ("product_id", "=", product.id)]
-        grouped_data = self.env["stock.quant"].read_group(
-            domain=domain, fields=["quantity"], groupby=[]
+        grouped = self.env["stock.quant"]._read_group(
+            [("location_id", "=", location.id), ("product_id", "=", product.id)],
+            [],
+            ["quantity:sum"],
         )
-        return grouped_data[0]["quantity"] if grouped_data else 0.0
+        return (grouped[0][0] or 0.0) if grouped else 0.0
 
     def _rainbow_man(self, message=None):
         if not message:
@@ -402,13 +422,11 @@ class VerticalLiftOperationTransfer(models.AbstractModel):
     tray_location_id = fields.Many2one(
         comodel_name="stock.location",
         compute="_compute_tray_data",
-        string="Tray Location",
     )
     tray_name = fields.Char(compute="_compute_tray_data")
     tray_type_id = fields.Many2one(
         comodel_name="stock.location.tray.type",
         compute="_compute_tray_data",
-        string="Tray Type",
     )
     tray_type_code = fields.Char(compute="_compute_tray_data", string="Tray Code")
     tray_x = fields.Integer(string="X", compute="_compute_tray_data")
@@ -423,7 +441,7 @@ class VerticalLiftOperationTransfer(models.AbstractModel):
         related="current_move_line_id.picking_id.partner_id"
     )
     product_id = fields.Many2one(related="current_move_line_id.product_id")
-    product_uom_id = fields.Many2one(related="current_move_line_id.product_uom_id")
+    product_uom_id = fields.Many2one(related="current_move_line_id.uom_id")
     quantity = fields.Float(related="current_move_line_id.quantity")
     product_packagings = fields.Html(
         string="Packaging", compute="_compute_product_packagings"
@@ -447,7 +465,7 @@ class VerticalLiftOperationTransfer(models.AbstractModel):
             params=self._get_user_notification_params(),
         )
 
-    @api.depends("current_move_line_id.product_id.packaging_ids")
+    @api.depends("current_move_line_id.product_id.extra_uom_ids")
     def _compute_product_packagings(self):
         for record in self:
             product = record.current_move_line_id.product_id
@@ -522,6 +540,8 @@ class VerticalLiftOperationTransfer(models.AbstractModel):
             # if the move has other move lines, it is split to have only this move line
             split_other_move_lines(line.move_id, line)
             extract_and_action_done(line.move_id)
+            if line.state != "done":
+                raise UserError(self.env._("The stock line was not completed."))
         return True
 
     def fetch_tray(self):

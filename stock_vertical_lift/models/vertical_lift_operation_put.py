@@ -1,8 +1,8 @@
 # Copyright 2019 Camptocamp SA
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import fields, models
-from odoo.osv.expression import AND
+from odoo import models
+from odoo.fields import Domain
 
 
 class VerticalLiftOperationPut(models.Model):
@@ -104,9 +104,7 @@ class VerticalLiftOperationPut(models.Model):
         tray_type = dest.tray_type_id or dest.cell_in_tray_type_id
         if not tray_type:
             return False
-        if not self._apply_tray_type(tray_type, notify=False):
-            return False
-        return True
+        return self._apply_tray_type(tray_type, notify=False)
 
     def _scan_tray_type_action(self, barcode):
         tray_type = self._find_tray_type(barcode)
@@ -143,17 +141,17 @@ class VerticalLiftOperationPut(models.Model):
         )
 
     def _find_move_line(self, barcode):
-        package = self.env["stock.quant.package"].search([("name", "=", barcode)])
+        package = self.env["stock.package"].search([("name", "=", barcode)])
         if package:
             return self._find_move_line_for_package(package)
 
         lot = self.env["stock.lot"].search([("name", "=", barcode)])
         if lot:
-            return self._find_move_line_for_lot(package)
+            return self._find_move_line_for_lot(lot)
 
         product = self.env["product.product"].search([("barcode", "=", barcode)])
         if not product:
-            packaging = self.env["product.packaging"].search(
+            packaging = self.env["product.uom"].search(
                 [("product_id", "!=", False), ("barcode", "=", barcode)]
             )
             product = packaging.product_id
@@ -161,7 +159,7 @@ class VerticalLiftOperationPut(models.Model):
             return self._find_move_line_for_product(product)
 
     def _check_move_lines_to_merge(self, lines):
-        check_fields = ["product_id", "lot_id", "product_uom_id"]
+        check_fields = ["product_id", "lot_id", "uom_id"]
         for field in check_fields:
             values = lines.mapped(field)
             if len(values) > 1:
@@ -173,7 +171,7 @@ class VerticalLiftOperationPut(models.Model):
         return True
 
     def _find_move_line_for_package(self, package):
-        domain = AND(
+        domain = Domain.AND(
             [self._domain_move_lines_to_do_all(), [("package_id", "in", package.ids)]]
         )
         lines = self.env["stock.move.line"].search(domain)
@@ -182,14 +180,14 @@ class VerticalLiftOperationPut(models.Model):
             # they need to be merged if possible
             # Or Odoo will raise an exception
             # because the move is done one line at at time
-            picking = fields.first(lines.picking_id)
+            picking = lines.picking_id[:1]
             if picking._check_move_lines_map_quant_package(package):
                 # Fist merge all lines in the same move
                 move = lines.move_id._merge_moves()
                 if len(move) == 1 and len(move.move_line_ids) > 1:
                     # Now we have one move, let's merge the move lines together
                     lines = move.move_line_ids
-                    line_keep = fields.first(lines)
+                    line_keep = lines[:1]
                     if self._check_move_lines_to_merge(lines):
                         values = {
                             "quantity": sum(lines.mapped("quantity")),
@@ -198,10 +196,10 @@ class VerticalLiftOperationPut(models.Model):
                         other_lines = lines - line_keep
                         other_lines.unlink()
                     lines = line_keep
-        return fields.first(lines)
+        return lines[:1]
 
     def _find_move_line_for_lot(self, lot):
-        domain = AND(
+        domain = Domain.AND(
             [
                 self._domain_move_lines_to_do_all(),
                 [
@@ -214,7 +212,7 @@ class VerticalLiftOperationPut(models.Model):
         return self.env["stock.move.line"].search(domain, limit=1)
 
     def _find_move_line_for_product(self, product):
-        domain = AND(
+        domain = Domain.AND(
             [
                 self._domain_move_lines_to_do_all(),
                 [
@@ -238,12 +236,9 @@ class VerticalLiftOperationPut(models.Model):
                 ("cell_in_tray_type_id", "=", tray_type.id),
             ]
         )
-        location = fields.first(
-            locations.filtered(lambda loc: not loc.tray_cell_contains_stock)
-        )
+        location = locations.filtered(lambda loc: not loc.tray_cell_contains_stock)[:1]
         if location:
             self.current_move_line_id.location_dest_id = location
-            self.current_move_line_id.package_level_id.location_dest_id = location
             return True
         return False
 

@@ -68,7 +68,7 @@ class TestPick(VerticalLiftCase):
     @mute_logger(SHUTTLE_LOGGER)
     def test_pick_select_next_move_line_urgent_first(self):
         """An urgent picking is proposed before an older normal one"""
-        normal, urgent = self._create_normal_and_urgent_pickings()
+        _normal, urgent = self._create_normal_and_urgent_pickings()
 
         operation = self._open_screen("pick")
         self.assertEqual(operation.current_move_line_id.picking_id, urgent)
@@ -87,7 +87,7 @@ class TestPick(VerticalLiftCase):
     @mute_logger(SHUTTLE_LOGGER)
     def test_pick_select_next_move_line_priority_disabled(self):
         """Without the priority setting, lines keep their creation order"""
-        normal, urgent = self._create_normal_and_urgent_pickings()
+        normal, _urgent = self._create_normal_and_urgent_pickings()
         self.env.company.vertical_lift_pick_by_priority = False
 
         operation = self._open_screen("pick")
@@ -181,7 +181,7 @@ class TestPick(VerticalLiftCase):
         self.assertEqual(operation.picking_origin, ml.picking_id.origin)
         self.assertEqual(operation.picking_partner_id, ml.picking_id.partner_id)
         self.assertEqual(operation.product_id, ml.product_id)
-        self.assertEqual(operation.product_uom_id, ml.product_uom_id)
+        self.assertEqual(operation.product_uom_id, ml.uom_id)
         self.assertEqual(operation.quantity, ml.quantity)
         self.assertEqual(operation.lot_id, ml.lot_id)
 
@@ -327,12 +327,10 @@ class TestPick(VerticalLiftCase):
             operation.tray_matrix,
             {
                 "selected": [expected_x, expected_y],
-                # fmt: off
                 "cells": [
                     [0, 0, 0, 0],
                     [1, 1, 1, 0],
                 ],
-                # fmt: on
             },
         )
 
@@ -348,14 +346,14 @@ class TestPick(VerticalLiftCase):
         self.assertEqual(operation.tray_qty, 50)
         self._update_quantity_in_cell(cell, self.out_move_line.product_id, -20)
         self.assertEqual(operation.tray_qty, 30)
-        self.assertTrue(operation.product_packagings)
+        self.assertIn("o_vlift_packaging", operation.product_packagings)
 
     @mute_logger(SHUTTLE_LOGGER)
     def test_product_packagings(self):
-        operation = self.shuttle._operation_for_mode()
-        ml = operation.current_move_line_id
-        ml.move_id.state = "draft"
-        ml.product_id = False
+        operation = self._open_screen("pick")
+        self.assertTrue(operation.current_move_line_id.product_id)
+        self.assertTrue(operation.product_packagings)
+        operation.clear_current_move_line()
         self.assertFalse(operation.product_packagings)
 
     def test_pick_save_move_split(self):
@@ -431,7 +429,7 @@ class TestPick(VerticalLiftCase):
         )
 
         # Set a package for product on cell x1y2
-        package1 = self.env["stock.quant.package"].create({"name": "Package 1"})
+        package1 = self.env["stock.package"].create({"name": "Package 1"})
         self._update_qty_in_location(cell_x1y2, product, 400, package=package1)
         self._update_qty_in_location(cell_x2y2, product, 700)
         self.picking_out.move_ids.product_uom_qty = 800
@@ -493,7 +491,7 @@ class TestPick(VerticalLiftCase):
             "stock_vertical_lift.stock_location_vertical_lift_demo_tray_1b_x1y2"
         )
 
-        package1 = self.env["stock.quant.package"].create({"name": "Package 1"})
+        package1 = self.env["stock.package"].create({"name": "Package 1"})
         self._update_qty_in_location(cell_x1y2, product, 40, package=package1)
         self.picking_out.move_ids.product_uom_qty = 300
 

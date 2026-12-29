@@ -3,6 +3,8 @@
 
 from unittest.mock import patch
 
+from odoo.exceptions import AccessError
+from odoo.tests.common import new_test_user
 from odoo.tools import mute_logger
 
 from .common import VerticalLiftCase
@@ -27,17 +29,9 @@ class TestVerticalLiftOperationBase(VerticalLiftCase):
     @mute_logger(SHUTTLE_LOGGER)
     def test_onchange(self):
         operation = self._open_screen("pick")
-        # With _barcode_scanned: the override returns the current record values.
-        result = operation.onchange(
-            {"_barcode_scanned": "fake-barcode"},
-            ["_barcode_scanned"],
-            {},
-        )
-        self.assertIn("value", result)
-        # Without _barcode_scanned: the guard takes the False branch and
-        # delegates to super(), which is a no-op for an empty change set.
-        result = operation.onchange({}, [], {})
-        self.assertIsInstance(result, dict)
+        with patch.object(type(operation), "on_barcode_scanned") as scanned:
+            operation.action_scan_barcode("fake-barcode")
+            scanned.assert_called_once_with("fake-barcode")
 
     @mute_logger(SHUTTLE_LOGGER)
     def test_operation_switch(self):
@@ -51,6 +45,20 @@ class TestVerticalLiftOperationBase(VerticalLiftCase):
         # Switch to PICK
         operation.switch_pick()
         self.assertEqual(self.shuttle.mode, "pick")
+
+    @mute_logger(SHUTTLE_LOGGER)
+    def test_stock_operator_can_switch_without_configuration_write(self):
+        operator = new_test_user(
+            self.env,
+            login="vertical_lift_operator",
+            groups="base.group_user,stock.group_stock_user",
+        )
+        shuttle = self.shuttle.with_user(operator)
+        with self.assertRaises(AccessError), self.env.cr.savepoint():
+            shuttle.write({"server": "not-allowed"})
+        action = shuttle.switch_put()
+        self.assertEqual(shuttle.mode, "put")
+        self.assertEqual(action["res_model"], "vertical.lift.operation.put")
 
     @mute_logger(SHUTTLE_LOGGER)
     def test_button_when_wrong_state(self):

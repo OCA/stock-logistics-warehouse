@@ -7,10 +7,33 @@ from odoo import fields
 from odoo.addons.stock_location_tray.tests import common
 
 
+def load_vertical_lift_demo(env):
+    common.load_tray_demo(env)
+    common.load_demo_fixture(
+        env,
+        "stock_vertical_lift",
+        (
+            "demo/stock_location_demo.xml",
+            "demo/vertical_lift_shuttle_demo.xml",
+            "demo/product_demo.xml",
+            "demo/stock_quant_demo.xml",
+            "demo/stock_picking_demo.xml",
+        ),
+        (
+            "stock_vertical_lift.stock_vertical_lift_demo_shuttle_1",
+            "stock_vertical_lift.product_running_socks",
+            "stock_vertical_lift.partner_vertical_lift_demo",
+            "stock_vertical_lift.stock_picking_out_demo_vertical_lift_1",
+            "stock_vertical_lift.stock_picking_in_demo_vertical_lift_1",
+        ),
+    )
+
+
 class VerticalLiftCase(common.LocationTrayTypeCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+        load_vertical_lift_demo(cls.env)
         cls.shuttle = cls.env.ref(
             "stock_vertical_lift.stock_vertical_lift_demo_shuttle_1"
         )
@@ -76,7 +99,7 @@ class VerticalLiftCase(common.LocationTrayTypeCase):
         stock_loc = cls.env.ref("stock.stock_location_stock")
         customer_loc = cls.env.ref("stock.stock_location_customers")
         picking_type = cls.env.ref("stock.picking_type_out")
-        partner = cls.env.ref("base.res_partner_1")
+        partner = cls.env.ref("stock_vertical_lift.partner_vertical_lift_demo")
         return cls.env["stock.picking"].create(
             {
                 "picking_type_id": picking_type.id,
@@ -88,9 +111,8 @@ class VerticalLiftCase(common.LocationTrayTypeCase):
                         0,
                         0,
                         {
-                            "name": product.name,
                             "product_id": product.id,
-                            "product_uom": product.uom_id.id,
+                            "uom_id": product.uom_id.id,
                             "product_uom_qty": quantity,
                             "picking_type_id": picking_type.id,
                             "location_id": stock_loc.id,
@@ -105,7 +127,7 @@ class VerticalLiftCase(common.LocationTrayTypeCase):
     def _create_simple_picking_in(cls, product, quantity, dest_location):
         supplier_loc = cls.env.ref("stock.stock_location_suppliers")
         picking_type = cls.env.ref("stock.picking_type_in")
-        partner = cls.env.ref("base.res_partner_1")
+        partner = cls.env.ref("stock_vertical_lift.partner_vertical_lift_demo")
         return cls.env["stock.picking"].create(
             {
                 "picking_type_id": picking_type.id,
@@ -117,9 +139,8 @@ class VerticalLiftCase(common.LocationTrayTypeCase):
                         0,
                         0,
                         {
-                            "name": product.name,
                             "product_id": product.id,
-                            "product_uom": product.uom_id.id,
+                            "uom_id": product.uom_id.id,
                             "product_uom_qty": quantity,
                             "picking_type_id": picking_type.id,
                             "location_id": supplier_loc.id,
@@ -146,7 +167,6 @@ class VerticalLiftCase(common.LocationTrayTypeCase):
                 {
                     "product_id": product.id,
                     "location_id": location.id,
-                    "product_uom_id": product.uom_id.id,
                 }
             )
             current_stock_quant.with_context(inventory_mode=True).write(

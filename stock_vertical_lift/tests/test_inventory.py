@@ -44,8 +44,8 @@ class TestInventory(VerticalLiftCase):
         self.assertEqual(action["res_id"], 0)
 
         action = self.shuttle.action_manual_barcode()
-        self.assertEqual(action["type"], "ir.actions.client")
-        self.assertEqual(action["tag"], "vertical_lift_manual_barcode")
+        self.assertEqual(action["type"], "ir.actions.act_window")
+        self.assertEqual(action["res_model"], "vertical.lift.manual.barcode")
         self.assertEqual(action["name"], "Barcode")
 
     @mute_logger(SHUTTLE_LOGGER)
@@ -69,7 +69,6 @@ class TestInventory(VerticalLiftCase):
             {
                 "product_id": self.product_socks.id,
                 "location_id": self.location_1a_x1y1.id,
-                "product_uom_id": self.product_socks.uom_id.id,
             }
         )
         stock_quant.action_set_inventory_quantity()
@@ -151,6 +150,7 @@ class TestInventory(VerticalLiftCase):
     def test_identical_quantity_is_applied(self):
         # Counting the same quantity as the on-hand one is still a count: it
         # must reschedule `inventory_date` and leave a move in the history.
+        self.location_1a_x1y1.cyclic_inventory_frequency = 30
         stock_quant = self._create_stock_quants(
             [(self.location_1a_x1y1, self.product_socks)]
         )[0]

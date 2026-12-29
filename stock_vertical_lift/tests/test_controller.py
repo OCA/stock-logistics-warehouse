@@ -8,14 +8,27 @@ from unittest import mock
 from odoo.tests.common import HttpCase
 from odoo.tools import mute_logger
 
+from .common import load_vertical_lift_demo
+
 
 @unittest.skipIf(os.getenv("SKIP_HTTP_CASE"), "HttpCase skipped")
 class TestController(HttpCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+        load_vertical_lift_demo(cls.env)
         cls.shuttle = cls.env.ref(
             "stock_vertical_lift.stock_vertical_lift_demo_shuttle_1"
+        )
+
+    def setUp(self):
+        super().setUp()
+        # Do not depend on secrets configured outside this test transaction.
+        patcher = mock.patch.dict(os.environ, {"VERTICAL_LIFT_SECRET": ""})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.env["ir.config_parameter"].sudo().set_str(
+            "stock_vertical_lift.secret", None
         )
 
     @mute_logger("werkzeug")
@@ -36,25 +49,31 @@ class TestController(HttpCase):
 
     @mute_logger("werkzeug")
     def test_fail_if_secret_param_wrong(self):
-        self.env["ir.config_parameter"].sudo().set_param(
+        self.env["ir.config_parameter"].sudo().set_str(
             "stock_vertical_lift.secret", "SECRET"
         )
         data = {"answer": "got it!", "secret": "wrong"}
-        with self.assertLogs(level="ERROR") as log_catcher:
+        logger = "odoo.addons.stock_vertical_lift.controllers.main"
+        with self.assertLogs(logger, level="WARNING") as log_catcher:
             response = self.url_open("/vertical-lift", data=data)
             self.assertEqual(response.status_code, 401)
-            logger = "odoo.addons.stock_vertical_lift.controllers.main:secret"
-            self.assertEqual(log_catcher.output[0], f"ERROR:{logger} mismatch: 'wrong'")
+            self.assertEqual(
+                log_catcher.output,
+                [f"WARNING:{logger}:Vertical lift authentication failed"],
+            )
 
     @mute_logger("werkzeug")
     @mock.patch.dict(os.environ, {"VERTICAL_LIFT_SECRET": "SECRET"})
     def test_fail_if_secret_env_wrong(self):
         data = {"answer": "got it!", "secret": "wrong"}
-        with self.assertLogs(level="ERROR") as log_catcher:
+        logger = "odoo.addons.stock_vertical_lift.controllers.main"
+        with self.assertLogs(logger, level="WARNING") as log_catcher:
             response = self.url_open("/vertical-lift", data=data)
             self.assertEqual(response.status_code, 401)
-            logger = "odoo.addons.stock_vertical_lift.controllers.main:secret"
-            self.assertEqual(log_catcher.output[0], f"ERROR:{logger} mismatch: 'wrong'")
+            self.assertEqual(
+                log_catcher.output,
+                [f"WARNING:{logger}:Vertical lift authentication failed"],
+            )
 
     def _test_record_answer(self):
         self.shuttle.command_ids.create(
@@ -73,8 +92,9 @@ class TestController(HttpCase):
     def test_record_answer_with_env_var(self):
         self._test_record_answer()
 
+    @mock.patch.dict(os.environ, {"VERTICAL_LIFT_SECRET": "OTHER"})
     def test_record_answer_with_param(self):
-        self.env["ir.config_parameter"].sudo().set_param(
+        self.env["ir.config_parameter"].sudo().set_str(
             "stock_vertical_lift.secret", "SECRET"
         )
         self._test_record_answer()

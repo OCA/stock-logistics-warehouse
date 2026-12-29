@@ -1,27 +1,20 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo noupdate="1">
+    <record id="partner_vertical_lift_demo" model="res.partner">
+        <field name="name">Vertical Lift Demo Partner</field>
+    </record>
     <record id="stock_move_out_demo_vertical_lift_1" model="stock.move">
-        <field
-            name="name"
-            model="product.product"
-            eval="obj().env.ref('stock_vertical_lift.product_running_socks').name"
-        />
         <field name="product_id" ref="stock_vertical_lift.product_running_socks" />
-        <field name="product_uom" ref="uom.product_uom_unit" />
-        <field name="product_uom_qty">15.0</field>
+        <field name="uom_id" ref="uom.product_uom_unit" />
+        <field name="product_uom_qty" eval="15.0" />
         <field name="picking_type_id" ref="stock.picking_type_out" />
         <field name="location_id" ref="stock.stock_location_stock" />
         <field name="location_dest_id" ref="stock.stock_location_customers" />
     </record>
     <record id="stock_move_in_demo_vertical_lift_1" model="stock.move">
-        <field
-            name="name"
-            model="product.product"
-            eval="obj().env.ref('stock_vertical_lift.product_running_socks').name"
-        />
         <field name="product_id" ref="stock_vertical_lift.product_running_socks" />
-        <field name="product_uom" ref="uom.product_uom_unit" />
-        <field name="product_uom_qty">15.0</field>
+        <field name="uom_id" ref="uom.product_uom_unit" />
+        <field name="product_uom_qty" eval="15.0" />
         <field name="picking_type_id" ref="stock.picking_type_in" />
         <field name="location_id" ref="stock.stock_location_suppliers" />
         <field name="location_dest_id" ref="stock.stock_location_stock" />
@@ -29,8 +22,8 @@
     <record id="stock_picking_out_demo_vertical_lift_1" model="stock.picking">
         <field name="picking_type_id" ref="stock.picking_type_out" />
         <field name="origin">Outgoing shipment from Vertical Lift (demo)</field>
-        <field name="partner_id" ref="base.res_partner_1" />
-        <field name="date" eval="DateTime.today()" />
+        <field name="partner_id" ref="partner_vertical_lift_demo" />
+        <field name="scheduled_date" eval="DateTime.now()" />
         <field name="location_id" ref="stock.stock_location_stock" />
         <field name="location_dest_id" ref="stock.stock_location_customers" />
         <field
@@ -54,8 +47,8 @@
     <record id="stock_picking_in_demo_vertical_lift_1" model="stock.picking">
         <field name="picking_type_id" ref="stock.picking_type_in" />
         <field name="origin">Incoming shipment from Vertical Lift (demo)</field>
-        <field name="partner_id" ref="base.res_partner_1" />
-        <field name="date" eval="DateTime.today()" />
+        <field name="partner_id" ref="partner_vertical_lift_demo" />
+        <field name="scheduled_date" eval="DateTime.now()" />
         <field name="location_id" ref="stock.stock_location_suppliers" />
         <field name="location_dest_id" ref="stock.stock_location_stock" />
         <field

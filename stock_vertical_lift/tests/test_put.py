@@ -252,7 +252,7 @@ class TestPut(VerticalLiftCase):
         # split the move in 2 move lines
         line1 = pick.move_line_ids
         # Add two quants in a package
-        pack = self.env["stock.quant.package"].create({"name": "test"})
+        pack = self.env["stock.package"].create({"name": "test"})
         # Update the available stock necessary for the move
         self._update_qty_in_location(pick.location_id, line1.product_id, 14, pack)
         # The stock for the 2nd move line must be on a different quant

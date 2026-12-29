@@ -3,7 +3,6 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
 from odoo import api, fields, models
-from odoo.tools import float_is_zero
 
 # TODO handle autofocus + easy way to validate for the input field
 
@@ -60,8 +59,9 @@ class VerticalLiftOperationInventory(models.Model):
             self.Transition(
                 "save",
                 "quantity",
-                lambda self: self.process_current()
-                and self.select_next_inventory_line(),
+                lambda self: (
+                    self.process_current() and self.select_next_inventory_line()
+                ),
                 # when we reach 'save', this transition is directly
                 # evaluated
                 direct_eval=True,
@@ -69,8 +69,9 @@ class VerticalLiftOperationInventory(models.Model):
             self.Transition(
                 "save",
                 "noop",
-                lambda self: self.process_current()
-                and self.clear_current_inventory_line(),
+                lambda self: (
+                    self.process_current() and self.clear_current_inventory_line()
+                ),
                 # when we reach 'save', this transition is directly
                 # evaluated
                 direct_eval=True,
@@ -87,13 +88,11 @@ class VerticalLiftOperationInventory(models.Model):
     tray_location_id = fields.Many2one(
         comodel_name="stock.location",
         compute="_compute_tray_data",
-        string="Tray Location",
     )
     tray_name = fields.Char(compute="_compute_tray_data")
     tray_type_id = fields.Many2one(
         comodel_name="stock.location.tray.type",
         compute="_compute_tray_data",
-        string="Tray Type",
     )
     tray_type_code = fields.Char(compute="_compute_tray_data", string="Tray Code")
     tray_x = fields.Integer(string="X", compute="_compute_tray_data")
@@ -102,7 +101,7 @@ class VerticalLiftOperationInventory(models.Model):
     tray_qty = fields.Float(string="Stock Quantity", compute="_compute_tray_qty")
 
     product_id = fields.Many2one(related="quant_id.product_id")
-    product_uom_id = fields.Many2one(related="quant_id.product_uom_id")
+    product_uom_id = fields.Many2one(related="quant_id.uom_id")
     product_qty = fields.Float(related="quant_id.inventory_quantity")
     product_packagings = fields.Html(
         string="Packaging", compute="_compute_product_packagings"
@@ -125,7 +124,7 @@ class VerticalLiftOperationInventory(models.Model):
             record.tray_y = location.posy
             record.tray_matrix = location.tray_matrix
 
-    @api.depends("quant_id.product_id.packaging_ids")
+    @api.depends("quant_id.product_id.extra_uom_ids")
     def _compute_product_packagings(self):
         for record in self:
             product = record.quant_id.product_id
@@ -191,11 +190,7 @@ class VerticalLiftOperationInventory(models.Model):
 
     def _has_identical_quantity(self):
         stock_quant = self.quant_id
-        rounding = stock_quant.quantity - self.quantity_input
-        return float_is_zero(
-            rounding,
-            precision_rounding=stock_quant.product_uom_id.rounding,
-        )
+        return stock_quant.uom_id.is_zero(stock_quant.quantity - self.quantity_input)
 
     def _start_confirm_wrong_quantity(self):
         self.last_quantity_input = self.quantity_input
