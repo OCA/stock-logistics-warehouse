@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding='UTF-8' ?>
+<odoo>
+    <record id="quant_search_view" model="ir.ui.view">
+        <field name="name">stock.quant.search(stock_filter_location_hierarchy)</field>
+        <field name="model">stock.quant</field>
+        <field name="inherit_id" ref="stock.quant_search_view" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='location_id']" position="after">
+                <field
+                    name="location_id"
+                    string="Location (incl. children)"
+                    filter_domain="[('location_id', 'child_of', self)]"
+                />
+            </xpath>
+            <xpath expr="//filter[@name='locationgroup']" position="after">
+                <filter
+                    string="First Level Locations"
+                    name="group_by_first_level_location"
+                    context="{'group_by': 'first_level_location_id'}"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
