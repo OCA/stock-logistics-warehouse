@@ -2,6 +2,7 @@
 # License AGPL-3 - See http://www.gnu.org/licenses/agpl-3.0.html
 
 from odoo.exceptions import UserError, ValidationError
+from odoo.tests import new_test_user
 
 from odoo.addons.base.tests.common import BaseCommon
 
@@ -619,6 +620,83 @@ class TestStockInventory(BaseCommon):
             ).current_inventory_id,
             inventory2,
         )
+
+    def test_17_new_quants_linked_to_inventory(self):
+        user = new_test_user(
+            self.env, login="stock_inventory_user", groups="stock.group_stock_manager"
+        )
+        other_products = self.env["product.product"].create(
+            [
+                {"name": name, "type": "consu", "is_storable": True}
+                for name in ("New applied alone", "New applied with all")
+            ]
+        )
+        counted_quant = self.quant_model.create(
+            {
+                "product_id": self.product2.id,
+                "quantity": 10.0,
+                "location_id": self.location1.id,
+            }
+        )
+        inventories = self.inventory_model.create(
+            [
+                {
+                    "name": f"Inventory_Test_17_{location.name}",
+                    "product_selection": "category",
+                    "category_id": self.product_categ.id,
+                    "location_ids": [location.id],
+                    "exclude_sublocation": True,
+                }
+                for location in self.location3 | self.location1
+            ]
+        )
+        for inventory in inventories:
+            inventory.action_state_to_in_progress()
+        inventory, other_inventory = inventories
+        action = inventory.with_user(user).action_view_inventory_adjustment()
+        QuantInventory = self.quant_model.with_user(user).with_context(
+            **action["context"],
+            active_model=inventory._name,
+            active_id=inventory.id,
+            active_ids=inventory.ids,
+        )
+        new_quants = QuantInventory.browse()
+        for product in other_products:
+            new_quants |= QuantInventory.create(
+                {
+                    "product_id": product.id,
+                    "location_id": self.location3.id,
+                    "inventory_quantity": 5.0,
+                }
+            )
+        self.assertEqual(new_quants.current_inventory_id, inventory)
+        self.assertEqual(new_quants.mapped("to_do"), [True, True])
+        self.assertEqual(inventory.stock_quant_ids, self.quant4 | new_quants)
+        self.assertEqual(
+            QuantInventory.search(action["domain"]), self.quant4 | new_quants
+        )
+        same_quant = QuantInventory.create(
+            {
+                "product_id": self.product2.id,
+                "location_id": self.location1.id,
+                "inventory_quantity": 8.0,
+            }
+        )
+        self.assertEqual(same_quant, counted_quant)
+        self.assertEqual(counted_quant.current_inventory_id, other_inventory)
+        self.assertNotIn(counted_quant, inventory.stock_quant_ids)
+        new_quants[0].action_apply_inventory()
+        self.assertEqual(inventory.stock_move_ids.product_id, other_products[0])
+        self.assertEqual(
+            QuantInventory.search(action["domain"]), self.quant4 | new_quants[1]
+        )
+        apply_all = QuantInventory.with_context(
+            active_domain=action["domain"]
+        ).action_apply_all()
+        self.assertIn(new_quants[1].id, apply_all["context"]["default_quant_ids"])
+        new_quants[1].action_apply_inventory()
+        self.assertEqual(inventory.stock_move_ids.product_id, other_products)
+        self.assertEqual(new_quants.mapped("quantity"), [5.0, 5.0])
 
     def test_14_category_include_subcategories_default(self):
         quant_parent, quant_child, quant_grandchild = (

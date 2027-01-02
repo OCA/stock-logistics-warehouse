@@ -69,10 +69,11 @@ class StockQuant(models.Model):
     @api.model_create_multi
     def create(self, vals_list):
         res = super().create(vals_list)
-        if self.env.context.get(
-            "active_model", False
-        ) == "stock.inventory" and self.env.context.get("active_id", False):
-            self.env["stock.inventory"].browse(
-                self.env.context.get("active_id")
-            ).refresh_stock_quant_ids()
+        context = self.env.context
+        if context.get("active_model") == "stock.inventory" and context.get(
+            "active_id"
+        ):
+            inventory = self.env["stock.inventory"].browse(context["active_id"])
+            if inventory.state == "in_progress" and self._is_inventory_mode():
+                inventory._link_new_quants(res)
         return res

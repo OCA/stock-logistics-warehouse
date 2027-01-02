@@ -279,6 +279,14 @@ class InventoryAdjustmentsGroup(models.Model):
         for rec in self:
             rec.stock_quant_ids = rec._get_quants(rec.location_ids)
 
+    def _link_new_quants(self, quants):
+        """Add quants entered from the adjustments view of this inventory, except
+        the ones being counted in another inventory."""
+        self.ensure_one()
+        quants = quants.sudo().filtered(lambda q: not q.current_inventory_id)
+        quants.write({"to_do": True, "current_inventory_id": self.id})
+        self.stock_quant_ids |= quants
+
     def _get_quant_joined_names(self, quants, field):
         return ", ".join(quants.mapped(f"{field}.display_name"))
 
@@ -406,10 +414,7 @@ class InventoryAdjustmentsGroup(models.Model):
         )
         result.update(
             {
-                "domain": [
-                    ("id", "in", self.stock_quant_ids.ids),
-                    ("current_inventory_id", "=", self.id),
-                ],
+                "domain": [("current_inventory_id", "=", self.id)],
                 "search_view_id": self.env.ref("stock.quant_search_view").id,
                 "context": context,
             }
